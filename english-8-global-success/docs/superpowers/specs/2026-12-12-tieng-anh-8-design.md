@@ -66,22 +66,43 @@ màn Hôm nay vẫn gợi ý bài kế tiếp chưa làm.
 
 ### Danh sách Unit (theo Book Map)
 
-| Unit | Chủ đề | Ngữ âm | Ngữ pháp | Everyday English / Viết |
+| Unit | Chủ đề | Ngữ âm | Ngữ pháp | Everyday English (Communication) |
 |---|---|---|---|---|
-| 1 | Leisure time | /ʊ/ – /uː/ | Verbs of liking/disliking + V-ing / to V | Mời & nhận lời mời · email về hoạt động rảnh rỗi |
-| 2 | Life in the countryside | /ə/ – /ɪ/ | Comparative forms of adverbs | Khen & đáp lời khen · đoạn văn thích/không thích nông thôn |
-| 3 | Teenagers | /ʊə/ – /ɔɪ/ | Simple & compound sentences | · đoạn văn về nguyên nhân căng thẳng & cách giải quyết |
-| 4 | Ethnic groups of Viet Nam | /k/ – /g/ | Yes/No & Wh-questions; countable/uncountable nouns | Nêu ý kiến · đoạn văn việc giúp gia đình |
-| 5 | Our customs and traditions | /n/ – /ŋ/ | Zero article | · email khuyên tham gia lễ hội truyền thống |
-| 6 | Lifestyles | /br/ – /pr/ | Future simple; first conditional | · đoạn văn ưu/nhược điểm học online |
-| 7 | Environmental protection | /bl/ – /kl/ | Complex sentences – adverb clauses of time | · viết thông báo (notice) |
-| 8 | Shopping | /sp/ – /st/ | Adverbs of frequency; present simple for future | · đoạn văn ưu/nhược điểm một kiểu mua sắm |
-| 9 | Natural disasters | trọng âm từ đuôi -al, -ous | Past continuous | · hướng dẫn trước/trong/sau thiên tai |
-| 10 | Communication in the future | trọng âm từ đuôi -ese, -ee | Prepositions of place & time; possessive pronouns | · đoạn văn về một cách giao tiếp hiện đại |
-| 11 | Science and technology | trọng âm câu | Reported speech (statements) | · đoạn ý kiến: robot thay giáo viên? |
-| 12 | Life on other planets | ngữ điệu khi liệt kê | Reported speech (questions) | · đoạn văn tả sinh vật ở hành tinh khác |
+| 1 | Leisure time | /ʊ/ – /uː/ | Verbs of liking/disliking + V-ing / to V | Inviting and accepting invitations |
+| 2 | Life in the countryside | /ə/ – /ɪ/ | Comparative forms of adverbs | Giving and responding to compliments |
+| 3 | Teenagers | /ʊə/ – /ɔɪ/ | Simple & compound sentences | Making requests |
+| 4 | Ethnic groups of Viet Nam | /k/ – /g/ | Yes/No & Wh-questions; countable/uncountable nouns | Giving opinions |
+| 5 | Our customs and traditions | /n/ – /ŋ/ | Zero article | Giving advice |
+| 6 | Lifestyles | /br/ – /pr/ | Future simple; first conditional | Expressing certainty |
+| 7 | Environmental protection | /bl/ – /kl/ | Complex sentences – adverb clauses of time | Asking for clarification |
+| 8 | Shopping | /sp/ – /st/ | Adverbs of frequency; present simple for future | Making complaints |
+| 9 | Natural disasters | trọng âm từ đuôi -al, -ous | Past continuous | Giving and responding to bad news |
+| 10 | Communication in the future | trọng âm từ đuôi -ese, -ee | Prepositions of place & time; possessive pronouns | Interrupting politely |
+| 11 | Science and technology | trọng âm câu | Reported speech (statements) | Giving and responding to good news |
+| 12 | Life on other planets | ngữ điệu khi liệt kê | Reported speech (questions) | Expressing uncertainty |
 
-Everyday English của Unit 3–12 lấy theo trang "This unit includes" của từng Unit khi soạn.
+Chủ đề 4 kỹ năng (Skills 1 = Đọc + Nói, Skills 2 = Nghe + Viết), theo Book Map:
+
+| Unit | Đọc | Nói | Nghe | Viết |
+|---|---|---|---|---|
+| 1 | hoạt động rảnh rỗi cùng gia đình | hoạt động rảnh rỗi cùng gia đình | hoạt động rảnh rỗi cùng bạn bè | email về hoạt động rảnh rỗi cùng bạn bè |
+| 2 | các mặt của một làng quê Việt Nam | làng / thị trấn nơi ai đó sống | ý kiến của một người về cuộc sống nông thôn | đoạn văn: ai đó thích / không thích gì ở nông thôn |
+| 3 | hoạt động câu lạc bộ ở trường | hỏi – đáp về câu lạc bộ ở trường | căng thẳng tuổi teen | đoạn văn: nguyên nhân căng thẳng và cách giải quyết |
+| 4 | nhà sàn | kiểu nhà bạn đang sống | cuộc sống trẻ em dân tộc thiểu số | đoạn văn: việc bạn làm để giúp gia đình |
+| 5 | một lễ hội địa phương | một sự kiện gia đình | một lễ hội | email khuyên tham gia một lễ hội truyền thống |
+| 6 | một lối sống thú vị và cách giữ lối sống truyền thống | giữ gìn lối sống truyền thống | tác động của công nghệ hiện đại lên lối sống | đoạn văn: ưu hoặc nhược điểm của học online |
+| 7 | Vườn quốc gia Côn Đảo | Vườn quốc gia Vũ Quang | ô nhiễm nguồn nước | viết thông báo (notice) |
+| 8 | lý do người ta đến trung tâm mua sắm | một nơi mua sắm | mua sắm online | đoạn văn: ưu hoặc nhược điểm của một kiểu mua sắm |
+| 9 | các loại thiên tai | một trận thiên tai | việc cần làm trước, trong, sau thiên tai | hướng dẫn việc cần làm trước, trong, sau thiên tai |
+| 10 | một cách giao tiếp trong tương lai | ưu / nhược điểm của một cách giao tiếp | thông báo về một triển lãm giao tiếp | đoạn văn tả một cách giao tiếp hiện đại |
+| 11 | quảng cáo về công nghệ mới | một công nghệ / phát minh | một robot giáo viên | đoạn văn nêu ý kiến: robot có thay giáo viên không |
+| 12 | khả năng có sự sống trên hành tinh khác | điều kiện để hành tinh có thể nuôi sống con người | một hành tinh tưởng tượng và sinh vật trên đó | đoạn văn tả sinh vật tưởng tượng ở hành tinh khác |
+
+Độ dài bài viết Skills 2 và Review Skills: **80–100 từ** như sách (tính cả câu mở và câu kết).
+Unit 7 (notice) và Unit 11 (đoạn văn ý kiến) kiểm lại yêu cầu độ dài trong sách khi soạn.
+Project: giữ đủ các mục "Now I can…" như sách (Unit 1 có 8 mục).
+Review Language phải có đủ 3 mảng: phát âm, từ vựng, ngữ pháp. Review Skills có đủ 4 kỹ năng; dạng bài viết theo đúng sách
+(ví dụ Review 2 là viết câu hoàn chỉnh từ gợi ý, không phải đoạn văn).
 
 ## 5. Định mức thời gian (15–30 phút/ngày)
 
@@ -90,14 +111,14 @@ Everyday English của Unit 3–12 lấy theo trang "This unit includes" của t
 | Getting Started, A Closer Look 1, 2 | 6 mục · 4′ | 3 câu · 4′ | 3–4 câu · 5′ | 45–60 giây · 4′ | 30–45 giây · 4′ | 21′ | ≤5′ | ~26′ |
 | Communication | 4′ | 2 câu · 3′ | hội thoại ngắn · 4′ | 3′ | đóng vai · 4′ | 18′ | ≤5′ | ~23′ |
 | Skills 1 | 4′ | 2 câu · 3′ | 2 câu · 3′ | đọc ~150 từ + nghe · 8′ | 4′ | 22′ | ≤5′ | ~27′ |
-| Skills 2 | 4′ | 2 câu · 3′ | 60–80 từ có khung · 10′ | 4′ | 30 giây · 3′ | 24′ | ≤5′ | ~29′ |
+| Skills 2 | 4′ | 2 câu · 3′ | 80–100 từ, có sẵn câu mở/kết · 10′ | 4′ | 30 giây · 3′ | 24′ | ≤5′ | ~29′ |
 | Looking Back | thẻ cả Unit + 5–6 câu bài tập | | | | | 15′ | thay ôn thẻ | ~15′ |
 | Project | hướng dẫn + "Now I can…" | | | | | 10′ | ≤5′ | ~15′ |
 | Review Language / Skills | | | | | | ~25′ | | ~25′ |
 
 Quy tắc giữ định mức:
 - Hộp ôn tối đa **20 thẻ/ngày**; thẻ dư dồn sang hôm sau.
-- Đề viết Skills 2 có khung mở/kết sẵn, học sinh viết phần thân.
+- Đề viết Skills 2 có khung mở/kết sẵn (khoảng 15 từ), học sinh viết phần thân để cả bài đạt 80–100 từ.
 - Bài đọc Skills 1 khoảng 150 từ; đọc trước rồi nghe chính bài đó.
 - Bài nghe 45–60 giây (≈ 90–130 từ), câu ngắn, từ vựng lớp 8.
 

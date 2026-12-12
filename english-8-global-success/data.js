@@ -388,7 +388,7 @@ window.DAYS = [
    "When it's rainy, I invite my friends to my house.",
    "It's nice to hear from you again."
   ],
-  "write": "Viết email cho một người bạn qua thư (penfriend) kể bạn thường làm gì với bạn bè lúc rảnh: khi nào, làm gì, vì sao. Phần thân 60–80 từ (sách yêu cầu cả email 80–100 từ).",
+  "write": "Viết email cho một người bạn qua thư (penfriend) kể bạn thường làm gì với bạn bè lúc rảnh: khi nào, làm gì, vì sao. Cả email 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
   "write_frame": {
    "open": "Hi Alex,\n\nIt's nice to hear from you again. Let me tell you about what I usually do with my friends in my free time.",
    "close": "Bye for now,\n[Tên của bạn]"
@@ -487,8 +487,10 @@ window.DAYS = [
    "say the sounds /ʊ/ and /uː/ correctly in words and sentences",
    "use verbs of liking and disliking + V-ing / to-infinitive",
    "invite someone and accept an invitation",
-   "read and talk about leisure activities with family",
-   "listen to and write an email about leisure activities with friends"
+   "read about leisure activities with family",
+   "talk about leisure activities with family",
+   "listen to an interview about leisure activities with friends",
+   "write an email about leisure activities with friends"
   ]
  }
 ];

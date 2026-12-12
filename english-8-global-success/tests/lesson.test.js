@@ -58,12 +58,14 @@ test('Skills 1: bước 5 là "Đọc rồi nghe", bài đọc hiện trước c
   } finally { await browser.close(); }
 });
 
-test('Skills 2: ô viết có khung mở/kết và mục tiêu 60–80 từ', async () => {
+test('Skills 2: ô viết có khung mở/kết, mục tiêu 80–100 từ tính cả email như sách', async () => {
   const { page, browser } = await openApp({ hash: '#/day/6' });
   try {
     const v = await page.inputValue('#wr');
     assert.ok(v.startsWith('Hi Sam,') && v.trimEnd().endsWith('Bye for now,'), v);
-    assert.ok((await page.textContent('#wc')).includes('60–80 từ'));
+    const wc = await page.textContent('#wc');
+    assert.ok(wc.includes('80–100 từ'), wc);
+    assert.strictEqual(+(await page.textContent('#wc .num')), v.trim().split(/\s+/).length);
   } finally { await browser.close(); }
 });
 
