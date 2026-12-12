@@ -1,0 +1,40 @@
+{
+  "days": [
+    {
+      "section": "review_language",
+      "type": "review",
+      "title": "Ôn tập Unit 1–3: phát âm, từ vựng, ngữ pháp",
+      "exercises": [
+        { "q": "Phát âm: chọn từ có nguyên âm KHÁC các từ còn lại (/ʊ/ hay /uː/).", "options": ["good", "foot", "cool"], "ans": "cool" },
+        { "q": "Phát âm: chọn từ có nguyên âm KHÁC các từ còn lại (/ɪ/ hay /ə/).", "options": ["pick", "milk", "sofa"], "ans": "sofa" },
+        { "q": "Phát âm: chọn từ có nguyên âm KHÁC các từ còn lại (/ʊə/ hay /ɔɪ/).", "options": ["tour", "sure", "boy"], "ans": "boy" },
+        { "q": "Mai is crazy ___ making paper flowers.", "options": ["about", "on", "of"], "ans": "about" },
+        { "q": "Farmers use a ___ to cut and collect rice quickly.", "options": ["combine harvester", "paddy field", "orchard"], "ans": "combine harvester" },
+        { "q": "I can't ___ on my homework when my phone keeps ringing.", "options": ["concentrate", "connect", "upload"], "ans": "concentrate" },
+        { "q": "My cousins enjoy ___ kites in the paddy fields.", "options": ["fly", "flying", "to fly"], "ans": "flying" },
+        { "q": "Tom ran ___ than his friends, so he won the race.", "options": ["fast", "faster", "more fast"], "ans": "faster" },
+        { "q": "The bus comes ___ than before, so I don't wait long now.", "options": ["more frequently", "frequentlier", "frequent"], "ans": "more frequently" },
+        { "q": "Mi wanted to join the music club; ___, she couldn't play any instruments.", "options": ["however", "therefore", "otherwise"], "ans": "however" }
+      ]
+    },
+    {
+      "section": "review_skills",
+      "type": "review",
+      "title": "Ôn tập Unit 1–3: đọc, nghe, viết, nói",
+      "reading": "Exams, homework and busy schedules can make teenagers feel stressed. A little stress is normal, but too much can make you tired and unhappy. Here are some simple tips from our school nurse.\nFirst, make a to-do list. Write down your tasks and do the most important ones first. You will feel more in control.\nSecond, move your body. A thirty-minute walk, a game of badminton or even dancing in your room can improve your mood.\nThird, limit your screen time. Put your phone away at least one hour before bed, so you can sleep better.\nFinally, share your feelings. Talk to a friend, a parent or a teacher you trust. Sometimes, just talking about a problem makes it smaller.\nTry these tips this week and see the difference!",
+      "transcript": "Ben: Vy, you moved from Da Nang to your grandparents' village last year. Do you miss the city?\nVy: Sometimes. In the city, there were lots of places for entertainment, like cinemas and shopping centres.\nBen: And here?\nVy: Here it's quieter, but life is more peaceful. I cycle to school along the river, and the air is so fresh.\nBen: Is it hard to get around?\nVy: A bit. There's only one bus to town every hour. But people are friendly. When my bike broke, a neighbour fixed it for free!\nBen: So which do you prefer?\nVy: The countryside, definitely.",
+      "questions": [
+        "(Đọc) Bài đọc đưa ra những mẹo nào để giảm căng thẳng? Kể ít nhất 3 mẹo.",
+        "(Đọc) Vì sao nên cất điện thoại ít nhất một tiếng trước khi ngủ?",
+        "(Nghe) Vy thấy cuộc sống ở làng khác thành phố thế nào? Cuối cùng bạn ấy thích nơi nào?"
+      ],
+      "listen_ans": [
+        "Lập danh sách việc cần làm, vận động cơ thể, hạn chế thời gian dùng màn hình, chia sẻ cảm xúc với người mình tin tưởng.",
+        "Để ngủ ngon hơn.",
+        "Thành phố có nhiều nơi giải trí (rạp phim, trung tâm mua sắm); ở làng yên tĩnh, bình yên, không khí trong lành, người dân thân thiện nhưng đi lại hơi khó (mỗi giờ một chuyến xe buýt). Vy thích nông thôn hơn."
+      ],
+      "write": "Viết đoạn văn 80–100 từ về các hoạt động lúc rảnh của một người trong gia đình bạn: người đó thích làm gì, thường làm cùng ai, vì sao người đó thích những hoạt động ấy. Gợi ý câu mở: In his / her free time, my … likes …",
+      "speak": "Nói 45–60 giây (hoặc phỏng vấn một người thân rồi kể lại): Vì sao nhiều người thích sống ở nông thôn? Vì sao có người không thích? Sống ở thành phố có những ưu điểm hoặc nhược điểm gì?"
+    }
+  ]
+}

@@ -77,3 +77,11 @@ test('thời gian ghi ở đầu bài theo định mức', async () => {
     assert.ok((await page.textContent('.dayhead')).includes('Khoảng 20 phút'));
   } finally { await browser.close(); }
 });
+
+test('transcript hội thoại: mỗi lượt lời một dòng', async () => {
+  const { page, browser } = await openApp({ data: 'real', hash: '#/day/1' });
+  try {
+    const lines = await page.$eval('#ts', (el) => { el.classList.add('open'); return el.innerText.split('\n').filter((l) => l.trim()).length; });
+    assert.ok(lines >= 8, 'chỉ có ' + lines + ' dòng');
+  } finally { await browser.close(); }
+});

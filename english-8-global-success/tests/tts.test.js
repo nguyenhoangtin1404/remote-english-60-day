@@ -12,6 +12,8 @@ test('cụm từ đọc được: bỏ ký hiệu ngữ pháp, ngoặc, dấu �
   assert.strictEqual(speakable('Would you like to + V…?'), 'Would you like to?');
   assert.strictEqual(speakable('go for a walk around…'), 'go for a walk around');
   assert.strictEqual(speakable("It's nice to hear from you again."), "It's nice to hear from you again.");
+  assert.strictEqual(speakable('…; however, …'), 'however');
+  assert.strictEqual(speakable('…, so …'), 'so');
 });
 
 test('hội thoại: tách người nói, không đọc tên, đổi giọng nam/nữ', () => {

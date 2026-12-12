@@ -1388,5 +1388,2877 @@
     "pause": 0
    }
   ]
+ },
+ {
+  "out": "audio/listening/u2-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Tuan, you look so brown! Where were you last month?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I spent my summer holiday on my grandparents' farm in Thai Binh.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Lucky you! What did you do there?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "It was harvest time, so everyone was busy. A combine harvester cut the rice in the paddy fields, and I helped my cousins load the rice onto a truck.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That sounds like hard work.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "It was! In the afternoons, we dried the rice in the yard. Then we went to herd the buffaloes near the river.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Did you like it?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I loved it. Life there is slower, but people look healthier and happier.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u2-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Tuan, you look so brown! Where were you last month?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I spent my summer holiday on my grandparents' farm in Thai Binh.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Lucky you! What did you do there?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "It was harvest time, so everyone was busy. A combine harvester cut the rice in the paddy fields, and I helped my cousins load the rice onto a truck.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That sounds like hard work.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "It was! In the afternoons, we dried the rice in the yard. Then we went to herd the buffaloes near the river.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Did you like it?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I loved it. Life there is slower, but people look healthier and happier.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u2-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "harvest time",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "paddy field",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "herd the buffaloes",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "load rice onto a truck",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "dry the rice",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "combine harvester",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u2-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "harvest time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "harvest time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "paddy field",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "paddy field",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "herd the buffaloes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "herd the buffaloes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "load rice onto a truck",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "load rice onto a truck",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "dry the rice",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "dry the rice",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "combine harvester",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "combine harvester",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "harvest time",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "paddy field",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "herd the buffaloes",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "load rice onto a truck",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "dry the rice",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "combine harvester",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u2-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hello, I'm Khang. Every summer I visit my grandparents in a small village in Ninh Binh. The village is surrounded by green hills and vast rice fields, so the scenery is really picturesque. The people there are very hospitable. When I walk past their houses, they always invite me in for a cup of tea. My grandparents have a big orchard behind their house. In the morning, I help them pick fruit like longans and oranges. They also have a well-trained dog called Vang. He follows the buffaloes to the field and brings them home in the evening! I always feel relaxed there, and I never want to leave.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u2-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hello, I'm Khang. Every summer I visit my grandparents in a small village in Ninh Binh. The village is surrounded by green hills and vast rice fields, so the scenery is really picturesque. The people there are very hospitable. When I walk past their houses, they always invite me in for a cup of tea. My grandparents have a big orchard behind their house. In the morning, I help them pick fruit like longans and oranges. They also have a well-trained dog called Vang. He follows the buffaloes to the field and brings them home in the evening! I always feel relaxed there, and I never want to leave.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u2-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "vast fields",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "picturesque scenery",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "hospitable people",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "be surrounded by trees",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "a well-trained dog",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "pick fruit in the orchard",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u2-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "vast fields",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "vast fields",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "picturesque scenery",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "picturesque scenery",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "hospitable people",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "hospitable people",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be surrounded by trees",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be surrounded by trees",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a well-trained dog",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a well-trained dog",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pick fruit in the orchard",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pick fruit in the orchard",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "vast fields",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "picturesque scenery",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "hospitable people",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be surrounded by trees",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a well-trained dog",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "pick fruit in the orchard",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u2-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Minh, how was your week at your aunt's farm?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Great, but very different! People there get up much earlier than we do. My aunt starts work at five.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Wow. Do they work harder than people in the city?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I think so. But they live more slowly. Nobody hurries, and they talk to each other more often.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Did you help on the farm?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, I fed the pigs. On the first day I did it badly, but on the second day I did it better.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "And did you sleep well?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Much better than at home! It's quieter, so I slept more soundly.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u2-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Minh, how was your week at your aunt's farm?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Great, but very different! People there get up much earlier than we do. My aunt starts work at five.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Wow. Do they work harder than people in the city?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I think so. But they live more slowly. Nobody hurries, and they talk to each other more often.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Did you help on the farm?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, I fed the pigs. On the first day I did it badly, but on the second day I did it better.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "And did you sleep well?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Much better than at home! It's quieter, so I slept more soundly.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u2-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "more slowly",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "more carefully",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "faster, harder",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "earlier",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "better",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "worse",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u2-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "more slowly",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "more slowly",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "more carefully",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "more carefully",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "faster, harder",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "faster, harder",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "earlier",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "earlier",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "better",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "better",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "worse",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "worse",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "more slowly",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "more carefully",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "faster, harder",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "earlier",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "better",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "worse",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u2-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Come to Bat Trang, an old pottery village about fifteen kilometres from the centre of Ha Noi. You can get there by bus, by motorbike, or even by boat along the Red River. Visitors can walk around the pottery market and watch the locals make bowls and vases. You can also make your own pot and take it home!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Giethoorn is a quiet village in the Netherlands. The old part has no roads, so people travel by boat along its canals. Visitors love its old farmhouses, green gardens and small wooden bridges. You can rent a small boat and explore the village yourself.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u2-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Come to Bat Trang, an old pottery village about fifteen kilometres from the centre of Ha Noi. You can get there by bus, by motorbike, or even by boat along the Red River. Visitors can walk around the pottery market and watch the locals make bowls and vases. You can also make your own pot and take it home!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Giethoorn is a quiet village in the Netherlands. The old part has no roads, so people travel by boat along its canals. Visitors love its old farmhouses, green gardens and small wooden bridges. You can rent a small boat and explore the village yourself.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u2-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "What a beautiful kite!",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "You look great in that shirt.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "You really have a nice bike.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Thank you. I'm glad you like it.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "It's very kind of you to say so.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "My dad made it for me.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u2-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "What a beautiful kite!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "What a beautiful kite!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "You look great in that shirt.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "You look great in that shirt.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "You really have a nice bike.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "You really have a nice bike.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Thank you. I'm glad you like it.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Thank you. I'm glad you like it.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It's very kind of you to say so.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It's very kind of you to say so.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "My dad made it for me.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "My dad made it for me.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "What a beautiful kite!",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "You look great in that shirt.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "You really have a nice bike.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Thank you. I'm glad you like it.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "It's very kind of you to say so.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My dad made it for me.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u2-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My name is Thu, and I live in a small village in Quang Nam Province. A wide river flows past the village, and green rice fields stretch to the mountains. Life here is quiet and simple.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Most villagers are farmers. They cultivate rice, grow vegetables and raise cattle. Some families have orchards full of mango and banana trees. In the flood season, the river becomes very high, so people help each other move their animals to safer places.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Children here are busy too. After school, we feed the chickens, herd the cows or help our parents in the fields. In the evening, we play football on the river bank.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "What I like most about my village is the people. Everyone knows everyone, and neighbours often share food. I hope my village will always stay this peaceful.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u2-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My name is Thu, and I live in a small village in Quang Nam Province. A wide river flows past the village, and green rice fields stretch to the mountains. Life here is quiet and simple.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Most villagers are farmers. They cultivate rice, grow vegetables and raise cattle. Some families have orchards full of mango and banana trees. In the flood season, the river becomes very high, so people help each other move their animals to safer places.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Children here are busy too. After school, we feed the chickens, herd the cows or help our parents in the fields. In the evening, we play football on the river bank.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "What I like most about my village is the people. Everyone knows everyone, and neighbours often share food. I hope my village will always stay this peaceful.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u2-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "stretch to the mountains",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "cultivate rice",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "raise cattle",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "the flood season",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "help each other",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "share food with neighbours",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u2-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "stretch to the mountains",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "stretch to the mountains",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "cultivate rice",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "cultivate rice",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "raise cattle",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "raise cattle",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the flood season",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the flood season",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "help each other",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "help each other",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "share food with neighbours",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "share food with neighbours",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "stretch to the mountains",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "cultivate rice",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "raise cattle",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "the flood season",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "help each other",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "share food with neighbours",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u2-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "I've lived in this village all my life. I love it because everyone helps each other. When a storm damaged my house, my neighbours came and fixed the roof with me.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "To be honest, I don't like living here very much. There isn't a good library or a cinema, and the bus only comes twice a day. It's hard for teenagers like me.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I moved here from the city two years ago. The air is cleaner, food is cheaper, and life is much less stressful. But we must protect the rivers and forests, or the countryside will lose its beauty.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u2-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "I've lived in this village all my life. I love it because everyone helps each other. When a storm damaged my house, my neighbours came and fixed the roof with me.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "To be honest, I don't like living here very much. There isn't a good library or a cinema, and the bus only comes twice a day. It's hard for teenagers like me.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I moved here from the city two years ago. The air is cleaner, food is cheaper, and life is much less stressful. But we must protect the rivers and forests, or the countryside will lose its beauty.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u2-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a sense of community",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "low cost of living",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "poor means of transport",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "not many places for entertainment",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "fresh air",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "protect nature",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u2-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a sense of community",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a sense of community",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "low cost of living",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "low cost of living",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "poor means of transport",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "poor means of transport",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "not many places for entertainment",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "not many places for entertainment",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "fresh air",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "fresh air",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "protect nature",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "protect nature",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a sense of community",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "low cost of living",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "poor means of transport",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "not many places for entertainment",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "fresh air",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u2-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "protect nature",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u3-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good morning, class. You all look tired today. Is everything OK?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "We're fine, Ms Ha. We just have three midterm tests this week, so we feel stressed.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I understand. Tests can put a lot of pressure on you. Try to sleep well and take short breaks.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We also started a class forum online. Now we can share notes and ask each other questions.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That's a great idea! What about school clubs? Have you joined any?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I joined the chess club, and Lucy joined the new arts and crafts club.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We make cards and paper lanterns. It helps me relax after studying.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u3-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good morning, class. You all look tired today. Is everything OK?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "We're fine, Ms Ha. We just have three midterm tests this week, so we feel stressed.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I understand. Tests can put a lot of pressure on you. Try to sleep well and take short breaks.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We also started a class forum online. Now we can share notes and ask each other questions.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That's a great idea! What about school clubs? Have you joined any?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I joined the chess club, and Lucy joined the new arts and crafts club.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We make cards and paper lanterns. It helps me relax after studying.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u3-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "school club",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "arts and crafts club",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "class forum",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "feel stressed",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "pressure from parents and friends",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "midterm test",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u3-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "school club",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "school club",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "arts and crafts club",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "arts and crafts club",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "class forum",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "class forum",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "feel stressed",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "feel stressed",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pressure from parents and friends",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pressure from parents and friends",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "midterm test",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "midterm test",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "school club",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "arts and crafts club",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "class forum",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "feel stressed",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "pressure from parents and friends",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "midterm test",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u3-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi, I'm Nga. Like many teens, I use social media every day. In the morning, I log on to my account and check notifications from my friends. I usually upload photos of my drawings, and people leave nice comments. At school, my class uses a group chat to share homework and connect with each other. But last month I had a problem. I spent too much time browsing videos, so I couldn't concentrate on my lessons. Now I have a rule: I only go online for thirty minutes after dinner. I also turn off my phone when I study. My marks are better, and I feel less stressed.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u3-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi, I'm Nga. Like many teens, I use social media every day. In the morning, I log on to my account and check notifications from my friends. I usually upload photos of my drawings, and people leave nice comments. At school, my class uses a group chat to share homework and connect with each other. But last month I had a problem. I spent too much time browsing videos, so I couldn't concentrate on my lessons. Now I have a rule: I only go online for thirty minutes after dinner. I also turn off my phone when I study. My marks are better, and I feel less stressed.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u3-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "upload a photo",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "browse a website",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "check notifications",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "log on to an account",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "connect with friends",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "concentrate on",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u3-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "upload a photo",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "upload a photo",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "browse a website",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "browse a website",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "check notifications",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "check notifications",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "log on to an account",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "log on to an account",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "connect with friends",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "connect with friends",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "concentrate on",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "concentrate on",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "upload a photo",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "browse a website",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "check notifications",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "log on to an account",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "connect with friends",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "concentrate on",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u3-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Tom, are you joining the science club this year?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I'd like to, but I don't have much time. I have extra classes on Tuesdays and Thursdays.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The club meets on Saturday mornings, so you can still come.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Really? Then I'll join, and I'll bring my brother too. He loves robots.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Great. We need more members; otherwise, the club may close.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Why? Isn't it popular?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "It's popular with older students; however, many younger students don't know about it.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Let's make a poster, or we can post about it on the school forum.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u3-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Tom, are you joining the science club this year?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I'd like to, but I don't have much time. I have extra classes on Tuesdays and Thursdays.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The club meets on Saturday mornings, so you can still come.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Really? Then I'll join, and I'll bring my brother too. He loves robots.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Great. We need more members; otherwise, the club may close.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Why? Isn't it popular?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "It's popular with older students; however, many younger students don't know about it.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Let's make a poster, or we can post about it on the school forum.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u3-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "and",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "but",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "so",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "or",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "however",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "otherwise",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u3-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "and",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "and",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "but",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "but",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "so",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "so",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "or",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "or",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "however",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "however",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "otherwise",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "otherwise",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "and",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "but",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "so",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "or",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "however",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "otherwise",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u3-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Duy, 14.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I watch science videos on YouTube almost every evening. Sometimes I upload short clips of my experiments, and my classmates leave comments.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Hana, 13.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I love Instagram because it's easy to use. I post photos of my cakes and check my notifications after dinner.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Ben, 14.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I use Messenger to discuss group projects with my classmates. It's faster than email, and we can share files quickly.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Thao, 13.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I don't use social media much. I log on to Facebook once a week to read news on my school's page. I prefer reading books.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u3-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Duy, 14.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I watch science videos on YouTube almost every evening. Sometimes I upload short clips of my experiments, and my classmates leave comments.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Hana, 13.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I love Instagram because it's easy to use. I post photos of my cakes and check my notifications after dinner.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Ben, 14.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I use Messenger to discuss group projects with my classmates. It's faster than email, and we can share files quickly.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Thao, 13.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I don't use social media much. I log on to Facebook once a week to read news on my school's page. I prefer reading books.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u3-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Can you help me, please?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Could you show me the way, please?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Can I borrow your pen?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Certainly.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Sure, no problem.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Sorry, I can't.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u3-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Can you help me, please?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Can you help me, please?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Could you show me the way, please?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Could you show me the way, please?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Can I borrow your pen?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Can I borrow your pen?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Certainly.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Certainly.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sure, no problem.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sure, no problem.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sorry, I can't.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sorry, I can't.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Can you help me, please?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Could you show me the way, please?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Can I borrow your pen?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Certainly.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Sure, no problem.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Sorry, I can't.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u3-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "This term, Hoa Sen Lower Secondary School is offering five clubs for students in grades 6 to 9.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The robotics club meets on Wednesdays from 4:30 to 6:00 p.m. in the science lab. Members build simple robots and take part in a city competition in May. Mr Tuan, our physics teacher, coaches the club.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The football club trains on Tuesday and Friday afternoons. It helps members keep fit and learn teamwork.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "If you are interested in art, try the arts and crafts club. Members make cards, lanterns and gifts for children in a local hospital, so they also do community service.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "There are also an English club and a chess club for students who enjoy speaking and thinking games.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Joining a club is a great way to make new friends and relax after lessons. Sign up with your class teacher before 15 September!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u3-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "This term, Hoa Sen Lower Secondary School is offering five clubs for students in grades 6 to 9.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The robotics club meets on Wednesdays from 4:30 to 6:00 p.m. in the science lab. Members build simple robots and take part in a city competition in May. Mr Tuan, our physics teacher, coaches the club.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The football club trains on Tuesday and Friday afternoons. It helps members keep fit and learn teamwork.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "If you are interested in art, try the arts and crafts club. Members make cards, lanterns and gifts for children in a local hospital, so they also do community service.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "There are also an English club and a chess club for students who enjoy speaking and thinking games.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Joining a club is a great way to make new friends and relax after lessons. Sign up with your class teacher before 15 September!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u3-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "sign up for a club",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "take part in a competition",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "keep fit",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "learn teamwork",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "do community service",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "coach a club",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u3-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "sign up for a club",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "sign up for a club",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "take part in a competition",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "take part in a competition",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "keep fit",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "keep fit",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "learn teamwork",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "learn teamwork",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "do community service",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "do community service",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "coach a club",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "coach a club",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "sign up for a club",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "take part in a competition",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "keep fit",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "learn teamwork",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "do community service",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "coach a club",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u3-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Welcome to our school's Talk It Out corner. Who wants to share first?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Me. My parents want me to study maths every evening, but I prefer music. I feel a lot of pressure.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Try talking to them calmly. Show them what you have done in music, so they can understand your interests.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I spend too much time on social media, and I often stay up late. I'm always tired at school.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Turn off your phone at nine p.m., and keep it outside your bedroom. Good sleep will help you a lot.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Thanks, Ms Lan. I feel better already.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u3-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Welcome to our school's Talk It Out corner. Who wants to share first?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Me. My parents want me to study maths every evening, but I prefer music. I feel a lot of pressure.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Try talking to them calmly. Show them what you have done in music, so they can understand your interests.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I spend too much time on social media, and I often stay up late. I'm always tired at school.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Turn off your phone at nine p.m., and keep it outside your bedroom. Good sleep will help you a lot.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Thanks, Ms Lan. I feel better already.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u3-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "peer pressure",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "stay up late",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "turn off your phone",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "talk to someone you trust",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "stay calm",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "deal with stress",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u3-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "peer pressure",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "peer pressure",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "stay up late",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "stay up late",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "turn off your phone",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "turn off your phone",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "talk to someone you trust",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "talk to someone you trust",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "stay calm",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "stay calm",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "deal with stress",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "deal with stress",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "peer pressure",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "stay up late",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "turn off your phone",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "talk to someone you trust",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "stay calm",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u3-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "deal with stress",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/ur1-review_skills.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Vy, you moved from Da Nang to your grandparents' village last year. Do you miss the city?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Sometimes. In the city, there were lots of places for entertainment, like cinemas and shopping centres.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "And here?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Here it's quieter, but life is more peaceful. I cycle to school along the river, and the air is so fresh.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Is it hard to get around?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "A bit. There's only one bus to town every hour. But people are friendly. When my bike broke, a neighbour fixed it for free!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "So which do you prefer?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The countryside, definitely.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/ur1-review_skills.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Vy, you moved from Da Nang to your grandparents' village last year. Do you miss the city?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Sometimes. In the city, there were lots of places for entertainment, like cinemas and shopping centres.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "And here?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Here it's quieter, but life is more peaceful. I cycle to school along the river, and the air is so fresh.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Is it hard to get around?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "A bit. There's only one bus to town every hour. But people are friendly. When my bike broke, a neighbour fixed it for free!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "So which do you prefer?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The countryside, definitely.",
+    "pause": 600
+   }
+  ]
  }
 ]

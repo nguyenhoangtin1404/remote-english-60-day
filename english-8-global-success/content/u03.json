@@ -1,0 +1,281 @@
+{
+  "days": [
+    {
+      "section": "getting_started",
+      "type": "lesson",
+      "title": "Câu lạc bộ, diễn đàn lớp và áp lực thi",
+      "title_en": "School clubs, class forums and stress",
+      "phrases": [
+        ["school club", "câu lạc bộ ở trường"],
+        ["arts and crafts club", "câu lạc bộ thủ công mỹ nghệ"],
+        ["class forum", "diễn đàn lớp"],
+        ["feel stressed", "cảm thấy căng thẳng"],
+        ["pressure from parents and friends", "áp lực từ bố mẹ và bạn bè"],
+        ["midterm test", "bài kiểm tra giữa kì"]
+      ],
+      "trans": [
+        "Tuần này tôi có hai bài kiểm tra giữa kì nên tôi thấy căng thẳng.",
+        "Em gái tôi tham gia câu lạc bộ thủ công mỹ nghệ.",
+        "Chúng tôi chia sẻ bài ghi chép trên diễn đàn lớp."
+      ],
+      "trans_ans": [
+        "I have two midterm tests this week, so I feel stressed.",
+        "My sister joined the arts and crafts club.",
+        "We share our notes on the class forum."
+      ],
+      "write": "Viết 3–4 câu: Bạn tham gia (hoặc muốn tham gia) câu lạc bộ nào ở trường? Điều gì làm bạn căng thẳng ở trường?",
+      "speak": "Nói 30–45 giây: Bạn dùng mạng xã hội nào? Bạn tham gia câu lạc bộ nào, vì sao? Bạn thường gặp những áp lực gì?",
+      "transcript": "Ms Ha: Good morning, class. You all look tired today. Is everything OK?\nQuan: We're fine, Ms Ha. We just have three midterm tests this week, so we feel stressed.\nMs Ha: I understand. Tests can put a lot of pressure on you. Try to sleep well and take short breaks.\nLucy: We also started a class forum online. Now we can share notes and ask each other questions.\nMs Ha: That's a great idea! What about school clubs? Have you joined any?\nQuan: I joined the chess club, and Lucy joined the new arts and crafts club.\nLucy: We make cards and paper lanterns. It helps me relax after studying.",
+      "questions": [
+        "Vì sao cả lớp thấy căng thẳng? Cô Hà khuyên gì?",
+        "Lớp đã lập gì trên mạng, để làm gì?",
+        "Quân và Lucy tham gia câu lạc bộ nào? Lucy làm gì ở câu lạc bộ?"
+      ],
+      "listen_ans": [
+        "Vì tuần này có ba bài kiểm tra giữa kì; cô khuyên ngủ đủ giấc và nghỉ giải lao ngắn.",
+        "Một diễn đàn lớp để chia sẻ bài ghi chép và hỏi nhau.",
+        "Quân: câu lạc bộ cờ vua; Lucy: câu lạc bộ thủ công mỹ nghệ, làm thiệp và đèn lồng giấy, giúp bạn ấy thư giãn."
+      ]
+    },
+    {
+      "section": "closer_look_1",
+      "type": "lesson",
+      "title": "Tuổi teen và mạng xã hội",
+      "title_en": "Teens' use of social media",
+      "phrases": [
+        ["upload a photo", "tải ảnh lên"],
+        ["browse a website", "xem, lướt một trang web"],
+        ["check notifications", "kiểm tra thông báo"],
+        ["log on to an account", "đăng nhập vào tài khoản"],
+        ["connect with friends", "kết nối với bạn bè"],
+        ["concentrate on", "tập trung vào"]
+      ],
+      "trans": [
+        "Tôi kiểm tra thông báo mỗi sáng.",
+        "Anh ấy đã tải lên một bức ảnh của lớp tôi.",
+        "Tôi không thể tập trung vào bài học khi điện thoại ở gần."
+      ],
+      "trans_ans": [
+        "I check my notifications every morning.",
+        "He uploaded a photo of my class.",
+        "I can't concentrate on my lessons when my phone is near me."
+      ],
+      "pron": {
+        "sounds": ["/ʊə/", "/ɔɪ/"],
+        "words": [["tour", 0], ["boy", 1], ["sure", 0], ["coin", 1], ["pure", 0], ["noise", 1], ["cure", 0], ["enjoy", 1], ["tourist", 0], ["choice", 1]],
+        "sentences": [
+          "Are you sure the boys enjoy the noisy tour?",
+          "The tourist bought a toy boat and an old coin."
+        ]
+      },
+      "write": "Viết 4 câu về thói quen dùng mạng xã hội của bạn (hoặc một người bạn biết), dùng ít nhất 3 cụm hôm nay.",
+      "speak": "Nói 30–45 giây: Mỗi ngày bạn lên mạng bao lâu, làm những gì? Mạng xã hội có khi nào làm bạn mất tập trung không?",
+      "transcript": "Hi, I'm Nga. Like many teens, I use social media every day. In the morning, I log on to my account and check notifications from my friends. I usually upload photos of my drawings, and people leave nice comments. At school, my class uses a group chat to share homework and connect with each other. But last month I had a problem. I spent too much time browsing videos, so I couldn't concentrate on my lessons. Now I have a rule: I only go online for thirty minutes after dinner. I also turn off my phone when I study. My marks are better, and I feel less stressed.",
+      "questions": [
+        "Buổi sáng Nga làm gì trên mạng? Bạn ấy thường tải lên ảnh gì?",
+        "Tháng trước Nga gặp vấn đề gì?",
+        "Bây giờ Nga có quy tắc gì, và kết quả ra sao?"
+      ],
+      "listen_ans": [
+        "Đăng nhập tài khoản và kiểm tra thông báo của bạn bè; tải ảnh tranh mình vẽ.",
+        "Xem video quá nhiều nên không tập trung được vào bài học.",
+        "Chỉ lên mạng 30 phút sau bữa tối và tắt điện thoại khi học; điểm tốt hơn, bớt căng thẳng."
+      ]
+    },
+    {
+      "section": "closer_look_2",
+      "type": "lesson",
+      "title": "Câu đơn và câu ghép",
+      "title_en": "Simple sentences and compound sentences",
+      "phrases": [
+        ["…, and …", "và (nối hai mệnh đề)"],
+        ["…, but …", "nhưng"],
+        ["…, so …", "vì vậy, nên"],
+        ["…, or …", "hoặc"],
+        ["…; however, …", "tuy nhiên"],
+        ["…; otherwise, …", "nếu không thì"]
+      ],
+      "grammar": {
+        "title": "Câu đơn và câu ghép",
+        "rules": [
+          "Câu đơn có một mệnh đề độc lập: Minh has some problems with his schoolwork.",
+          "Câu ghép có từ hai mệnh đề độc lập trở lên, nối bằng liên từ for, and, but, or, so (thường có dấu phẩy trước liên từ).",
+          "Hoặc nối bằng trạng từ liên kết however, therefore, otherwise: dấu chấm phẩy đứng trước, dấu phẩy đứng sau."
+        ],
+        "examples": [
+          "Lan likes music, but she can't sing.",
+          "He studied hard; therefore, he passed the test.",
+          "Hurry up; otherwise, you'll be late."
+        ]
+      },
+      "trans": [
+        "Lan thích âm nhạc nhưng bạn ấy không biết hát.",
+        "Trời mưa to, vì vậy chúng tôi ở nhà.",
+        "Hãy học chăm chỉ; nếu không, bạn sẽ trượt."
+      ],
+      "trans_ans": [
+        "Lan likes music, but she can't sing.",
+        "It rained heavily, so we stayed at home.",
+        "Study hard; otherwise, you will fail."
+      ],
+      "write": "Viết 4 câu ghép về một ngày ở trường, mỗi câu dùng một từ nối khác nhau (and, but, so, or, however, therefore, otherwise).",
+      "speak": "Nói 30–45 giây về câu lạc bộ bạn thích, dùng ít nhất 3 câu ghép (…, so … / …, but … / …; however, …).",
+      "transcript": "Vy: Tom, are you joining the science club this year?\nTom: I'd like to, but I don't have much time. I have extra classes on Tuesdays and Thursdays.\nVy: The club meets on Saturday mornings, so you can still come.\nTom: Really? Then I'll join, and I'll bring my brother too. He loves robots.\nVy: Great. We need more members; otherwise, the club may close.\nTom: Why? Isn't it popular?\nVy: It's popular with older students; however, many younger students don't know about it.\nTom: Let's make a poster, or we can post about it on the school forum.",
+      "questions": [
+        "Vì sao lúc đầu Tom ngần ngại?",
+        "Câu lạc bộ khoa học họp khi nào? Tom quyết định thế nào?",
+        "Vì sao câu lạc bộ cần thêm thành viên, và hai bạn định làm gì?"
+      ],
+      "listen_ans": [
+        "Vì Tom học thêm vào thứ Ba và thứ Năm, không có nhiều thời gian.",
+        "Sáng thứ Bảy; Tom tham gia và rủ cả em trai thích rô-bốt.",
+        "Nếu không đủ thành viên câu lạc bộ có thể phải đóng, vì nhiều học sinh nhỏ tuổi chưa biết đến; hai bạn định làm poster hoặc đăng lên diễn đàn trường."
+      ]
+    },
+    {
+      "section": "communication",
+      "type": "lesson",
+      "title": "Đưa ra lời nhờ, lời đề nghị",
+      "title_en": "Making requests",
+      "phrases": [
+        ["Can you help me, please?", "Bạn giúp mình được không?"],
+        ["Could you show me the way, please?", "Bạn làm ơn chỉ đường giúp mình được không? (lịch sự hơn)"],
+        ["Can I borrow your pen?", "Mình mượn bút của bạn được không?"],
+        ["Certainly.", "Được chứ, chắc chắn rồi."],
+        ["Sure, no problem.", "Được, không vấn đề gì."],
+        ["Sorry, I can't.", "Xin lỗi, mình không thể."]
+      ],
+      "trans": [
+        "Bạn làm ơn chỉ đường đến thư viện được không?",
+        "Mình mượn cuốn sách của bạn được không?"
+      ],
+      "trans_ans": [
+        "Could you show me the way to the library, please?",
+        "Can I borrow your book?"
+      ],
+      "write": "Viết một đoạn hội thoại 4–6 lượt: nhờ một bạn cùng lớp hoặc thầy cô giúp một việc (cho mượn sách, góp ý dự án khoa học, chỉ đường); người kia đồng ý hoặc từ chối lịch sự.",
+      "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai): đưa ra lời nhờ trong 3 tình huống: mượn sách của bạn, xin lời khuyên làm dự án khoa học, hỏi đường đến phòng thư viện. Sau đó nói: bạn dùng mạng xã hội nào nhiều nhất, để làm gì?",
+      "transcript": "Duy, 14: I watch science videos on YouTube almost every evening. Sometimes I upload short clips of my experiments, and my classmates leave comments.\nHana, 13: I love Instagram because it's easy to use. I post photos of my cakes and check my notifications after dinner.\nBen, 14: I use Messenger to discuss group projects with my classmates. It's faster than email, and we can share files quickly.\nThao, 13: I don't use social media much. I log on to Facebook once a week to read news on my school's page. I prefer reading books.",
+      "questions": [
+        "Duy làm gì trên YouTube?",
+        "Vì sao Hana thích Instagram? Bạn ấy đăng gì?",
+        "Ben dùng Messenger để làm gì? Ai ít dùng mạng xã hội nhất, và dùng thế nào?"
+      ],
+      "listen_ans": [
+        "Xem video khoa học gần như mỗi tối, đôi khi tải lên clip thí nghiệm của mình.",
+        "Vì dễ dùng; đăng ảnh bánh mình làm và xem thông báo sau bữa tối.",
+        "Ben bàn dự án nhóm với bạn cùng lớp (nhanh hơn email); Thảo ít dùng nhất: mỗi tuần vào Facebook một lần để đọc tin trên trang của trường."
+      ]
+    },
+    {
+      "section": "skills_1",
+      "type": "lesson",
+      "title": "Đọc: hoạt động câu lạc bộ ở trường",
+      "title_en": "Reading about school club activities",
+      "phrases": [
+        ["sign up for a club", "đăng ký vào câu lạc bộ"],
+        ["take part in a competition", "tham gia một cuộc thi"],
+        ["keep fit", "giữ gìn sức khoẻ, giữ dáng"],
+        ["learn teamwork", "học cách làm việc nhóm"],
+        ["do community service", "làm việc phục vụ cộng đồng"],
+        ["coach a club", "hướng dẫn, huấn luyện một câu lạc bộ"]
+      ],
+      "trans": [
+        "Tôi muốn đăng ký câu lạc bộ bóng đá để giữ gìn sức khoẻ.",
+        "Các thành viên làm việc phục vụ cộng đồng."
+      ],
+      "trans_ans": [
+        "I want to sign up for the football club to keep fit.",
+        "The members do community service."
+      ],
+      "reading": "This term, Hoa Sen Lower Secondary School is offering five clubs for students in grades 6 to 9.\nThe robotics club meets on Wednesdays from 4:30 to 6:00 p.m. in the science lab. Members build simple robots and take part in a city competition in May. Mr Tuan, our physics teacher, coaches the club.\nThe football club trains on Tuesday and Friday afternoons. It helps members keep fit and learn teamwork.\nIf you are interested in art, try the arts and crafts club. Members make cards, lanterns and gifts for children in a local hospital, so they also do community service.\nThere are also an English club and a chess club for students who enjoy speaking and thinking games.\nJoining a club is a great way to make new friends and relax after lessons. Sign up with your class teacher before 15 September!",
+      "transcript": "This term, Hoa Sen Lower Secondary School is offering five clubs for students in grades 6 to 9.\nThe robotics club meets on Wednesdays from 4:30 to 6:00 p.m. in the science lab. Members build simple robots and take part in a city competition in May. Mr Tuan, our physics teacher, coaches the club.\nThe football club trains on Tuesday and Friday afternoons. It helps members keep fit and learn teamwork.\nIf you are interested in art, try the arts and crafts club. Members make cards, lanterns and gifts for children in a local hospital, so they also do community service.\nThere are also an English club and a chess club for students who enjoy speaking and thinking games.\nJoining a club is a great way to make new friends and relax after lessons. Sign up with your class teacher before 15 September!",
+      "questions": [
+        "Câu lạc bộ rô-bốt họp khi nào, ở đâu? Thành viên làm gì?",
+        "Thành viên câu lạc bộ thủ công mỹ nghệ làm gì?",
+        "Muốn tham gia câu lạc bộ thì làm thế nào, trước ngày nào?"
+      ],
+      "listen_ans": [
+        "Thứ Tư, 4:30–6:00 chiều ở phòng thí nghiệm khoa học; làm rô-bốt đơn giản và thi cấp thành phố vào tháng Năm.",
+        "Làm thiệp, đèn lồng và quà tặng trẻ em ở bệnh viện địa phương (làm việc phục vụ cộng đồng).",
+        "Đăng ký với giáo viên chủ nhiệm trước ngày 15 tháng 9."
+      ],
+      "write": "Trả lời bằng 2–3 câu: Trong năm câu lạc bộ ở bài đọc, bạn muốn tham gia câu lạc bộ nào nhất? Vì sao?",
+      "speak": "Hỏi – đáp (với bạn, hoặc tự hỏi tự trả lời) về một câu lạc bộ ở trường: What time does it meet? Where does it meet? Who coaches it? What are the benefits?"
+    },
+    {
+      "section": "skills_2",
+      "type": "lesson",
+      "title": "Nghe và viết: căng thẳng tuổi teen",
+      "title_en": "Teen stress",
+      "phrases": [
+        ["peer pressure", "áp lực từ bạn bè đồng trang lứa"],
+        ["stay up late", "thức khuya"],
+        ["turn off your phone", "tắt điện thoại"],
+        ["talk to someone you trust", "nói chuyện với người mình tin tưởng"],
+        ["stay calm", "giữ bình tĩnh"],
+        ["deal with stress", "đối phó với căng thẳng"]
+      ],
+      "trans": [
+        "Tôi thường thức khuya để học bài.",
+        "Khi căng thẳng, hãy nói chuyện với người bạn tin tưởng."
+      ],
+      "trans_ans": [
+        "I often stay up late to study.",
+        "When you feel stressed, talk to someone you trust."
+      ],
+      "write": "Viết đoạn văn về nguyên nhân khiến bạn căng thẳng và cách bạn giải quyết. Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+      "write_frame": {
+        "open": "Here are the causes of my stress and the ways I deal with it.",
+        "close": "Now I feel much better."
+      },
+      "speak": "Nói 30 giây: Điều gì làm bạn căng thẳng nhất? Bạn làm gì để thấy khá hơn?",
+      "transcript": "Ms Lan: Welcome to our school's Talk It Out corner. Who wants to share first?\nKhoa: Me. My parents want me to study maths every evening, but I prefer music. I feel a lot of pressure.\nMs Lan: Try talking to them calmly. Show them what you have done in music, so they can understand your interests.\nLinh: I spend too much time on social media, and I often stay up late. I'm always tired at school.\nMs Lan: Turn off your phone at nine p.m., and keep it outside your bedroom. Good sleep will help you a lot.\nKhoa: Thanks, Ms Lan. I feel better already.",
+      "questions": [
+        "Khoa gặp áp lực gì?",
+        "Cô Lan khuyên Khoa làm gì?",
+        "Linh gặp vấn đề gì, và cô Lan khuyên gì?"
+      ],
+      "listen_ans": [
+        "Bố mẹ muốn Khoa học toán mỗi tối, nhưng Khoa thích âm nhạc hơn.",
+        "Nói chuyện bình tĩnh với bố mẹ, cho bố mẹ xem những gì mình đã làm về âm nhạc để bố mẹ hiểu sở thích của mình.",
+        "Dùng mạng xã hội quá nhiều, hay thức khuya nên luôn mệt ở trường; tắt điện thoại lúc 9 giờ tối và để điện thoại ngoài phòng ngủ."
+      ]
+    },
+    {
+      "section": "looking_back",
+      "type": "lookingback",
+      "title": "Ôn tập Unit 3",
+      "exercises": [
+        { "q": "I ___ my notifications every morning before school.", "options": ["check", "browse", "upload"], "ans": "check" },
+        { "q": "Many teens feel ___ from their parents to get good marks.", "options": ["pressure", "forum", "club"], "ans": "pressure" },
+        { "q": "We share our English essays on the class ___.", "options": ["forum", "coach", "bully"], "ans": "forum" },
+        { "q": "She is good at drawing, ___ she joined the arts and crafts club.", "options": ["so", "but", "or"], "ans": "so" },
+        { "q": "Turn off your phone; ___, you can't concentrate.", "options": ["otherwise", "however", "therefore"], "ans": "otherwise" },
+        { "q": "Which word has the sound /ɔɪ/ ?", "options": ["tour", "boy", "sure"], "ans": "boy" }
+      ]
+    },
+    {
+      "section": "project",
+      "type": "project",
+      "title": "Dự án: câu lạc bộ mơ ước",
+      "intro": "Làm theo nhóm: nghĩ ra một câu lạc bộ nhóm muốn có ở trường, làm poster giới thiệu rồi trình bày trước lớp.",
+      "steps": [
+        "Cả nhóm trả lời: What club is it? What activities will the club have?",
+        "Thống nhất: How often will the club meet? When and where?",
+        "Mỗi bạn viết 1 câu: What will you contribute to the club?",
+        "Làm poster và giới thiệu 1–2 phút, ví dụ: Our club is… It meets… Members will… Join us because…"
+      ],
+      "can_do": [
+        "use the words about teen school clubs, teens' use of social media and teen stress",
+        "say the sounds /ʊə/ and /ɔɪ/ correctly in words and sentences",
+        "use simple sentences and compound sentences",
+        "make requests",
+        "read about school club activities",
+        "ask and answer questions about school clubs",
+        "listen to a talk about teen stress",
+        "write a paragraph about the causes of my stress and how I deal with it"
+      ]
+    }
+  ]
+}
