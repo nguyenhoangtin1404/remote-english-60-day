@@ -3,7 +3,7 @@
    Nội dung sinh từ content/content.json (chung với bản in) → data.js. */
 (function () {
   'use strict';
-  var DAYS = window.DAYS || [], WEEKS = window.WEEKS || {};
+  var DAYS = window.DAYS || [], UNITS = window.UNITS || {};
   var KEY = 'e8gs_progress_v1';
   var DAY_MS = 864e5, SRS_GAP = [0, 1, 3, 7, 14, 30];   // khoảng ôn (ngày) theo hộp Leitner 1..5
   var app = document.getElementById('app'), side = document.getElementById('sidebar');
@@ -12,7 +12,7 @@
   var PL = NATIVE && window.Capacitor.Plugins || {};      // plugin Capacitor (Haptics, StatusBar, App, Filesystem, Share)
 
   /* ---------- state ---------- */
-  function blank() { return { days: {}, assess: { before: {}, after: {} }, srs: {}, log: {}, last: 1, lastExport: 0 }; }
+  function blank() { return { app: 'e8gs', days: {}, assess: { before: {}, after: {} }, srs: {}, log: {}, last: 1, lastExport: 0 }; }
   function fix(s) { s.days = s.days || {}; s.assess = s.assess || {}; s.assess.before = s.assess.before || {}; s.assess.after = s.assess.after || {}; s.srs = s.srs || {}; s.log = s.log || {}; return s; }
   var S = load();
   function load() { try { var s = JSON.parse(localStorage.getItem(KEY)); if (s && s.days) return fix(s); } catch (e) {} return blank(); }
@@ -28,7 +28,13 @@
   function words(s) { var m = String(s || '').trim().match(/\S+/g); return m ? m.length : 0; }
   function today() { var d = new Date(); d.setHours(0, 0, 0, 0); return d.getTime(); }
   function doneCount() { return DAYS.filter(function (d) { return S.days[d.day] && S.days[d.day].done; }).length; }
-  function typeLabel(t) { return { lesson: 'Bài học', rest: 'Nghỉ · Pro-tip', review: 'Ôn tập', capstone: 'Capstone' }[t] || t; }
+  function typeLabel(t) { return { lesson: 'Bài học', lookingback: 'Ôn tập Unit', project: 'Dự án', review: 'Review' }[t] || t; }
+  var SECTIONS = { getting_started: 'Getting Started', closer_look_1: 'A Closer Look 1', closer_look_2: 'A Closer Look 2', communication: 'Communication',
+    skills_1: 'Skills 1', skills_2: 'Skills 2', looking_back: 'Looking Back', project: 'Project', review_language: 'Review – Language', review_skills: 'Review – Skills' };
+  function sectionLabel(sec) { return SECTIONS[sec] || ''; }
+  function isReviewUnit(id) { return /^R/.test(id); }
+  function unitLabel(id) { var u = UNITS[id] || {}; return isReviewUnit(id) ? (u.name || id) : 'Unit ' + id + ' · ' + (u.name || ''); }
+  function dayKicker(d) { return 'Ngày ' + d.day + ' · ' + (sectionLabel(d.section) || typeLabel(d.type)); }
   function sum(a) { return a.reduce(function (x, y) { return x + y; }, 0); }
   function ic(name, cls) { return '<svg class="ic' + (cls ? ' ' + cls : '') + '" aria-hidden="true"><use href="#i-' + name + '"/></svg>'; }
   function nextDay() { return DAYS.filter(function (d) { return !(S.days[d.day] && S.days[d.day].done); })[0]; }
@@ -147,13 +153,13 @@
     var h = navLink('#/', 'house', 'Hôm nay', cur === 'home') + navLink('#/map', 'map', 'Lộ trình', cur === 'map') +
       navLink('#/srs', 'repeat', 'Ôn tập', cur === 'srs', due ? '<span class="tag due">' + due + '</span>' : '') +
       navLink('#/settings', 'settings', 'Cài đặt', cur === 'settings' || cur === 'assess');
-    var w = 0;
+    var w = null;
     DAYS.forEach(function (d) {
-      if (d.week !== w) { w = d.week; h += '<div class="wk">' + (w === 9 ? 'Capstone' : 'Tuần ' + w) + ' · ' + esc(WEEKS[w] || '') + '</div>'; }
+      if (d.unit !== w) { w = d.unit; h += '<div class="wk">' + esc(unitLabel(w)) + '</div>'; }
       var st = S.days[d.day] || {};
-      var tag = d.type === 'rest' ? 'tip' : d.type === 'review' ? 'ôn' : d.type === 'capstone' ? 'cap' : '';
+      var tag = d.type === 'lookingback' ? 'ôn' : d.type === 'project' ? 'dự án' : d.type === 'review' ? 'review' : '';
       h += '<a class="dl' + (st.done ? ' done' : '') + (cur === d.day ? ' active' : '') + '" href="#/day/' + d.day + '"' + (cur === d.day ? ' aria-current="page"' : '') + '>' +
-        '<span class="n">' + (st.done ? ic('check') + '<span class="sr">đã xong</span>' : d.day) + '</span><span class="t">' + esc(d.title) + '</span>' +
+        '<span class="n">' + (st.done ? ic('check') + '<span class="sr">đã xong</span>' : d.day) + '</span><span class="t">' + esc(sectionLabel(d.section) || d.title) + '</span>' +
         (tag ? '<span class="tag">' + tag + '</span>' : '') + '</a>';
     });
     side.innerHTML = h;
@@ -163,7 +169,7 @@
     backBtn.hidden = !sub; backBtn.href = isDay ? '#/map' : '#/settings';
     backBtn.setAttribute('aria-label', isDay ? 'Quay lại lộ trình' : 'Quay lại cài đặt');
     document.querySelector('.topbar').classList.toggle('has-back', sub);
-    brand.textContent = isDay ? 'Ngày ' + cur + ' / 60' : cur === 'assess' ? 'Tự đánh giá' : 'Tiếng Anh 8';
+    brand.textContent = isDay ? 'Ngày ' + cur + ' / ' + DAYS.length : cur === 'assess' ? 'Tự đánh giá' : 'Tiếng Anh 8';
     topStreak.hidden = !sk.n || cur === 'home';
     topStreak.innerHTML = ic('flame', sk.today ? 'fill' : '') + '<span class="num">' + sk.n + '</span><span class="sr"> ngày học liên tiếp</span>';
 
@@ -210,14 +216,14 @@
       '<a class="streak' + (sk.today ? ' on' : '') + '" href="#/settings" aria-label="Chuỗi ' + sk.n + ' ngày học liên tiếp">' + ic('flame') + '<b class="num">' + sk.n + '</b><span>ngày liên tiếp</span></a></div>';
     if (nx) {
       var steps = dayProgress(nx), started = steps.some(function (s) { return s[1]; });
-      h += '<section class="today" aria-labelledby="tdT"><div class="kicker">Ngày ' + nx.day + ' · ' + typeLabel(nx.type) + '</div><h2 id="tdT">' + esc(nx.title) + '</h2>' +
+      h += '<section class="today" aria-labelledby="tdT"><div class="kicker">' + esc(dayKicker(nx)) + ' · ' + esc(unitLabel(nx.unit)) + '</div><h2 id="tdT">' + esc(nx.title) + '</h2>' +
         (nx.title_en ? '<div class="en" lang="en">' + esc(nx.title_en) + '</div>' : '') +
         '<div class="steps" style="--n:' + steps.length + '" role="list" aria-label="Tiến độ bài hôm nay">' + steps.map(function (s) {
           return '<div role="listitem" class="' + (s[1] ? 'done' : '') + '"><i></i><span>' + s[0] + '</span><span class="sr">' + (s[1] ? ' – đã xong' : ' – chưa làm') + '</span></div>';
         }).join('') + '</div>' +
         '<a class="btn lg block" href="#/day/' + nx.day + '">' + (started ? 'Học tiếp' : c ? 'Bắt đầu ngày ' + nx.day : 'Bắt đầu khoá học') + ic('arrow-right') + '</a></section>';
     } else {
-      h += '<section class="today"><div class="done-all">' + ic('trophy') + '<div><h2>Bạn đã hoàn thành 60 ngày!</h2><div class="en">Chấm cột Cuối khoá để thấy mình tiến bộ bao nhiêu.</div></div></div>' +
+      h += '<section class="today"><div class="done-all">' + ic('trophy') + '<div><h2>Bạn đã học hết sách!</h2><div class="en">Chấm cột Cuối khoá để thấy mình tiến bộ bao nhiêu.</div></div></div>' +
         '<a class="btn lg block" href="#/assess">Tự đánh giá cuối khoá' + ic('arrow-right') + '</a></section>';
     }
 
@@ -252,31 +258,31 @@
       '<div class="tip"><b class="h">10 phút — Nói và tự sửa</b>Ghi âm 60–90 giây, nghe lại, sửa 1–2 lỗi rồi nói lại lần 2.</div></div></div>';
   }
 
-  /* ---------- Lộ trình: lưới 60 ô ---------- */
+  /* ---------- Lộ trình: mỗi Unit/Review một nhóm ô ---------- */
   function renderMap() {
-    document.title = 'Lộ trình 60 ngày — Tiếng Anh 8';
+    document.title = 'Lộ trình — Tiếng Anh 8';
     var c = doneCount(), nx = nextDay();
-    var h = '<h1 class="page-title">Lộ trình 60 ngày</h1><div class="map-sum"><div class="bar" role="progressbar" aria-label="Số ngày đã hoàn thành" aria-valuemin="0" aria-valuemax="' + DAYS.length + '" aria-valuenow="' + c + '">' +
+    var h = '<h1 class="page-title">Lộ trình theo sách</h1><div class="map-sum"><div class="bar" role="progressbar" aria-label="Số ngày đã hoàn thành" aria-valuemin="0" aria-valuemax="' + DAYS.length + '" aria-valuenow="' + c + '">' +
       '<i style="width:' + (c / DAYS.length * 100) + '%"></i></div><b class="num">' + c + '/' + DAYS.length + '</b></div>';
-    Object.keys(WEEKS).forEach(function (wk) {
-      var ds = DAYS.filter(function (d) { return d.week === +wk; });
+    Object.keys(UNITS).forEach(function (wk) {
+      var ds = DAYS.filter(function (d) { return d.unit === wk; });
       var dn = ds.filter(function (d) { return S.days[d.day] && S.days[d.day].done; }).length;
-      h += '<section class="week" aria-label="' + (wk === '9' ? 'Capstone' : 'Tuần ' + wk) + '"><div class="week-h"><b>' + (wk === '9' ? 'Capstone' : 'Tuần ' + wk) + '<small>' + esc(WEEKS[wk]) + '</small></b><span class="num">' + dn + '/' + ds.length + '</span></div><div class="grid7">' +
+      h += '<section class="week" aria-label="' + esc(unitLabel(wk)) + '"><div class="week-h"><b>' + esc(unitLabel(wk)) + '<small>' + esc((UNITS[wk] || {}).name_vi || '') + '</small></b><span class="num">' + dn + '/' + ds.length + '</span></div><div class="grid7 grid-unit">' +
         ds.map(function (d) {
           var st = S.days[d.day] || {}, cls = st.done ? 'done' : nx && nx.day === d.day ? 'next' : dayProgress(d).some(function (s) { return s[1]; }) ? 'started' : '';
-          var icn = d.type === 'rest' ? 'lightbulb' : d.type === 'review' ? 'repeat' : d.type === 'capstone' ? 'trophy' : '';
-          return '<a class="cell ' + cls + '" href="#/day/' + d.day + '" title="' + esc(d.title) + '" aria-label="Ngày ' + d.day + ', ' + typeLabel(d.type) + ': ' + esc(d.title) + (st.done ? ' – đã xong' : nx && nx.day === d.day ? ' – học tiếp' : '') + '">' +
+          var icn = d.type === 'lookingback' ? 'repeat' : d.type === 'project' ? 'list-checks' : d.type === 'review' ? 'trophy' : '';
+          return '<a class="cell ' + cls + '" href="#/day/' + d.day + '" title="' + esc(d.title) + '" aria-label="' + esc(dayKicker(d)) + ': ' + esc(d.title) + (st.done ? ' – đã xong' : nx && nx.day === d.day ? ' – học tiếp' : '') + '">' +
             d.day + (icn ? ic(icn) : '') + '</a>';
         }).join('') + '</div></section>';
     });
-    h += '<div class="legend" aria-hidden="true"><span><i class="d"></i>Đã xong</span><span><i class="n"></i>Học tiếp</span><span>' + ic('lightbulb') + 'Pro-tip</span><span>' + ic('repeat') + 'Ôn tập</span><span>' + ic('trophy') + 'Capstone</span></div>';
+    h += '<div class="legend" aria-hidden="true"><span><i class="d"></i>Đã xong</span><span><i class="n"></i>Học tiếp</span><span>' + ic('repeat') + 'Looking Back</span><span>' + ic('list-checks') + 'Project</span><span>' + ic('trophy') + 'Review</span></div>';
     app.innerHTML = h;
   }
 
   /* ---------- Cài đặt ---------- */
   function exportProgress() {
     S.lastExport = Date.now(); save();
-    var name = 'tien_do_english_remote_it_' + new Date().toISOString().slice(0, 10) + '.json', json = JSON.stringify(S, null, 1);
+    var name = 'tien_do_tieng_anh_8_' + new Date().toISOString().slice(0, 10) + '.json', json = JSON.stringify(S, null, 1);
     if (NATIVE) {   // WebView trong APK không tải blob được → ghi file rồi mở bảng Chia sẻ (Drive, Zalo, Gmail…)
       var P = window.Capacitor.Plugins;
       P.Filesystem.writeFile({ path: name, data: json, directory: 'CACHE', encoding: 'utf8' })
@@ -293,9 +299,9 @@
     var r = new FileReader();
     r.onload = function () {
       var s; try { s = JSON.parse(r.result); } catch (x) { toast('File không phải JSON hợp lệ'); return; }
-      var ok = s && typeof s === 'object' && s.days && typeof s.days === 'object' && !Array.isArray(s.days) &&
-        Object.keys(s.days).every(function (k) { return /^\d+$/.test(k) && +k >= 1 && +k <= 60 && typeof s.days[k] === 'object'; });
-      if (!ok) { toast('File không đúng định dạng tiến độ của workbook'); return; }
+      var ok = s && typeof s === 'object' && s.app === 'e8gs' && s.days && typeof s.days === 'object' && !Array.isArray(s.days) &&
+        Object.keys(s.days).every(function (k) { return /^\d+$/.test(k) && +k >= 1 && +k <= DAYS.length && typeof s.days[k] === 'object'; });
+      if (!ok) { toast('File này không phải tiến độ của app Tiếng Anh 8'); return; }
       var n = Object.keys(s.days).filter(function (k) { return s.days[k].done; }).length;
       if (!confirm('Nhập file này sẽ THAY THẾ toàn bộ tiến độ hiện tại (' + doneCount() + ' ngày đã xong) bằng tiến độ trong file (' + n + ' ngày đã xong). Tiếp tục?')) return;
       S = fix(s); save(); toast('Đã nhập tiến độ'); route();
@@ -399,7 +405,7 @@
 
   /* ---------- shared blocks ---------- */
   function head(d, sub) {
-    return '<div class="dayhead"><span class="badge">Ngày ' + d.day + ' · ' + typeLabel(d.type) + '</span>' +
+    return '<div class="dayhead"><span class="badge">' + esc(dayKicker(d)) + '</span>' +
       '<h1>' + esc(d.title) + '</h1>' + (d.title_en ? '<div class="en">' + esc(d.title_en) + '</div>' : '') +
       (d.tag ? '<div class="en">' + esc(d.tag) + '</div>' : '') + (sub ? '<p class="meta" style="margin:6px 0 0">' + sub + '</p>' : '') + '</div>';
   }
@@ -891,7 +897,7 @@
 
   function renderReview(d) {
     var st = D(d.day), h = head(d, '30 phút · <b>Không xem lại tài liệu trong 10 phút đầu</b> · Tự đánh giá: <span id="rubTop">__</span>/25 điểm');
-    var lessons = DAYS.filter(function (x) { return x.week === d.week && (x.type === 'lesson' || x.type === 'capstone'); });
+    var lessons = DAYS.filter(function (x) { return x.unit === d.unit && x.type === 'lesson'; });
     var cards = []; lessons.forEach(function (x) { x.phrases.forEach(function (p, i) { cards.push({ key: x.day + '-' + i, en: p[0], vn: p[1], day: x.day, src: x.phrase_audio && x.phrase_audio[i] }); }); });
     h += '<div class="card row" style="justify-content:space-between"><span id="tmr" class="meta" aria-live="polite"></span><button type="button" class="btn primary" id="tmrBtn"></button></div>';
     h += card('A', 'Nhớ lại — viết 5 cụm từ và nghĩa', 'Không mở sách hay flashcard. Ô cụm từ sẽ xanh nếu khớp một cụm từ của tuần.',
