@@ -3,8 +3,10 @@
 const fs = require('fs'), path = require('path');
 const { validate } = require('./validate');
 
+// Tên gốc của file audio cho 1 ngày, dùng chung với scripts/tts-jobs.js.
+function audioBase(unit, section) { return 'u' + String(unit).toLowerCase() + '-' + section; }
 function audioFor(root, d) {
-  const base = 'u' + d.unit.toLowerCase() + '-' + d.section, out = {};
+  const base = audioBase(d.unit, d.section), out = {};
   const has = (rel) => fs.existsSync(path.join(root, rel)) ? rel : null;
   const a = has(`audio/listening/${base}.mp3`); if (a) out.audio = a;
   const s = has(`audio/listening_slow/${base}.mp3`); if (s) out.audio_slow = s;
@@ -32,7 +34,7 @@ function build(root) {
     'window.UNITS = ' + JSON.stringify(units) + ';\nwindow.DAYS = ' + JSON.stringify(days, null, 1) + ';\n');
   return { units, days };
 }
-module.exports = { build };
+module.exports = { build, audioBase };
 
 if (require.main === module) {
   try { const r = build(path.join(__dirname, '..')); console.log('data.js: ' + Object.keys(r.units).length + ' unit/review, ' + r.days.length + ' ngày'); }

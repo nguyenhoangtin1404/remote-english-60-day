@@ -1,0 +1,1392 @@
+[
+ {
+  "out": "audio/listening/u1-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi Emma! What are you doing here?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Hi Nam. I'm looking for a cookbook. In my leisure time, I love cooking for my family.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Really? I didn't know that. I usually do puzzles. I'm looking for a new puzzle book.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "So you like spending time on your own?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Sometimes. But I also hang out with my friends. We go cycling or play football in the park.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That sounds fun. I spend too much time surfing the net and messaging friends.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Would you like to go cycling with us on Saturday morning?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, I'd love to!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u1-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi Emma! What are you doing here?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Hi Nam. I'm looking for a cookbook. In my leisure time, I love cooking for my family.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Really? I didn't know that. I usually do puzzles. I'm looking for a new puzzle book.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "So you like spending time on your own?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Sometimes. But I also hang out with my friends. We go cycling or play football in the park.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That sounds fun. I spend too much time surfing the net and messaging friends.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Would you like to go cycling with us on Saturday morning?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, I'd love to!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u1-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "in my leisure time",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "do DIY",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "do puzzles",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "surf the net",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "message friends",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "hang out with friends",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u1-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "in my leisure time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "in my leisure time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "do DIY",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "do DIY",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "do puzzles",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "do puzzles",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "surf the net",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "surf the net",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "message friends",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "message friends",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "hang out with friends",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "hang out with friends",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "in my leisure time",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "do DIY",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "do puzzles",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "surf the net",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "message friends",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "hang out with friends",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u1-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi, I'm Linh. Everyone in my family has a different hobby. My dad is crazy about fishing. He goes to the lake every Sunday morning. My mum is fond of growing flowers, so our balcony is full of colour. My little brother is into building models. He can sit for hours with his model cars. And me? I'm keen on reading comics, and I'm interested in drawing my own stories. But I'm not into fishing at all. I find it really boring! On Saturday evenings, we all cook dinner together. That's the only hobby we share.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u1-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi, I'm Linh. Everyone in my family has a different hobby. My dad is crazy about fishing. He goes to the lake every Sunday morning. My mum is fond of growing flowers, so our balcony is full of colour. My little brother is into building models. He can sit for hours with his model cars. And me? I'm keen on reading comics, and I'm interested in drawing my own stories. But I'm not into fishing at all. I find it really boring! On Saturday evenings, we all cook dinner together. That's the only hobby we share.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u1-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be fond of",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "be keen on",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "be interested in",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "be crazy about",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "be into",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "be not into",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u1-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be fond of",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be fond of",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be keen on",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be keen on",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be interested in",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be interested in",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be crazy about",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be crazy about",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be into",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be into",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be not into",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be not into",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be fond of",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be keen on",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be interested in",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be crazy about",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be into",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be not into",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u1-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Huy, do you fancy going to the cinema this weekend?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Hmm, I don't really enjoy watching films at the cinema. It's too noisy.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Oh. What do you like doing at the weekend, then?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I love to cycle around the lake. And I enjoy playing chess with my grandpa.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I prefer staying indoors. I detest getting wet in the rain!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "It will be sunny on Sunday. Why don't you join me? We can cycle and then have ice cream.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "OK, that sounds great. But I hate getting up early, so let's meet at nine.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u1-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Huy, do you fancy going to the cinema this weekend?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Hmm, I don't really enjoy watching films at the cinema. It's too noisy.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Oh. What do you like doing at the weekend, then?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I love to cycle around the lake. And I enjoy playing chess with my grandpa.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I prefer staying indoors. I detest getting wet in the rain!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "It will be sunny on Sunday. Why don't you join me? We can cycle and then have ice cream.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "OK, that sounds great. But I hate getting up early, so let's meet at nine.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u1-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "enjoy",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "fancy",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "detest",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "dislike",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "love, like",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "hate, prefer",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u1-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "enjoy",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "enjoy",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "fancy",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "fancy",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "detest",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "detest",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "dislike",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "dislike",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "love, like",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "love, like",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "hate, prefer",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "hate, prefer",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "enjoy",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "fancy",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "detest",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "dislike",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "love, like",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "hate, prefer",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u1-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Mia, 14, Australia.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I live near the beach, so I'm crazy about surfing. I go surfing with my dad every Saturday morning. It keeps me fit, and I feel free on the waves.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Arjun, 13, India.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "My favourite hobby is flying kites. My cousins and I make our own kites from paper and bamboo. In January, we join a big kite festival in our city.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Hoa, 14, Viet Nam.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I'm into baking. I usually bake cookies with my grandma on Sunday afternoons. Baking helps me relax, and my family loves eating my cakes!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u1-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Mia, 14, Australia.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I live near the beach, so I'm crazy about surfing. I go surfing with my dad every Saturday morning. It keeps me fit, and I feel free on the waves.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Arjun, 13, India.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "My favourite hobby is flying kites. My cousins and I make our own kites from paper and bamboo. In January, we join a big kite festival in our city.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Hoa, 14, Viet Nam.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I'm into baking. I usually bake cookies with my grandma on Sunday afternoons. Baking helps me relax, and my family loves eating my cakes!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u1-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Would you like to?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Do you fancy?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I'd love to.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "That's great. Thanks.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Sounds fun!",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Let's meet at",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u1-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Would you like to?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Would you like to?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Do you fancy?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Do you fancy?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'd love to.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'd love to.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "That's great. Thanks.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "That's great. Thanks.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sounds fun!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sounds fun!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Let's meet at",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Let's meet at",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Would you like to?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Do you fancy?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'd love to.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "That's great. Thanks.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Sounds fun!",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Let's meet at",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u1-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "My name is Duc, and I live in Hue with my parents and my younger sister, Vy. I love spending time with my family because it helps us connect with each other.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "On Saturday mornings, we usually go for a bike ride along the Perfume River. The air is fresh and cool, and we often stop for a bowl of noodles on the way home. In the afternoon, my mum and I do gardening on our roof. We grow tomatoes, herbs and some beautiful flowers.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "In the evening, Vy and I look for recipes online and cook dinner together. Sometimes the food is delicious; sometimes it isn't! But my favourite activity is making paper models with my dad. Last year, our model of Thien Mu Pagoda won a prize at my school's science fair. I felt so proud!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u1-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "My name is Duc, and I live in Hue with my parents and my younger sister, Vy. I love spending time with my family because it helps us connect with each other.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "On Saturday mornings, we usually go for a bike ride along the Perfume River. The air is fresh and cool, and we often stop for a bowl of noodles on the way home. In the afternoon, my mum and I do gardening on our roof. We grow tomatoes, herbs and some beautiful flowers.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "In the evening, Vy and I look for recipes online and cook dinner together. Sometimes the food is delicious; sometimes it isn't! But my favourite activity is making paper models with my dad. Last year, our model of Thien Mu Pagoda won a prize at my school's science fair. I felt so proud!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u1-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "spend time with my family",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "connect with each other",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "go for a bike ride",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "do gardening",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "look for recipes",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "win a prize",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u1-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "spend time with my family",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "spend time with my family",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "connect with each other",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "connect with each other",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "go for a bike ride",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "go for a bike ride",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "do gardening",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "do gardening",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "look for recipes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "look for recipes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "win a prize",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "win a prize",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "spend time with my family",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "connect with each other",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "go for a bike ride",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "do gardening",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "look for recipes",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "win a prize",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u1-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi Leo. When do you usually have free time?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Mostly on Sunday afternoons, after I finish my homework.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Who do you spend it with?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "With my friends from school. Sometimes we go to the sports centre to play table tennis. It's cheap, and we can play for two hours.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "What else do you do together?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "When it's rainy, I invite friends to my house. We make pancakes and play board games. On sunny days, we go for a walk around the old town and take photos. It's a great way to relax after a busy week.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u1-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi Leo. When do you usually have free time?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Mostly on Sunday afternoons, after I finish my homework.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Who do you spend it with?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "With my friends from school. Sometimes we go to the sports centre to play table tennis. It's cheap, and we can play for two hours.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "What else do you do together?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "When it's rainy, I invite friends to my house. We make pancakes and play board games. On sunny days, we go for a walk around the old town and take photos. It's a great way to relax after a busy week.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u1-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "have free time",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "invite friends to my house",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "go to the sports centre",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "go for a walk around",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "It's nice to hear from you again.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Bye for now.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u1-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "have free time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "have free time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "invite friends to my house",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "invite friends to my house",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "go to the sports centre",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "go to the sports centre",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "go for a walk around",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "go for a walk around",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It's nice to hear from you again.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It's nice to hear from you again.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Bye for now.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Bye for now.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "have free time",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "invite friends to my house",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "go to the sports centre",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "go for a walk around",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "It's nice to hear from you again.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u1-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Bye for now.",
+    "pause": 0
+   }
+  ]
+ }
+]
