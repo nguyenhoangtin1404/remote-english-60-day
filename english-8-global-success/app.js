@@ -120,9 +120,17 @@
   function srsGrade(key, ok) {
     var c = S.srs[key] || (S.srs[key] = { box: 1, due: today() });
     c.box = ok ? Math.min(5, c.box + 1) : 1;
-    c.due = today() + SRS_GAP[c.box] * DAY_MS; logActivity(); save();
+    c.due = today() + SRS_GAP[c.box] * DAY_MS; logActivity();
+    var k = dkey(new Date()); if (!S.rev || S.rev.d !== k) S.rev = { d: k, n: 0 }; S.rev.n++;
+    save();
   }
-  function srsDue() { var t = today(); return Object.keys(S.srs).filter(function (k) { return CARD[k] && S.srs[k].due <= t; }); }
+  var SRS_DAILY_MAX = 20;   // giữ phần ôn ≤ 5 phút để cả buổi không quá 30 phút
+  function srsDue() {
+    var t = today(), done = S.rev && S.rev.d === dkey(new Date()) ? S.rev.n : 0;
+    return Object.keys(S.srs).filter(function (k) { return CARD[k] && S.srs[k].due <= t; })
+      .sort(function (a, b) { return S.srs[a].box - S.srs[b].box || CARD[a].day - CARD[b].day; })
+      .slice(0, Math.max(0, SRS_DAILY_MAX - done));
+  }
   function srsNext() { var t = today(), m = 0; Object.keys(S.srs).forEach(function (k) { var d = S.srs[k].due; if (CARD[k] && d > t && (!m || d < m)) m = d; }); return m; }   // lượt ôn kế tiếp (sau hôm nay)
 
   /* ---------- giao diện sáng / tối (lưu riêng trên thiết bị, không nằm trong file tiến độ) ---------- */
@@ -219,7 +227,7 @@
     document.title = 'Hôm nay — Tiếng Anh 8';
     var c = doneCount(), nx = nextDay(), due = srsDue().length, sk = streak(), hr = new Date().getHours();
     var hi = hr < 11 ? 'Chào buổi sáng' : hr < 14 ? 'Chào buổi trưa' : hr < 18 ? 'Chào buổi chiều' : 'Chào buổi tối';
-    var h = '<div class="greet"><div><h1>' + hi + '</h1><p>' + (sk.today ? 'Hôm nay bạn đã học rồi — giữ nhịp nhé!' : nx ? 'Mỗi ngày 30 phút là đủ.' : 'Khoá học đã hoàn thành.') + '</p></div>' +
+    var h = '<div class="greet"><div><h1>' + hi + '</h1><p>' + (sk.today ? 'Hôm nay bạn đã học rồi — giữ nhịp nhé!' : nx ? 'Mỗi ngày 15–30 phút là đủ.' : 'Khoá học đã hoàn thành.') + '</p></div>' +
       '<a class="streak' + (sk.today ? ' on' : '') + '" href="#/settings" aria-label="Chuỗi ' + sk.n + ' ngày học liên tiếp">' + ic('flame') + '<b class="num">' + sk.n + '</b><span>ngày liên tiếp</span></a></div>';
     if (nx) {
       var steps = dayProgress(nx), started = steps.some(function (s) { return s[1]; });
@@ -237,7 +245,7 @@
     // một gợi ý theo ngữ cảnh, không xếp chồng nhiều cảnh báo
     var noBefore = !Object.keys(S.assess.before).some(function (k) { return S.assess.before[k]; });
     var needBackup = c >= 3 && (!S.lastExport || Date.now() - S.lastExport > 7 * DAY_MS);
-    if (noBefore && c < 3) h += '<div class="nudge">' + ic('target') + '<div><b>Chấm điểm đầu khoá (1 phút)</b><span class="meta">Tự chấm 8 kỹ năng để cuối khoá thấy rõ mình tiến bộ bao nhiêu.</span><br><a class="btn" href="#/assess">Tự đánh giá' + ic('arrow-right') + '</a></div></div>';
+    if (noBefore && c < 3) h += '<div class="nudge">' + ic('target') + '<div><b>Tự chấm đầu năm (1 phút)</b><span class="meta">Tự chấm 7 kỹ năng để khi học hết sách thấy rõ mình tiến bộ bao nhiêu.</span><br><a class="btn" href="#/assess">Tự đánh giá' + ic('arrow-right') + '</a></div></div>';
     else if (needBackup) h += '<div class="nudge warn">' + ic('hard-drive-download') + '<div><b>Sao lưu tiến độ</b><span class="meta">' + (S.lastExport ? 'Đã hơn 7 ngày bạn chưa' : 'Bạn chưa') + ' xuất file tiến độ. Tiến độ chỉ nằm trên máy này.</span><br><button class="btn" id="exp2">' + ic('download') + 'Xuất ngay</button></div></div>';
 
     h += '<div class="home-grid">';
@@ -259,10 +267,10 @@
   }
   function workflowCard() {
     return '<div class="card"><div class="grid2">' +
-      '<div class="tip"><b class="h">5 phút — Cụm từ</b>Nghe và đọc to từng cụm 3 lần (bản Shadowing có khoảng lặng để nhại theo), che nghĩa để tự nhớ.</div>' +
-      '<div class="tip"><b class="h">8 phút — Dịch và viết</b>Dịch 3 câu rồi mới xem đáp án; viết đoạn ứng dụng dùng ít nhất 3 cụm từ.</div>' +
-      '<div class="tip"><b class="h">7 phút — Nghe</b>Lần 1 không nhìn chữ (có bản chậm 0.75). Lần 2 mở transcript để kiểm tra.</div>' +
-      '<div class="tip"><b class="h">10 phút — Nói và tự sửa</b>Ghi âm 60–90 giây, nghe lại, sửa 1–2 lỗi rồi nói lại lần 2.</div></div></div>';
+      '<div class="tip"><b class="h">4 phút — Từ và cụm từ</b>Nghe và đọc to từng cụm 3 lần, bật Che nghĩa để tự nhớ. Bài A Closer Look 1 có thêm phần phát âm.</div>' +
+      '<div class="tip"><b class="h">7–13 phút — Dịch và viết</b>Dịch 2–3 câu rồi mới xem đáp án; viết 3–5 câu dùng ít nhất 3 từ/cụm từ hôm nay (Skills 2: email 60–80 từ có khung sẵn).</div>' +
+      '<div class="tip"><b class="h">4–8 phút — Nghe hoặc đọc</b>Lần 1 không nhìn chữ, lần 2 mở transcript để kiểm tra. Skills 1: đọc trước rồi nghe.</div>' +
+      '<div class="tip"><b class="h">4 phút — Nói</b>Ghi âm 30–45 giây, nghe lại, sửa 1 lỗi rồi nói lại. Cuối buổi ôn thẻ tối đa 5 phút.</div></div></div>';
   }
 
   /* ---------- Lộ trình: mỗi Unit/Review một nhóm ô ---------- */
@@ -324,16 +332,16 @@
         return '<button type="button" data-v="' + o[0] + '" class="' + (o[0] === th ? 'on' : '') + '" aria-pressed="' + (o[0] === th) + '">' + ic(o[1]) + o[2] + '</button>';
       }).join('') + '</div></div></div>';
     h += '<div class="eyebrow">Khoá học</div><div class="set-list">' +
-      '<div class="set-row">' + ic('flame') + '<span class="grow">Chuỗi ngày học: <b class="num">' + sk.n + ' ngày</b><small>Mỗi 7 ngày được nghỉ 1 ngày (như ngày Pro-tip) mà chuỗi không bị đứt.</small></span></div>' +
-      '<a class="set-row" href="#/assess">' + ic('star') + '<span class="grow">Tự đánh giá đầu / cuối khoá<small>8 năng lực cốt lõi</small></span>' + ic('chevron-right', 'chev') + '</a>' +
-      '<details><summary class="set-row">' + ic('clock') + '<span class="grow">Quy trình 30 phút mỗi ngày</span>' + ic('chevron-right', 'chev') + '</summary><div class="set-block">' + workflowCard() + '</div></details>' +
+      '<div class="set-row">' + ic('flame') + '<span class="grow">Chuỗi ngày học: <b class="num">' + sk.n + ' ngày</b><small>Mỗi 7 ngày được nghỉ 1 ngày mà chuỗi không bị đứt.</small></span></div>' +
+      '<a class="set-row" href="#/assess">' + ic('star') + '<span class="grow">Tự đánh giá đầu / cuối năm<small>7 kỹ năng</small></span>' + ic('chevron-right', 'chev') + '</a>' +
+      '<details><summary class="set-row">' + ic('clock') + '<span class="grow">Cách học 15–30 phút mỗi ngày</span>' + ic('chevron-right', 'chev') + '</summary><div class="set-block">' + workflowCard() + '</div></details>' +
       '<button type="button" class="set-row" id="obAgain">' + ic('sparkles') + '<span class="grow">Xem lại phần giới thiệu</span>' + ic('chevron-right', 'chev') + '</button></div>';
     h += offlineCard();
     h += '<div class="eyebrow">Sao lưu tiến độ</div><div class="set-list"><div class="set-block"><p class="hint">Tiến độ lưu trên máy này' + (S.lastExport ? ' · lần xuất gần nhất: ' + new Date(S.lastExport).toLocaleDateString('vi-VN') : '') + '. Xuất file để chuyển sang máy khác hoặc phòng khi xoá dữ liệu.</p>' +
       '<div class="row"><button class="btn" id="exp">' + ic('download') + 'Xuất tiến độ</button><label class="btn" tabindex="0" id="impL">' + ic('upload') + 'Nhập tiến độ<input type="file" id="imp" accept=".json,application/json" hidden></label></div></div></div>';
     h += '<div class="eyebrow">Vùng nguy hiểm</div><div class="set-list danger-zone"><div class="set-block"><p class="hint">Xoá toàn bộ tiến độ, bài viết, ghi chú và hộp ôn trên máy này. Không thể hoàn tác — nên xuất file sao lưu trước.</p>' +
       '<button class="btn danger" id="rst">' + ic('trash-2') + 'Xoá toàn bộ tiến độ</button></div></div>';
-    h += '<p class="meta" style="text-align:center;margin-top:var(--s-6)">Tiếng Anh 8 · ' + (NATIVE ? 'App Android' : 'Web app') + '</p>';
+    h += '<p class="meta" style="text-align:center;margin-top:var(--s-6)">Tiếng Anh 8 · ' + (NATIVE ? 'App Android' : 'Web app') + '<br>Tài liệu tự học không chính thức, bám theo chương trình SGK Tiếng Anh 8.</p>';
     app.innerHTML = h;
     $$('#themeSeg button').forEach(function (b) {
       b.onclick = function () { $$('#themeSeg button').forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); }); setTheme(b.getAttribute('data-v')); };
@@ -548,8 +556,9 @@
   function onboarding() {
     if ($('.ob')) return;
     var slides = [
-      ['clock', 'Mỗi ngày 30 phút', 'Mỗi bài học đi qua 4 bước, làm lần lượt từ trên xuống:',
-        '<ul class="ob-list"><li><b class="num">5′</b>Cụm từ: nghe và đọc to</li><li><b class="num">8′</b>Dịch và viết</li><li><b class="num">7′</b>Nghe hiểu</li><li><b class="num">10′</b>Nói, ghi âm và tự sửa</li></ul>'],
+      ['clock', 'Mỗi ngày 15–30 phút', 'Mỗi bài ứng với một phần trong sách (Getting Started, A Closer Look…). Học tiết nào trên lớp thì mở bài đó. Một bài gồm:',
+        '<ul class="ob-list"><li><b class="num">4′</b>Từ và cụm từ: nghe, đọc to</li><li><b class="num">7′</b>Dịch và viết</li><li><b class="num">4′</b>Nghe hoặc đọc</li><li><b class="num">4′</b>Nói, ghi âm và tự sửa</li><li><b class="num">5′</b>Ôn thẻ (tối đa 20 thẻ)</li></ul>' +
+        '<p class="meta">Tài liệu tự học không chính thức, bám theo chương trình SGK Tiếng Anh 8.</p>'],
       ['flame', 'Giữ chuỗi ngày học', 'Học bài hoặc ôn thẻ mỗi ngày để chuỗi tăng lên. Mỗi 7 ngày bạn được nghỉ 1 ngày mà chuỗi không bị đứt.', ''],
       [NATIVE ? 'headphones' : 'download', 'Học cả khi không có mạng', NATIVE ? 'Toàn bộ audio đã có sẵn trong app — học được ở bất cứ đâu, không cần mạng.' :
         'Vào <b>Cài đặt › Tải audio học offline</b> (~60MB, nên dùng Wi‑Fi). Có thể cài trang này như một app trên điện thoại.', '']
@@ -1051,7 +1060,7 @@
     var h = '<div class="dayhead"><span class="badge">Ôn ngắt quãng</span><h1>Hộp ôn cụm từ</h1><div class="en">Hôm nay: ' + due.length + ' thẻ đến hạn' + (due.length ? ' · khoảng ' + Math.max(1, Math.round(due.length / 4)) + ' phút' : '') + '</div></div>';
     var cards = due.map(function (k) { return CARD[k]; }).sort(function (a, b) { return S.srs[a.key].box - S.srs[b.key].box || a.day - b.day; });
     h += '<section class="card srs-sess" aria-label="Phiên ôn">' + flashcards(cards, { grade: true, shuffle: false }) + '</section>';
-    h += card('', 'Các hộp ôn', 'Mỗi khi bạn hoàn thành một ngày học, 6 cụm từ được đưa vào hộp 1. Nhớ → lên hộp cao hơn và lâu hơn mới gặp lại (1 → 3 → 7 → 14 → 30 ngày). Chưa nhớ → về hộp 1, gặp lại ngày mai.',
+    h += card('', 'Các hộp ôn', 'Mỗi ngày ôn tối đa 20 thẻ. Mỗi khi bạn hoàn thành một bài, 6 từ/cụm từ được đưa vào hộp 1. Nhớ → lên hộp cao hơn và lâu hơn mới gặp lại (1 → 3 → 7 → 14 → 30 ngày). Chưa nhớ → về hộp 1, gặp lại ngày mai.',
       '<div class="stats" style="margin:0">' + boxes.map(function (n, i) { return '<div class="stat"><b>' + n + '</b><span>Hộp ' + (i + 1) + ' · ôn sau ' + SRS_GAP[i + 1] + ' ngày</span></div>'; }).join('') + '</div>');
     app.innerHTML = h;
     function left() { renderChrome('srs'); }
@@ -1061,8 +1070,7 @@
   }
 
   /* ---------- assessment ---------- */
-  var SKILLS = ['Giới thiệu bản thân 60s', 'Cập nhật stand-up', 'Mô tả blocker & nhờ hỗ trợ', 'Hỏi lại khi chưa hiểu rõ',
-    'Giải thích kỹ thuật dễ hiểu', 'Làm rõ phạm vi với khách', 'Báo tiến độ và rủi ro', 'Trả lời phỏng vấn Remote IT'];
+  var SKILLS = ['Nghe hiểu', 'Nói', 'Đọc hiểu', 'Viết', 'Từ vựng', 'Ngữ pháp', 'Phát âm'];
   function renderAssess() {
     document.title = 'Tự đánh giá — Tiếng Anh 8';
     var A = S.assess;
@@ -1071,13 +1079,13 @@
       var v = A[which][i] || '';
       return '<select data-w="' + which + '" data-i="' + i + '" aria-label="' + esc(SKILLS[i]) + ' – ' + (which === 'before' ? 'đầu khoá' : 'cuối khoá') + '"><option value="">–</option>' + [1, 2, 3, 4, 5].map(function (n) { return '<option' + (String(v) === String(n) ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select>';
     }
-    var h = '<div class="dayhead"><span class="badge">Tự đánh giá</span><h1>Bảng đánh giá năng lực đầu &amp; cuối khoá</h1><div class="en">1 = rất khó, chưa phản xạ · 3 = làm được nhưng còn ngập ngừng · 5 = tự tin, trôi chảy</div></div>';
-    h += card('', '8 năng lực cốt lõi', 'Chấm cột "Đầu khoá" trước ngày 1, cột "Cuối khoá" sau ngày 60. Ghi bằng chứng cụ thể (bài viết, bản ghi âm, ticket…).',
+    var h = '<div class="dayhead"><span class="badge">Tự đánh giá</span><h1>Tự đánh giá đầu &amp; cuối năm</h1><div class="en">1 = rất khó, chưa phản xạ · 3 = làm được nhưng còn ngập ngừng · 5 = tự tin, trôi chảy</div></div>';
+    h += card('', '7 kỹ năng', 'Chấm cột "Đầu khoá" trước khi học bài đầu, cột "Cuối khoá" khi đã học hết sách. Ghi ví dụ cụ thể (bài viết, bản ghi âm, điểm kiểm tra…).',
       '<table class="assess skills"><tr class="th"><th>Năng lực</th><th>Đầu khoá</th><th>Cuối khoá</th><th>Tiến bộ</th><th>Bằng chứng</th></tr>' +
-      SKILLS.map(function (s, i) { return '<tr><td class="sk">' + s + '</td><td data-l="Đầu khoá">' + sel('before', i) + '</td><td data-l="Cuối khoá">' + sel('after', i) + '</td><td class="dv" data-i="' + i + '" data-l="Tiến bộ"></td><td class="ev"><input type="text" data-e="' + i + '" aria-label="Bằng chứng: ' + esc(s) + '" value="' + esc(A.evidence[i] || '') + '" placeholder="Bằng chứng (bài viết, bản ghi, ticket…)" style="min-width:160px"></td></tr>'; }).join('') +
+      SKILLS.map(function (s, i) { return '<tr><td class="sk">' + s + '</td><td data-l="Đầu khoá">' + sel('before', i) + '</td><td data-l="Cuối khoá">' + sel('after', i) + '</td><td class="dv" data-i="' + i + '" data-l="Tiến bộ"></td><td class="ev"><input type="text" data-e="' + i + '" aria-label="Bằng chứng: ' + esc(s) + '" value="' + esc(A.evidence[i] || '') + '" placeholder="Ví dụ (bài viết, bản ghi, điểm…)" style="min-width:160px"></td></tr>'; }).join('') +
       '<tr class="avg"><th>Trung bình</th><th id="avB"></th><th id="avA"></th><th id="avD"></th><th></th></tr></table>');
-    h += card('', 'Mục tiêu sau khoá học', '', '<textarea id="goal" aria-label="Mục tiêu" placeholder="Ví dụ: tự tin nói stand-up 2 phút, nhận được 1 khách hàng nước ngoài…">' + esc(A.goal || '') + '</textarea>');
-    h += card('', 'Kế hoạch duy trì sau 60 ngày', '', '<ul style="margin:0;padding-left:18px"><li>Mỗi tuần ghi âm 2 tình huống: 1 lần mô tả task/blocker, 1 lần tóm tắt quyết định kỹ thuật.</li><li>Mỗi tuần viết 2 tin nhắn/email cho đồng nghiệp/khách hàng.</li><li>Tiếp tục dùng trang <a href="#/srs">Ôn ngắt quãng</a> mỗi ngày vài phút.</li><li>Kỹ năng dưới 3/5: quay lại các ngày học tương ứng để luyện lại.</li></ul>');
+    h += card('', 'Mục tiêu sau khoá học', '', '<textarea id="goal" aria-label="Mục tiêu" placeholder="Ví dụ: nói về sở thích 1 phút không vấp, đạt 8 điểm bài kiểm tra cuối kì…">' + esc(A.goal || '') + '</textarea>');
+    h += card('', 'Giữ nhịp sau khi học hết sách', '', '<ul style="margin:0;padding-left:18px"><li>Mỗi tuần ghi âm 1 lần nói về một chủ đề trong sách.</li><li>Mỗi tuần viết 1 đoạn văn hoặc email ngắn.</li><li>Tiếp tục dùng trang <a href="#/srs">Ôn tập</a> mỗi ngày vài phút.</li><li>Kỹ năng dưới 3/5: quay lại các bài tương ứng trong lộ trình để luyện lại.</li></ul>');
     app.innerHTML = h;
     function calc() {
       function avg(o) { var a = SKILLS.map(function (_, i) { return +o[i] || 0; }).filter(Boolean); return a.length ? sum(a) / a.length : null; }
