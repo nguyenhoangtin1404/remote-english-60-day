@@ -203,8 +203,10 @@
   /* ---------- Hôm nay ---------- */
   function dayProgress(d) {   // [nhãn, đã xong?] cho từng phần của 1 ngày
     var st = S.days[d.day] || {};
-    if (d.type === 'review') return [['Nhớ lại', filled(st.recall, 5)], ['Viết', words(st.write) > 0], ['Nói', filled(st.rubric, 5)], ['Đối chiếu', !!st.unlocked]];
-    if (d.type === 'rest') return [['Pro-tip', !!(st.reflect || st.fav)], ['Nghỉ ngơi', !!st.rested]];
+    if (d.type === 'lookingback') return [['Bài tập', exDone(d, st)], ['Ôn thẻ', !!st.cards]];
+    if (d.type === 'project') return [['Dự án', !!st.projDone], ['Now I can', filled(st.can, d.can_do.length)]];
+    if (d.section === 'review_language') return [['Bài tập', exDone(d, st)]];
+    if (d.type === 'review') return [['Đọc/Nghe', filled(st.listen, 3)], ['Viết', words(st.write) > 0], ['Nói', filled(st.checks, 3)]];
     return [['Cụm từ', !!st.ph && pronOk(d, st)], ['Dịch', filled(st.trans, (d.trans || []).length)], ['Viết', (d.phrases || []).filter(function (p) { return uses(st.write || '', p[0]); }).length >= 3],
       ['Nói', filled(st.checks, 3)], ['Nghe', filled(st.listen, 3)]];
   }
@@ -463,16 +465,14 @@
   function missing(d) {
     var st = D(d.day), m = [];
     function empty(arr, n) { var e = []; for (var i = 0; i < n; i++) if (!String((arr || [])[i] || '').trim()) e.push(i + 1); return e; }
-    if (d.type === 'lesson' || d.type === 'capstone') {
+    if (d.type === 'lesson') {
       var t = empty(st.trans, d.trans.length); if (t.length) m.push('Dịch: câu ' + t.join(', '));
       if (!pronOk(d, st)) m.push('Phát âm: chưa xếp đủ từ vào cột âm');
       if (!words(st.write)) m.push('Viết: chưa viết'); else if (d.phrases.filter(function (p) { return uses(st.write, p[0]); }).length < 3) m.push('Viết: chưa đủ 3 cụm từ (theo nhận diện tự động)');
       var c = empty(st.checks, 3); if (c.length) m.push('Nói: còn ' + c.length + ' mục checklist');
       var l = empty(st.listen, 3); if (l.length) m.push('Nghe: câu ' + l.join(', '));
-    } else if (d.type === 'review') {
-      var r = empty(st.recall, 5); if (r.length) m.push('Nhớ lại: còn ' + r.length + ' cụm');
-      if (!words(st.write)) m.push('Viết: chưa viết');
-      var rb = empty(st.rubric, 5); if (rb.length) m.push('Nói: còn ' + rb.length + ' tiêu chí chưa chấm');
+    } else {
+      dayProgress(d).forEach(function (s) { if (!s[1]) m.push(s[0] + ': chưa xong'); });
     }
     return m;
   }
@@ -848,21 +848,7 @@
       (g.examples || []).map(function (x) { return '<div class="ex" lang="en">' + esc(x) + '</div>'; }).join('') + '</div>';
   }
 
-  /* ---------- rest (theo bản in: đọc Pro-tip 10–15 phút, suy ngẫm, nghỉ) ---------- */
-  function renderRest(d) {
-    var st = D(d.day), h = head(d, 'Ngày nghỉ nạp năng lượng · Đọc thư giãn 10–15 phút · không có bài tập bắt buộc');
-    h += card(ic('lightbulb'), 'Pro-tip', esc(d.intro), (d.points || []).map(function (p) {
-      return '<div class="tip"><b class="h">' + esc(p[0]) + '</b>' + p[1] + '</div>';   // p[1] là HTML do ban biên tập soạn sẵn
-    }).join(''));
-    h += card(ic('pen-line'), 'Góc suy ngẫm (tuỳ chọn)', '<b>Câu hỏi suy ngẫm:</b> ' + esc(d.reflect || ''),
-      '<textarea data-k="reflect" aria-label="Suy ngẫm" placeholder="Viết vài dòng (tiếng Việt hoặc tiếng Anh)…" style="min-height:80px">' + esc(st.reflect || '') + '</textarea>' +
-      '<div class="q"><label for="fav">Một cụm từ hoặc kinh nghiệm tôi tâm đắc nhất:</label><input type="text" id="fav" data-k="fav" value="' + esc(st.fav || '') + '"></div>' +
-      '<div class="checks"><label><input type="checkbox" data-k="rested"' + (st.rested ? ' checked' : '') + '> Tôi đã dành thời gian nghỉ ngơi, nạp lại năng lượng và sẵn sàng cho tuần tiếp theo!</label></div>');
-    h += footer(d);
-    app.innerHTML = h; bindCommon(d);
-  }
-
-  /* ---------- review (theo bản in: 30 phút, KHÔNG xem tài liệu 10 phút đầu) ---------- */
+  /* ---------- flashcard dùng chung ---------- */
   function flashcards(cards, opt) {
     // opt: {grade:true} để hiện nút Chưa nhớ / Đã nhớ (ghi vào hộp ôn); {shuffle:false} để ẩn nút Trộn
     opt = opt || {};
@@ -943,67 +929,116 @@
     show(true);
   }
 
-  function renderReview(d) {
-    var st = D(d.day), h = head(d, '30 phút · <b>Không xem lại tài liệu trong 10 phút đầu</b> · Tự đánh giá: <span id="rubTop">__</span>/25 điểm');
-    var lessons = DAYS.filter(function (x) { return x.unit === d.unit && x.type === 'lesson'; });
-    var cards = []; lessons.forEach(function (x) { x.phrases.forEach(function (p, i) { cards.push({ key: x.day + '-' + i, en: p[0], vn: p[1], day: x.day, src: x.phrase_audio && x.phrase_audio[i] }); }); });
-    h += '<div class="card row" style="justify-content:space-between"><span id="tmr" class="meta" aria-live="polite"></span><button type="button" class="btn primary" id="tmrBtn"></button></div>';
-    h += card('A', 'Nhớ lại — viết 5 cụm từ và nghĩa', 'Không mở sách hay flashcard. Ô cụm từ sẽ xanh nếu khớp một cụm từ của tuần.',
-      '<div id="rcBox">' + [0, 1, 2, 3, 4].map(function (i) {
-        return '<div class="grid2 q"><input type="text" lang="en" class="rc" aria-label="Cụm từ ' + (i + 1) + '" data-k="recall" data-i="' + i + '" value="' + esc((st.recall || [])[i] || '') + '" placeholder="' + (i + 1) + '. Cụm từ tiếng Anh…">' +
-          '<input type="text" aria-label="Nghĩa cụm từ ' + (i + 1) + '" data-k="recallVn" data-i="' + i + '" value="' + esc((st.recallVn || [])[i] || '') + '" placeholder="Nghĩa tiếng Việt…"></div>';
-      }).join('') + '</div>');
-    h += card('B', 'Viết — cập nhật tiến độ / email / Slack', 'Nêu rõ: tình trạng hiện tại, việc đã hoàn thành, bước tiếp theo, blocker và deadline (nếu có).',
-      '<textarea id="wr" lang="en" data-k="write" aria-label="Bài viết" placeholder="Write here…">' + esc(st.write || '') + '</textarea><div class="meta" id="wc" aria-live="polite"></div>');
-    var rub = ['Nói đủ ý', 'Rõ nghĩa, tự nhiên', 'Dùng đúng cụm từ', 'Biết làm rõ / hỏi lại', 'Mạch lạc, tự tin'];
-    h += card('C', 'Nói — ghi âm 60–90 giây và tự chấm 5 tiêu chí', 'Mỗi tiêu chí 1–5 điểm.',
-      recorderBlock() + '<table class="assess" style="margin-top:10px">' + rub.map(function (r, i) {
-        var v = (st.rubric || [])[i] || '';
-        return '<tr><td><label for="rb' + i + '">' + r + '</label></td><td style="width:90px"><select id="rb' + i + '" data-k="rubric" data-i="' + i + '"><option value="">–</option>' +
-          [1, 2, 3, 4, 5].map(function (n) { return '<option' + (String(v) === String(n) ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></td></tr>';
-      }).join('') + '</table><div class="meta" id="rubT" style="margin:6px 0 10px"></div>' +
-      '<div class="q"><label for="good">Một điểm làm tốt:</label><input type="text" id="good" data-k="good" value="' + esc(st.good || '') + '"></div>' +
-      '<div class="q"><label for="improve">Một điểm cần cải thiện ở tuần sau:</label><input type="text" id="improve" data-k="improve" value="' + esc(st.improve || '') + '"></div>');
-    h += card('D', 'Đối chiếu & ôn lại ' + cards.length + ' cụm từ của tuần', 'Chỉ mở sau khi đã tự làm phần A. Bấm Nhớ / Chưa nhớ để đưa thẻ vào hộp ôn ngắt quãng.',
-      '<div id="fcLock"><p class="meta" id="lockMsg"></p><button type="button" class="btn" id="unlock">Mở flashcard</button></div><div id="fcWrap" style="display:none">' + flashcards(cards, { grade: true }) + '</div>');
-    h += footer(d);
-    app.innerHTML = h; bindCommon(d); bindRecorder(d);
-    secnav(['Nhớ lại', 'Viết', 'Nói', 'Đối chiếu'], function () { return [filled(st.recall, 5), words(st.write) > 0, filled(st.rubric, 5), false]; });
-
-    // đồng hồ 30 phút + khoá flashcard 10 phút đầu
-    function elapsed() { return st.start ? Math.floor((Date.now() - st.start) / 1000) : 0; }
-    function mmss(s) { return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
-    function tick() {
-      var e = elapsed();
-      $('#tmr').innerHTML = st.start ? (e < 1800 ? ic('clock') + ' Đã học <b class="num">' + mmss(e) + '</b> / 30:00' : ic('circle-check') + ' Đã đủ 30 phút') : 'Bấm "Bắt đầu" để tính giờ. 10 phút đầu: làm phần A mà không xem lại tài liệu.';
-      $('#tmrBtn').textContent = st.start ? 'Bắt đầu lại' : 'Bắt đầu 30 phút';
-      $('#lockMsg').textContent = st.unlocked ? '' : (st.start && e >= 600 ? 'Đã qua 10 phút – bạn có thể mở flashcard để đối chiếu.' : 'Flashcard đang ẩn để bạn tự nhớ lại trước (còn ' + mmss(Math.max(0, 600 - e)) + ').');
-      if (st.unlocked || (st.start && e >= 600)) { $('#fcLock').style.display = 'none'; $('#fcWrap').style.display = ''; }
-    }
-    $('#tmrBtn').onclick = function () { st.start = Date.now(); st.unlocked = false; save(); $('#fcLock').style.display = ''; $('#fcWrap').style.display = 'none'; tick(); };
-    $('#unlock').onclick = function () {
-      if (!(st.start && elapsed() >= 600) && !confirm('Sách khuyên không xem lại tài liệu trong 10 phút đầu để luyện nhớ chủ động. Vẫn mở flashcard?')) return;
-      st.unlocked = true; save(); tick();
-    };
-    var iv = setInterval(tick, 1000); onLeave(function () { clearInterval(iv); player.pause(); }); tick();
-    bindFlash(cards, { grade: true });
-
-    function chk() {
-      $$('.rc').forEach(function (el) {
-        var v = norm(el.value).trim(), ok = v.length > 3 && cards.some(function (c) { var s = stem(c.en).trim(); return s && (v.indexOf(s) >= 0 || (s.indexOf(v) >= 0 && v.length >= s.length * 0.7)); });
-        el.classList.toggle('good', !!v && ok); el.classList.toggle('bad', !!v && !ok);
+  /* ---------- bài tập dùng chung: Looking Back, Review – Language ---------- */
+  function exerciseBlock(d, st) {
+    var a = st.ex || [];
+    return '<div id="exBox">' + d.exercises.map(function (x, i) {
+      var input = x.options ? '<div class="ex-opts" role="group" aria-label="Chọn đáp án câu ' + (i + 1) + '">' + x.options.map(function (o) {
+        return '<button type="button" class="btn ex-o" data-ex="' + i + '" data-v="' + esc(o) + '" aria-pressed="' + (a[i] === o) + '">' + esc(o) + '</button>';
+      }).join('') + '</div>' : '<input type="text" lang="en" id="ex' + i + '" data-k="ex" data-i="' + i + '" value="' + esc(a[i] || '') + '" placeholder="Đáp án…">';
+      return '<div class="q ex-q" id="exq' + i + '"><label' + (x.options ? '' : ' for="ex' + i + '"') + ' lang="en">' + (i + 1) + '. ' + esc(x.q) + '</label>' + input +
+        '<div class="ans">' + ic('check') + ' ' + esc(x.ans) + '</div></div>';
+    }).join('') + '</div><div class="row"><button type="button" class="btn primary" id="exChk">' + ic('list-checks') + 'Kiểm tra</button><span class="meta" id="exScore" aria-live="polite"></span></div>';
+  }
+  function exRight(d, st, i) { return norm((st.ex || [])[i] || '').trim() === norm(d.exercises[i].ans).trim(); }
+  function exDone(d, st) { return !!st.exChecked && filled(st.ex, d.exercises.length); }
+  function bindExercises(d, st) {
+    function mark() {
+      var ok = 0;
+      d.exercises.forEach(function (_, i) {
+        var q = $('#exq' + i), r = exRight(d, st, i), has = !!String((st.ex || [])[i] || '').trim();
+        if (r) ok++;
+        q.classList.toggle('ok', has && r); q.classList.toggle('bad', !r); q.classList.toggle('show-ans', !r);
       });
+      $('#exScore').textContent = 'Đúng ' + ok + '/' + d.exercises.length;
     }
-    $$('.rc').forEach(function (el) { el.addEventListener('input', chk); }); chk();
-    function upd() { var t = $('#wr').value, used = cards.filter(function (c) { return uses(t, c.en); }).length; $('#wc').textContent = words(t) + ' từ · đã dùng ' + used + ' cụm từ của tuần'; }
-    $('#wr').addEventListener('input', upd); upd();
-    function rubT() { var a = (st.rubric || []).filter(Boolean).map(Number), s = a.length ? sum(a) : null; $('#rubT').textContent = a.length ? 'Tổng: ' + s + '/25' + (a.length < 5 ? ' (mới chấm ' + a.length + '/5 tiêu chí)' : '') : ''; $('#rubTop').textContent = a.length ? s : '__'; }
-    $$('select[data-k="rubric"]', app).forEach(function (s) { s.addEventListener('change', function () { setTimeout(rubT, 0); }); }); rubT();
+    $$('.ex-o', app).forEach(function (b) {
+      b.onclick = function () {
+        var i = +b.getAttribute('data-ex'); st.ex = st.ex || []; st.ex[i] = b.getAttribute('data-v'); saveSoon();
+        $$('.ex-o[data-ex="' + i + '"]', app).forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+        stepChanged();
+      };
+    });
+    $('#exChk').onclick = function () {
+      $$('input[data-k="ex"]', app).forEach(function (el) { st.ex = st.ex || []; st.ex[+el.getAttribute('data-i')] = el.value; });
+      st.exChecked = true; save(); mark(); stepChanged();
+    };
+    if (st.exChecked) mark();
+  }
+  function unitCards(d) {
+    var cards = [];
+    DAYS.filter(function (x) { return x.unit === d.unit && x.type === 'lesson'; }).forEach(function (x) {
+      x.phrases.forEach(function (p, i) { cards.push({ key: x.day + '-' + i, en: p[0], vn: p[1], day: x.day, src: x.phrase_audio && x.phrase_audio[i] }); });
+    });
+    return cards;
+  }
+
+  function renderLookingBack(d) {
+    var st = D(d.day), cards = unitCards(d), h = head(d, 'Khoảng 15 phút · ôn lại cả Unit');
+    h += card('A', 'Bài tập ôn Unit', 'Làm hết rồi bấm Kiểm tra. Câu sai sẽ hiện đáp án.', exerciseBlock(d, st));
+    h += card('B', 'Ôn thẻ của cả Unit (' + cards.length + ' từ/cụm từ)', 'Nhìn nghĩa, nói to tiếng Anh, lật thẻ rồi bấm Đã nhớ / Chưa nhớ để đưa vào hộp ôn.', flashcards(cards, { grade: true }));
+    h += footer(d);
+    app.innerHTML = h; bindCommon(d); bindExercises(d, st);
+    secnav(['Bài tập', 'Ôn thẻ', 'Ghi chú'], function () { return [exDone(d, st), !!st.cards, !!st.stars]; });
+    bindFlash(cards, { grade: true });
+    ['#fcYes', '#fcNo'].forEach(function (id) { var b = $(id); if (b) b.addEventListener('click', function () { if (!st.cards) { st.cards = true; saveSoon(); stepChanged(); } }); });
+    onLeave(function () { player.pause(); });
+  }
+
+  function renderProject(d) {
+    var st = D(d.day), can = st.can || [], h = head(d, 'Khoảng 10–15 phút · phần làm nhóm thực hiện trên lớp');
+    h += card(ic('list-checks'), 'Dự án', esc(d.intro), '<ol class="steps-list">' + d.steps.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>' +
+      '<div class="checks"><label><input type="checkbox" data-k="projDone"' + (st.projDone ? ' checked' : '') + '> Mình đã làm xong phần việc của mình trong dự án</label></div>');
+    h += card(ic('star'), 'Now I can…', 'Tự chấm: 1 sao = còn khó · 2 sao = làm được · 3 sao = tự tin.', '<div class="can">' + d.can_do.map(function (x, i) {
+      return '<div class="can-row"><span lang="en">' + esc(x) + '</span><span class="stars" role="group" aria-label="Tự chấm: ' + esc(x) + '">' + [1, 2, 3].map(function (v) {
+        return '<button type="button" data-c="' + i + '" data-v="' + v + '" class="' + (can[i] >= v ? 'on' : '') + '" aria-label="' + v + ' sao" aria-pressed="' + (can[i] === v) + '">' + ic('star') + '</button>';
+      }).join('') + '</span></div>';
+    }).join('') + '</div>');
+    h += footer(d);
+    app.innerHTML = h; bindCommon(d);
+    $$('.can-row button', app).forEach(function (b) {
+      b.onclick = function () {
+        var i = +b.getAttribute('data-c'), v = +b.getAttribute('data-v'); st.can = st.can || []; st.can[i] = v; saveSoon();
+        $$('.can-row [data-c="' + i + '"]', app).forEach(function (x) { var k = +x.getAttribute('data-v'); x.classList.toggle('on', k <= v); x.setAttribute('aria-pressed', k === v); });
+        stepChanged();
+      };
+    });
+    secnav(['Dự án', 'Now I can', 'Ghi chú'], function () { return [!!st.projDone, filled(st.can, d.can_do.length), !!st.stars]; });
+  }
+
+  function renderReviewDay(d) {
+    var st = D(d.day), h;
+    if (d.section === 'review_language') {
+      h = head(d, 'Khoảng 25 phút · từ vựng, phát âm, ngữ pháp của 3 Unit');
+      h += card('A', 'Bài tập tổng hợp', 'Làm hết rồi bấm Kiểm tra. Câu sai: xem lại bài tương ứng trong lộ trình.', exerciseBlock(d, st));
+      h += footer(d); app.innerHTML = h; bindCommon(d); bindExercises(d, st);
+      secnav(['Bài tập', 'Ghi chú'], function () { return [exDone(d, st), !!st.stars]; });
+      return;
+    }
+    var checks = ['Lần 1: đã ghi âm', 'Đã nghe lại, ghi lỗi', 'Lần 2: tốt hơn lần 1'];
+    h = head(d, 'Khoảng 25 phút · đọc, nghe, viết, nói');
+    h += card(1, 'Đọc và nghe — trả lời 3 câu hỏi', d.audio ? 'Đọc đoạn văn, rồi nghe đoạn hội thoại.' : 'Đọc đoạn văn và đoạn hội thoại rồi trả lời.',
+      '<div class="reading" lang="en">' + esc(d.reading) + '</div>' +
+      (d.audio ? audioUI('lis', d.audio) : '<p class="meta no-audio">' + ic('info') + 'Chưa có audio – đọc đoạn hội thoại bên dưới.</p>') +
+      '<div class="transcript' + (d.audio ? '' : ' open') + '" id="ts" lang="en">' + esc(d.transcript) + '</div>' +
+      '<div id="lsBox">' + d.questions.map(function (q, i) {
+        return '<div class="q"><label for="ls' + i + '">' + (i + 1) + '. ' + esc(q) + '</label><input type="text" id="ls' + i + '" data-k="listen" data-i="' + i + '" value="' + esc((st.listen || [])[i] || '') + '"><div class="ans">' + ic('check') + ' ' + esc(d.listen_ans[i] || '') + '</div></div>';
+      }).join('') + '</div><button type="button" class="btn" data-reveal="lsBox" aria-expanded="false">Xem đáp án</button>');
+    h += card(2, 'Viết', esc(d.write), '<textarea id="wr" lang="en" data-k="write" aria-label="Bài viết" placeholder="Write here…">' + esc(st.write || '') + '</textarea>');
+    h += card(3, 'Nói — ghi âm, nghe lại và sửa', esc(d.speak), recorderBlock() + '<div class="checks" style="margin-top:10px">' + checks.map(function (c, i) {
+      return '<label><input type="checkbox" data-k="checks" data-i="' + i + '"' + ((st.checks || [])[i] ? ' checked' : '') + '> ' + c + '</label>';
+    }).join('') + '</div>');
+    h += footer(d); app.innerHTML = h; bindCommon(d);
+    if ($('#lis')) bindAudioUI('lis');
+    bindRecorder(d, function (n) { var cb = $$('[data-k="checks"]', app)[0]; if (n >= 1 && cb && !cb.checked) { cb.checked = true; cb.dispatchEvent(new Event('change')); } });
+    secnav(['Đọc/Nghe', 'Viết', 'Nói', 'Ghi chú'], function () { return [filled(st.listen, 3), words(st.write) > 0, filled(st.checks, 3), !!st.stars]; });
+    onLeave(function () { player.pause(); });
   }
 
   function renderDay(d) {
-    if (d.type === 'rest') renderRest(d);
-    else if (d.type === 'review') renderReview(d);
+    if (d.type === 'lookingback') renderLookingBack(d);
+    else if (d.type === 'project') renderProject(d);
+    else if (d.type === 'review') renderReviewDay(d);
     else renderLesson(d);
     document.title = 'Ngày ' + d.day + ' · ' + d.title + ' — Tiếng Anh 8';
   }
