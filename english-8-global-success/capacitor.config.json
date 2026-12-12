@@ -1,0 +1,11 @@
+{
+  "appId": "com.timondlab.tienganh8",
+  "appName": "Tiếng Anh 8",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
