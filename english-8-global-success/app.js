@@ -205,8 +205,13 @@
     var st = S.days[d.day] || {};
     if (d.type === 'review') return [['Nhớ lại', filled(st.recall, 5)], ['Viết', words(st.write) > 0], ['Nói', filled(st.rubric, 5)], ['Đối chiếu', !!st.unlocked]];
     if (d.type === 'rest') return [['Pro-tip', !!(st.reflect || st.fav)], ['Nghỉ ngơi', !!st.rested]];
-    return [['Cụm từ', !!st.ph], ['Dịch', filled(st.trans, 3)], ['Viết', (d.phrases || []).filter(function (p) { return uses(st.write || '', p[0]); }).length >= 3],
+    return [['Cụm từ', !!st.ph && pronOk(d, st)], ['Dịch', filled(st.trans, (d.trans || []).length)], ['Viết', (d.phrases || []).filter(function (p) { return uses(st.write || '', p[0]); }).length >= 3],
       ['Nói', filled(st.checks, 3)], ['Nghe', filled(st.listen, 3)]];
+  }
+  function pronOk(d, st) {   // A Closer Look 1: xếp đúng ít nhất một nửa số từ phát âm
+    if (!d.pron) return true;
+    var ok = d.pron.words.filter(function (w, i) { return (st.pron || [])[i] === w[1]; }).length;
+    return ok * 2 >= d.pron.words.length;
   }
   function renderToday() {
     document.title = 'Hôm nay — Tiếng Anh 8';
@@ -459,7 +464,8 @@
     var st = D(d.day), m = [];
     function empty(arr, n) { var e = []; for (var i = 0; i < n; i++) if (!String((arr || [])[i] || '').trim()) e.push(i + 1); return e; }
     if (d.type === 'lesson' || d.type === 'capstone') {
-      var t = empty(st.trans, 3); if (t.length) m.push('Dịch: câu ' + t.join(', '));
+      var t = empty(st.trans, d.trans.length); if (t.length) m.push('Dịch: câu ' + t.join(', '));
+      if (!pronOk(d, st)) m.push('Phát âm: chưa xếp đủ từ vào cột âm');
       if (!words(st.write)) m.push('Viết: chưa viết'); else if (d.phrases.filter(function (p) { return uses(st.write, p[0]); }).length < 3) m.push('Viết: chưa đủ 3 cụm từ (theo nhận diện tự động)');
       var c = empty(st.checks, 3); if (c.length) m.push('Nói: còn ' + c.length + ' mục checklist');
       var l = empty(st.listen, 3); if (l.length) m.push('Nghe: câu ' + l.join(', '));
@@ -699,18 +705,19 @@
 
   /* ---------- lesson / capstone ---------- */
   function renderLesson(d) {
-    var st = D(d.day), h = head(d, 'Thời gian: 30 phút');
-    var hasShadow = !!d.audio_shadow;
+    var st = D(d.day), h = head(d, 'Khoảng ' + (d.section === 'communication' ? 20 : 25) + ' phút');
+    var hasShadow = !!d.audio_shadow, frame = d.write_frame;
+    if (frame && !st.write) st.write = frame.open + '\n\n\n' + frame.close;
     h += card(1, 'Cụm từ hôm nay', 'Nghe và đọc to mỗi cụm 3 lần. Bật <b>Che nghĩa</b> để tự kiểm tra – chạm vào ô mờ để xem nghĩa.',
       '<div class="ph-tools"><button type="button" class="btn" id="playAll">' + ic('play') + 'Nghe tất cả</button>' +
       seg('rateSeg', [['1', '1×'], ['0.75', '0.75×']], '1', 'Tốc độ đọc từng cụm') +
       '<label class="switch"><input type="checkbox" id="hideVN"><span class="track" aria-hidden="true"></span>Che nghĩa</label></div>' +
       phrasesList(d) +
-      '<div class="sub-h"><span>Bài đọc cả nhóm</span>' + (hasShadow ? seg('phMode', [['read', 'Đọc liền'], ['shadow', 'Shadowing']], 'read', 'Kiểu nghe cụm từ') : '') + '</div>' +
+      (d.audio_phrases ? '<div class="sub-h"><span>Bài đọc cả nhóm</span>' + (hasShadow ? seg('phMode', [['read', 'Đọc liền'], ['shadow', 'Shadowing']], 'read', 'Kiểu nghe cụm từ') : '') + '</div>' +
       (hasShadow ? '<p class="meta" style="margin:0 0 var(--s-2)">Shadowing đọc mỗi cụm 2 lần, sau mỗi lần có khoảng lặng để bạn nhại theo.</p>' : '') +
-      audioUI('phAudio', d.audio_phrases));
+      audioUI('phAudio', d.audio_phrases) : '') + pronBlock(d, st));
     h += card(2, 'Dịch sang tiếng Anh', 'Tự dịch trước rồi bấm "Kiểm tra". Đáp án là một cách diễn đạt tham khảo – câu khác đúng ngữ pháp, đúng ý vẫn được chấp nhận.',
-      '<div id="trBox">' + d.trans.map(function (t, i) {
+      grammarBlock(d) + '<div id="trBox">' + d.trans.map(function (t, i) {
         return '<div class="q" id="trq' + i + '"><label for="tr' + i + '">' + (i + 1) + '. ' + esc(t) + '</label>' +
           '<div class="q-row"><input type="text" id="tr' + i + '" lang="en" data-k="trans" data-i="' + i + '" value="' + esc((st.trans || [])[i] || '') + '" placeholder="Your English…">' +
           '<button type="button" class="btn" data-chk="' + i + '" aria-expanded="false" aria-controls="tra' + i + '">Kiểm tra</button></div>' +
@@ -725,11 +732,14 @@
       recorderBlock() + '<div class="checks" style="margin-top:10px">' + checks.map(function (c, i) {
         return '<label><input type="checkbox" data-k="checks" data-i="' + i + '"' + ((st.checks || [])[i] ? ' checked' : '') + '> ' + c + '</label>';
       }).join('') + '</div>' + (d.criteria ? '<div class="tip"><b class="h">Tiêu chí bài tổng hợp</b>' + esc(d.criteria.replace(/^Tiêu chí bài tổng hợp:\s*/, '')) + '</div>' : ''));
-    h += card(5, 'Nghe — trả lời 3 câu hỏi', 'Lần 1: không nhìn transcript (dùng tốc độ 0.75× nếu cần). Lần 2: mở transcript để kiểm tra.',
-      '<div class="sub-h"><span>Tốc độ bài nghe</span>' + seg('spdSeg', [['n', '1×'], ['s', '0.75×']], 'n', 'Tốc độ bài nghe') + '</div>' +
-      audioUI('lis', d.audio) +
-      '<button type="button" class="btn" id="tsBtn" aria-expanded="false" aria-controls="ts" style="margin-top:var(--s-3)">' + ic('book-open') + 'Hiện transcript</button>' +
-      '<div class="transcript" id="ts" lang="en">' + esc(d.transcript) + '</div>' +
+    var rd = !!d.reading;
+    h += card(5, rd ? 'Đọc rồi nghe — trả lời 3 câu hỏi' : 'Nghe — trả lời 3 câu hỏi',
+      rd ? 'Đọc kỹ đoạn văn một lần, rồi nghe lại chính đoạn đó (nếu có audio) và trả lời câu hỏi.' : d.audio ? 'Lần 1: không nhìn transcript (dùng tốc độ 0.75× nếu cần). Lần 2: mở transcript để kiểm tra.' : 'Đọc to đoạn hội thoại/đoạn văn rồi trả lời câu hỏi.',
+      (rd ? '<div class="reading" lang="en">' + esc(d.reading) + '</div>' : '') +
+      (d.audio ? '<div class="sub-h"><span>Tốc độ bài nghe</span>' + seg('spdSeg', [['n', '1×'], ['s', '0.75×']], 'n', 'Tốc độ bài nghe') + '</div>' + audioUI('lis', d.audio) +
+        (rd ? '' : '<button type="button" class="btn" id="tsBtn" aria-expanded="false" aria-controls="ts" style="margin-top:var(--s-3)">' + ic('book-open') + 'Hiện transcript</button>')
+        : '<p class="meta no-audio">' + ic('info') + 'Chưa có audio – ' + (rd ? 'đọc đoạn văn ở trên.' : 'đọc đoạn văn bên dưới.') + '</p>') +
+      (rd ? '' : '<div class="transcript' + (d.audio ? '' : ' open') + '" id="ts" lang="en">' + esc(d.transcript) + '</div>') +
       '<div id="lsBox">' + d.questions.map(function (q, i) {
         return '<div class="q"><label for="ls' + i + '">' + (i + 1) + '. ' + esc(q) + '</label><input type="text" id="ls' + i + '" data-k="listen" data-i="' + i + '" value="' + esc((st.listen || [])[i] || '') + '"><div class="ans">' + ic('check') + ' ' + esc(d.listen_ans[i] || '') + '</div></div>';
       }).join('') + '</div><button type="button" class="btn" data-reveal="lsBox" id="lsReveal" aria-expanded="false">Xem đáp án</button>' +
@@ -739,13 +749,14 @@
     app.innerHTML = h;
     bindCommon(d);
     secnav(['Cụm từ', 'Dịch', 'Viết', 'Nói', 'Nghe', 'Ghi chú'], function () {
-      return [!!st.ph, filled(st.trans, 3), d.phrases.filter(function (p) { return uses(st.write || '', p[0]); }).length >= 3, filled(st.checks, 3), filled(st.listen, 3), !!st.stars];
+      return [!!st.ph && pronOk(d, st), filled(st.trans, d.trans.length), d.phrases.filter(function (p) { return uses(st.write || '', p[0]); }).length >= 3, filled(st.checks, 3), filled(st.listen, 3), !!st.stars];
     });
     bindRecorder(d, function (n) { var cb = $$('[data-k="checks"]', app)[0]; if (n >= 1 && cb && !cb.checked) { cb.checked = true; cb.dispatchEvent(new Event('change')); } });
-    bindAudioUI('phAudio'); bindAudioUI('lis');
+    if ($('#phAudio')) bindAudioUI('phAudio'); if ($('#lis')) bindAudioUI('lis');
+    bindPron(d, st);
 
     // --- cụm từ ---
-    var rate = 1, ph = $('#phAudio'), queue = false;
+    var rate = 1, ph = $('#phAudio') || document.createElement('audio'), queue = false;
     function heard() { if (!st.ph) { st.ph = true; saveSoon(); stepChanged(); } }
     $('#hideVN').onchange = function () { $('#phT').classList.toggle('hidevn', this.checked); $$('#phT .vn span').forEach(function (s) { s.classList.remove('peek'); }); };
     $$('#phT .vn span').forEach(function (s) { s.onclick = s.onkeydown = function (e) { if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return; e.preventDefault(); s.classList.toggle('peek'); }; });
@@ -780,7 +791,7 @@
     });
 
     // --- nghe ---
-    var lis = $('#lis');
+    var lis = $('#lis') || document.createElement('audio');
     bindSeg('spdSeg', function (v) {
       var playing = !lis.paused, ratio = lis.duration ? lis.currentTime / lis.duration : 0;
       lis.src = v === 's' ? d.audio_slow : d.audio;
@@ -790,14 +801,51 @@
     lis.addEventListener('play', function () { ph.pause(); stopQueue(); player.pause(); });
     onLeave(function () { player.pause(); });
     function showCmp() { if (!words($('#wr').value)) return; $('#cmpMine').textContent = $('#wr').value; $('#cmp').style.display = ''; }
-    $('#tsBtn').onclick = function () { var o = $('#ts').classList.toggle('open'); this.innerHTML = ic('book-open') + (o ? 'Ẩn transcript' : 'Hiện transcript'); this.setAttribute('aria-expanded', o); if (o) showCmp(); };
+    if ($('#tsBtn')) $('#tsBtn').onclick = function () { var o = $('#ts').classList.toggle('open'); this.innerHTML = ic('book-open') + (o ? 'Ẩn transcript' : 'Hiện transcript'); this.setAttribute('aria-expanded', o); if (o) showCmp(); };
     $('#lsReveal').onreveal = function (on) { if (on) showCmp(); };
     function upd() {
       var t = $('#wr').value, used = 0, n = words(t);
+      if (frame) n = Math.max(0, n - words(frame.open) - words(frame.close));
       $$('#chips .chip').forEach(function (c, i) { var u = uses(t, d.phrases[i][0]); c.classList.toggle('used', u); if (u) used++; });
-      $('#wc').innerHTML = '<span class="num">' + n + '</span> từ · đã dùng <b class="' + (used >= 3 ? 'pos' : '') + '">' + used + '/6</b> cụm từ' + (used >= 3 ? ' · đạt mục tiêu' : ' (mục tiêu ≥ 3)') + (n && n < 40 ? ' · nên viết khoảng 40–80 từ' : '');
+      $('#wc').innerHTML = '<span class="num">' + n + '</span> từ · đã dùng <b class="' + (used >= 3 ? 'pos' : '') + '">' + used + '/6</b> cụm từ' + (used >= 3 ? ' · đạt mục tiêu' : ' (mục tiêu ≥ 3)') + (frame ? ' · mục tiêu 60–80 từ (phần thân)' : n && n < 25 ? ' · nên viết khoảng 3–5 câu' : '');
     }
     $('#wr').addEventListener('input', upd); upd();
+  }
+
+  /* ---------- khối riêng theo phần sách ---------- */
+  function pronBlock(d, st) {   // A Closer Look 1: xếp từ vào cột âm
+    if (!d.pron) return '';
+    var p = d.pron, mine = st.pron || [];
+    return '<div class="sub-h"><span>Phát âm ' + esc(p.sounds.join(' và ')) + '</span></div><p class="meta" style="margin:0 0 var(--s-2)">Đọc to từng từ, rồi chọn cột âm đúng.</p>' +
+      '<table class="pron"><tr><th>Từ</th><th lang="en">' + esc(p.sounds[0]) + '</th><th lang="en">' + esc(p.sounds[1]) + '</th></tr>' + p.words.map(function (w, i) {
+        return '<tr><td lang="en"><button type="button" class="say-w" data-say="' + esc(w[0]) + '" aria-label="Nghe: ' + esc(w[0]) + '">' + ic('volume-2') + '</button>' + esc(w[0]) + '</td>' + [0, 1].map(function (c) {
+          var on = mine[i] === c, cls = on ? (c === w[1] ? 'ok' : 'bad') : '';
+          return '<td><button type="button" class="pr-b ' + cls + '" data-w="' + i + '" data-col="' + c + '" aria-pressed="' + on + '" aria-label="' + esc(w[0]) + ' có âm ' + esc(p.sounds[c]) + '">' + (on ? ic(c === w[1] ? 'check' : 'x') : '') + '</button></td>';
+        }).join('') + '</tr>';
+      }).join('') + '</table>' +
+      (p.sentences && p.sentences.length ? '<div class="tip"><b class="h">Luyện câu</b>' + p.sentences.map(function (s) { return '<div lang="en">' + esc(s) + '</div>'; }).join('') + '</div>' : '');
+  }
+  function bindPron(d, st) {
+    if (!d.pron) return;
+    $$('.pron .say-w', app).forEach(function (b) { b.onclick = function () { playPhrase(null, b.getAttribute('data-say'), 0.9); }; });
+    $$('.pron .pr-b', app).forEach(function (b) {
+      b.onclick = function () {
+        var i = +b.getAttribute('data-w'), c = +b.getAttribute('data-col'), right = d.pron.words[i][1];
+        st.pron = st.pron || []; st.pron[i] = c; saveSoon();
+        $$('.pron [data-w="' + i + '"]', app).forEach(function (x) {
+          var on = +x.getAttribute('data-col') === c;
+          x.className = 'pr-b' + (on ? (c === right ? ' ok' : ' bad') : ''); x.setAttribute('aria-pressed', on);
+          x.innerHTML = on ? ic(c === right ? 'check' : 'x') : '';
+        });
+        stepChanged();
+      };
+    });
+  }
+  function grammarBlock(d) {   // A Closer Look 2: thẻ Ghi nhớ
+    if (!d.grammar) return '';
+    var g = d.grammar;
+    return '<div class="tip grammar"><b class="h">' + ic('lightbulb') + 'Ghi nhớ: ' + esc(g.title) + '</b><ul>' + g.rules.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>' +
+      (g.examples || []).map(function (x) { return '<div class="ex" lang="en">' + esc(x) + '</div>'; }).join('') + '</div>';
   }
 
   /* ---------- rest (theo bản in: đọc Pro-tip 10–15 phút, suy ngẫm, nghỉ) ---------- */
@@ -1014,7 +1062,7 @@
   }
 
   window.addEventListener('beforeunload', save);
-  window.__e8 = { norm: norm, uses: uses, srsDue: srsDue, streak: streak, player: player, state: function () { return S; } };   // dùng cho test tự động
+  window.__e8 = { dayProgress: function (n) { return dayProgress(byDay[n]); }, norm: norm, uses: uses, srsDue: srsDue, streak: streak, player: player, state: function () { return S; } };   // dùng cho test tự động
   /* ---------- APK: nút Back Android — đóng sheet/onboarding → lùi trang → ở Hôm nay thì thoát app ---------- */
   if (PL.App) PL.App.addListener('backButton', function (e) {
     if (modals.length) { modals[modals.length - 1](); return; }

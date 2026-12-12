@@ -359,6 +359,19 @@ mark{background:var(--c-success-soft);color:var(--c-success-ink);border-radius:4
 .week-h small{display:block;font-size:13px;color:var(--c-text-muted);font-weight:400}
 .grid7{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
 .grid-unit{grid-template-columns:repeat(4,1fr)}
+/* Tiếng Anh 8: khối theo phần sách */
+.pron{width:100%;border-collapse:collapse;margin:0 0 var(--s-3)}
+.pron th,.pron td{padding:6px 4px;border-bottom:1px solid var(--c-border);text-align:center}
+.pron th:first-child,.pron td:first-child{text-align:left;font-weight:600}
+.pron .say-w{border:0;background:none;color:var(--c-primary);padding:4px 6px 4px 0;vertical-align:middle;cursor:pointer}
+.pr-b{width:44px;height:36px;border-radius:var(--r-sm);border:1px solid var(--c-border-strong);background:var(--c-surface);color:var(--c-text);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.pr-b.ok{background:var(--c-success-soft);border-color:var(--c-success);color:var(--c-success-ink)}
+.pr-b.bad{background:var(--c-danger-soft);border-color:var(--c-danger);color:var(--c-danger)}
+.grammar{margin-bottom:var(--s-3)}
+.grammar ul{margin:4px 0 6px;padding-left:18px}
+.grammar .ex{font-style:italic;color:var(--c-text-muted)}
+.reading{background:var(--c-surface-2);border-radius:var(--r-md);padding:var(--s-3) var(--s-4);line-height:1.7;margin-bottom:var(--s-3);white-space:pre-wrap}
+.no-audio{display:flex;gap:6px;align-items:center}
 .cell{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1;min-height:44px;border-radius:var(--r-md);background:var(--c-surface);border:1px solid var(--c-border);color:var(--c-text);text-decoration:none;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;transition:transform var(--d-fast) var(--ease)}
 .cell:active{transform:scale(.94)}
 .cell .ic{width:14px;height:14px;color:var(--c-text-muted);margin-top:1px}

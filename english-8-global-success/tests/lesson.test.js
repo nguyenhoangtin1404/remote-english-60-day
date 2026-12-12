@@ -1,0 +1,77 @@
+const test = require('node:test');
+const assert = require('node:assert');
+const { openApp } = require('./helpers');
+const before = (page, a, b) => page.evaluate(([x, y]) => !!(document.querySelector(x).compareDocumentPosition(document.querySelector(y)) & Node.DOCUMENT_POSITION_FOLLOWING), [a, b]);
+
+test('chưa có audio: bài vẫn dùng được, transcript mở sẵn', async () => {
+  const { page, browser, errors } = await openApp({ hash: '#/day/1' });
+  try {
+    assert.strictEqual(await page.$$eval('audio', (a) => a.filter((x) => !x.getAttribute('src')).length), 0);
+    assert.ok((await page.textContent('#app')).includes('Chưa có audio'));
+    assert.ok(await page.$eval('#ts', (t) => t.classList.contains('open')));
+    await page.click('#phT .say'); await page.waitForTimeout(100);
+    assert.deepStrictEqual(errors, []);
+  } finally { await browser.close(); }
+});
+
+test('bài 2 câu dịch: tiến độ và "còn thiếu" tính theo số câu thật', async () => {
+  const { page, browser } = await openApp({ hash: '#/day/4' });
+  try {
+    await page.fill('#tr0', 'I would love to.'); await page.fill('#tr1', 'Do you fancy a walk?');
+    await page.waitForTimeout(400);
+    const p = await page.evaluate(() => window.__e8.dayProgress(4));
+    assert.strictEqual(p[1][0], 'Dịch'); assert.strictEqual(p[1][1], true);
+    await page.click('#doneBtn');
+    assert.ok(!(await page.textContent('.miss')).includes('Dịch'));
+  } finally { await browser.close(); }
+});
+
+test('A Closer Look 1: xếp từ vào cột âm, chấm đúng/sai và lưu lại', async () => {
+  const { page, browser } = await openApp({ hash: '#/day/2' });
+  try {
+    const heads = await page.$$eval('.pron th', (t) => t.map((x) => x.textContent));
+    assert.ok(heads.some((h) => h.includes('/ʊ/')) && heads.some((h) => h.includes('/uː/')));
+    await page.click('.pron [data-w="0"][data-col="0"]');   // cook → /ʊ/ đúng
+    await page.click('.pron [data-w="3"][data-col="0"]');   // school → /ʊ/ sai
+    assert.ok(await page.$eval('.pron [data-w="0"][data-col="0"]', (b) => b.classList.contains('ok')));
+    assert.ok(await page.$eval('.pron [data-w="3"][data-col="0"]', (b) => b.classList.contains('bad')));
+    await page.waitForTimeout(400);
+    const st = await page.evaluate(() => window.__e8.state().days[2].pron);
+    assert.strictEqual(st[0], 0); assert.strictEqual(st[3], 0);
+  } finally { await browser.close(); }
+});
+
+test('A Closer Look 2: thẻ Ghi nhớ ngữ pháp nằm trước phần dịch', async () => {
+  const { page, browser } = await openApp({ hash: '#/day/3' });
+  try {
+    const t = await page.textContent('.grammar');
+    assert.ok(t.includes('Verbs + V-ing') && t.includes('rule 1'));
+    assert.ok(await before(page, '.grammar', '#trBox'));
+  } finally { await browser.close(); }
+});
+
+test('Skills 1: bước 5 là "Đọc rồi nghe", bài đọc hiện trước câu hỏi', async () => {
+  const { page, browser } = await openApp({ hash: '#/day/5' });
+  try {
+    assert.ok((await page.textContent('#app')).includes('Đọc rồi nghe'));
+    assert.ok(await before(page, '.reading', '#lsBox'));
+  } finally { await browser.close(); }
+});
+
+test('Skills 2: ô viết có khung mở/kết và mục tiêu 60–80 từ', async () => {
+  const { page, browser } = await openApp({ hash: '#/day/6' });
+  try {
+    const v = await page.inputValue('#wr');
+    assert.ok(v.startsWith('Hi Sam,') && v.trimEnd().endsWith('Bye for now,'), v);
+    assert.ok((await page.textContent('#wc')).includes('60–80 từ'));
+  } finally { await browser.close(); }
+});
+
+test('thời gian ghi ở đầu bài theo định mức', async () => {
+  const { page, browser } = await openApp({ hash: '#/day/1' });
+  try {
+    assert.ok((await page.textContent('.dayhead')).includes('Khoảng 25 phút'));
+    await page.evaluate(() => { location.hash = '#/day/4'; }); await page.waitForTimeout(200);
+    assert.ok((await page.textContent('.dayhead')).includes('Khoảng 20 phút'));
+  } finally { await browser.close(); }
+});
