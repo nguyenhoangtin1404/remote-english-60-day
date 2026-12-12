@@ -51,7 +51,7 @@
     if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
   }
 
-  /* ---------- chuỗi ngày học: mỗi 7 ngày được nghỉ 1 ngày (như ngày Pro-tip) mà không đứt chuỗi ---------- */
+  /* ---------- chuỗi ngày học: mỗi 7 ngày được nghỉ 1 ngày mà không đứt chuỗi ---------- */
   function dkey(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function logActivity() { S.log[dkey(new Date())] = 1; }
   function streak() {
@@ -462,7 +462,7 @@
   function footer(d) {
     var st = D(d.day), i = DAYS.indexOf(d), p = DAYS[i - 1], n = DAYS[i + 1], stars = '';
     for (var k = 1; k <= 5; k++) stars += '<button type="button" data-s="' + k + '" class="' + (st.stars >= k ? 'on' : '') + '" aria-label="' + k + ' trên 5 sao" aria-pressed="' + (st.stars === k) + '">' + ic('star') + '</button>';
-    return card('', 'Ghi chú & tự chấm', 'Ghi lại từ mới, lỗi hay gặp hoặc câu muốn dùng thật trong công việc.',
+    return card('', 'Ghi chú & tự chấm', 'Ghi lại từ mới, lỗi hay gặp hoặc câu muốn dùng khi nói chuyện bằng tiếng Anh.',
       '<textarea data-k="notes" aria-label="Ghi chú" placeholder="Ghi chú của bạn…" style="min-height:80px">' + esc(st.notes || '') + '</textarea>' +
       '<div class="row" style="margin-top:8px"><span class="meta">Hôm nay bạn tự tin mức nào?</span><span class="stars" role="group" aria-label="Tự chấm">' + stars + '</span></div>') +
       '<nav class="navbtns" aria-label="Chuyển ngày">' + (p ? '<a class="btn" href="#/day/' + p.day + '">' + ic('arrow-left') + 'Ngày ' + p.day + '</a>' : '<span></span>') +
@@ -673,7 +673,7 @@
   /* ---------- ghi âm (nhiều lần, gắn với trang hiện tại) ---------- */
   function recorderBlock() {
     return '<div class="rec"><button type="button" class="rec-btn" id="recBtn" aria-label="Bắt đầu ghi âm">' + ic('mic') + '</button>' +
-      '<div class="rec-info"><b id="recState">Chạm để ghi âm</b><span class="meta" id="recInfo" aria-live="polite">Nói 60–90 giây rồi nghe lại (cần cho phép micro).</span></div></div>' +
+      '<div class="rec-info"><b id="recState">Chạm để ghi âm</b><span class="meta" id="recInfo" aria-live="polite">Nói 30–45 giây rồi nghe lại (cần cho phép micro).</span></div></div>' +
       '<div id="recOut"></div>';
   }
   function bindRecorder(d, onTake) {

@@ -1,3 +1,494 @@
-/* tạm: sẽ sinh lại từ content/ */
-window.WEEKS={"1":"tạm"};
-window.DAYS=[{"day":1,"week":1,"type":"lesson","title":"Giới thiệu bản thân trong team IT","title_en":"Introduce yourself to a remote team","phrases":[["I mainly work with...","Tôi chủ yếu làm việc với..."],["My current focus is...","Hiện tại tôi tập trung vào..."],["I have experience with...","Tôi có kinh nghiệm với..."],["I’m responsible for...","Tôi chịu trách nhiệm về..."],["I’m still improving my...","Tôi vẫn đang cải thiện..."],["I’m happy to help with...","Tôi sẵn sàng hỗ trợ..."]],"trans":["Tôi chủ yếu làm việc với PHP và JavaScript.","Hiện tại tôi tập trung vào một ứng dụng web.","Tôi có kinh nghiệm làm việc với cơ sở dữ liệu."],"trans_ans":["I mainly work with PHP and JavaScript.","My current focus is a web application.","I have experience working with databases."],"write":"Viết phần giới thiệu 5–6 câu gửi vào kênh team mới.","speak":"Nói 60 giây về vai trò, công nghệ, kinh nghiệm và điều đang học.","transcript":"Hi team, I’m a web developer. I mainly work with PHP, JavaScript, and MySQL. I’m responsible for building and maintaining web features. I have experience with APIs and database queries. I’m still improving my spoken English, so please let me know if I miss anything. I’m happy to help with the team’s tasks.","questions":["Người nói giới thiệu những gì về bản thân?","Người nói dùng công nghệ nào và có kinh nghiệm gì?","Người nói đang cải thiện điều gì và sẵn sàng làm gì cho team?"],"listen_ans":["Người nói giới thiệu vai trò, công nghệ và kinh nghiệm làm web.","Người nói chủ yếu dùng PHP, JavaScript, MySQL và làm việc với API/database.","Người nói sẽ tiếp tục học tiếng Anh và hỗ trợ công việc của team."]},{"day":2,"week":1,"type":"lesson","title":"Stand-up: cập nhật công việc","title_en":"Daily stand-up update","phrases":[["Yesterday, I worked on...","Hôm qua tôi đã làm việc về..."],["Today, I’m going to...","Hôm nay tôi sẽ..."],["I’ve completed...","Tôi đã hoàn thành..."],["I’m making progress on...","Tôi đang có tiến triển với..."],["I’m blocked by...","Tôi đang bị vướng bởi..."],["No blockers on my side.","Phía tôi không có vướng mắc."]],"trans":["Hôm qua tôi đã sửa lỗi đăng nhập.","Hôm nay tôi sẽ viết unit test cho API thanh toán.","Tôi đang bị vướng vì chưa có tài liệu thiết kế."],"trans_ans":["Yesterday, I fixed the login issue.","Today, I’m going to write unit tests for the payment API.","I’m blocked because I haven’t received the design document yet."],"write":"Viết cập nhật stand-up gồm hôm qua, hôm nay và blocker.","speak":"Nói 60 giây theo ba ý: yesterday, today, blocker.","transcript":"Yesterday, I fixed the login validation bug and updated the ticket. Today, I’m going to write unit tests for the payment API. I’m blocked because the latest design document is not available yet. I’ve asked the product owner when it will be ready. I’ll update the team after the stand-up.","questions":["Hôm qua người nói đã làm gì, hôm nay sẽ làm gì?","Vì sao người nói đang bị vướng (blocked)?","Người nói đã hỏi ai, và sẽ làm gì sau stand-up?"],"listen_ans":["Đã sửa lỗi đăng nhập; hôm nay viết unit test cho payment API.","Người nói đang bị chặn vì thiếu tài liệu thiết kế mới.","Chờ product owner phản hồi và cập nhật team sau stand-up."]},{"day":3,"week":1,"type":"lesson","title":"Nêu blocker và nhờ hỗ trợ","title_en":"Explaining blockers and asking for help","phrases":[["I’m stuck on...","Tôi đang bị kẹt ở..."],["I’ve tried..., but...","Tôi đã thử..., nhưng..."],["Could you take a look at...?","Bạn xem giúp ... được không?"],["I’m waiting for...","Tôi đang chờ..."],["It’s taking longer than expected.","Việc này mất lâu hơn dự kiến."],["Could you point me in the right direction?","Bạn hướng dẫn tôi đúng hướng được không?"]],"trans":["Tôi đang bị kẹt ở lỗi kết nối cơ sở dữ liệu.","Tôi đã thử khởi động lại dịch vụ nhưng không được.","Bạn xem giúp pull request của tôi được không?"],"trans_ans":["I’m stuck on a database connection issue.","I’ve tried restarting the service, but it didn’t work.","Could you take a look at my pull request?"],"write":"Soạn tin nhắn Slack nêu lỗi, điều đã thử và hỗ trợ cần thiết.","speak":"Mô tả một lỗi trong 60 giây, kết thúc bằng câu hỏi cụ thể.","transcript":"I’m stuck on a database connection issue. I checked the credentials and restarted the service, but the problem remains. Could someone take a look at the connection logs? I can share the error message and the steps I tried. Once we identify the cause, I’ll update the ticket.","questions":["Người nói đang gặp lỗi gì?","Người nói đã thử những cách nào?","Người nói nhờ đồng nghiệp việc gì, và sẽ làm gì sau đó?"],"listen_ans":["Lỗi kết nối cơ sở dữ liệu vẫn còn.","Đã kiểm tra credentials và khởi động lại service.","Nhờ đồng nghiệp xem logs rồi cập nhật ticket khi tìm ra nguyên nhân."]},{"day":4,"week":1,"type":"lesson","title":"Slack: đặt câu hỏi rõ ràng","title_en":"Asking clear questions in chat","phrases":[["Quick question about...","Tôi có câu hỏi nhanh về..."],["Do you know who owns...?","Bạn biết ai phụ trách ... không?"],["Is there any documentation on...?","Có tài liệu nào về ... không?"],["Could you clarify what you mean by...?","Bạn làm rõ ý ... được không?"],["No rush, but...","Không gấp, nhưng..."],["Thanks in advance.","Cảm ơn trước nhé."]],"trans":["Tôi có câu hỏi nhanh về API người dùng.","Bạn biết ai phụ trách phần thanh toán không?","Có tài liệu nào về quy trình triển khai không?"],"trans_ans":["Quick question about the user API.","Do you know who owns the payment module?","Is there any documentation on the deployment process?"],"write":"Viết tin nhắn Slack có bối cảnh, câu hỏi và thông tin cần phản hồi.","speak":"Đóng vai người mới hỏi về tài liệu, người phụ trách và bước tiếp theo.","transcript":"Quick question about the user API. Is there any documentation on the authentication flow? I’m not sure who owns this part of the service. Could you point me to the right person or channel? No rush, but I’d like to confirm the expected response before I continue.","questions":["Người nói cần tài liệu về phần nào?","Người nói chưa biết điều gì về service này?","Người nói nhờ giúp điều gì trước khi làm tiếp?"],"listen_ans":["Người nói cần tài liệu về luồng authentication của user API.","Chưa biết ai phụ trách service.","Nhờ chỉ đúng người/kênh và xác nhận response mong đợi."]},{"day":5,"week":1,"type":"lesson","title":"Làm việc bất đồng bộ và bàn giao","title_en":"Async updates and handoffs","phrases":[["I’ve updated the status in...","Tôi đã cập nhật trạng thái trong..."],["The next step is to...","Bước tiếp theo là..."],["I’ll pick this up again...","Tôi sẽ tiếp tục việc này..."],["The test results show...","Kết quả kiểm thử cho thấy..."],["It’s ready for QA.","Nó đã sẵn sàng để QA kiểm tra."],["I’ll follow up tomorrow.","Tôi sẽ cập nhật tiếp vào ngày mai."]],"trans":["Tôi đã cập nhật trạng thái trong ticket.","Bước tiếp theo là kiểm tra trên staging.","Tôi sẽ tiếp tục việc này vào ngày mai."],"trans_ans":["I’ve updated the status in the ticket.","The next step is to test it on staging.","I’ll pick this up again tomorrow."],"write":"Viết cập nhật cuối ngày: trạng thái, phần còn lại, bước tiếp theo.","speak":"Bàn giao task trong 60 giây cho đồng nghiệp ở múi giờ khác.","transcript":"I’ve updated the status in the ticket and added the test results. The next step is to test the fix on staging. If the tests pass, I’ll ask QA to verify the main flow. I’ll pick this up again tomorrow if we need more time.","questions":["Người nói đã cập nhật những gì trong ticket?","Bước tiếp theo là gì, và ai sẽ xác minh?","Nếu cần thêm thời gian, người nói sẽ làm gì?"],"listen_ans":["Ticket đã cập nhật trạng thái và kết quả kiểm thử.","Bước tiếp theo là test fix trên staging và nhờ QA xác minh.","Tiếp tục vào ngày mai nếu cần thêm thời gian."]},{"day":6,"week":1,"type":"rest","title":"Nguyên tắc 'No Hello' & Văn hóa Giao tiếp Bất đồng bộ (Async)","tag":"ASYNC COMMUNICATION","intro":"Trong môi trường Remote IT toàn cầu, đồng nghiệp và khách hàng thường ở các múi giờ chênh lệch từ 4 đến 12 tiếng. Giao tiếp hiệu quả là chìa khóa sống còn để xây dựng sự tin cậy.","points":[["Tuyệt đối không gửi tin nhắn chỉ có 'Hi', 'Hello' hoặc 'Are you there?':","Khi bạn chỉ nhắn 'Hi', đối phương sẽ phải dừng việc để hỏi lại 'What's up?', sau đó mới chờ bạn gõ vấn đề. Hãy nhắn thẳng bối cảnh + câu hỏi + link ticket trong cùng 1 tin nhắn."],["Nguyên tắc 1-Message Rule:","Một tin nhắn chuẩn quốc tế luôn gồm 3 phần: (1) Bối cảnh task/issue, (2) Điều bạn đã thử/đang vướng, (3) Hành động bạn cần họ hỗ trợ hoặc câu hỏi lựa chọn A/B."],["Mẫu tin nhắn chuẩn Senior Remote Dev:","<i>'Hey Alex, quick question on ticket #402. The auth token expires after 15 mins on staging. Is this expected for testing, or should it match prod (24h)? Here's the log link: [url]. Thanks!'</i>"]],"reflect":"Tuần vừa qua, bạn có vô tình làm gián đoạn đồng nghiệp bằng tin nhắn thiếu bối cảnh không?"},{"day":7,"week":1,"type":"review","title":"Ôn tập tuần 1"}];
+/* TỰ SINH từ content/ bằng scripts/build-data.js — đừng sửa tay. */
+window.UNITS = {"1":{"name":"Leisure time","name_vi":"Thời gian rảnh rỗi"}};
+window.DAYS = [
+ {
+  "day": 1,
+  "unit": "1",
+  "section": "getting_started",
+  "type": "lesson",
+  "title": "Lúc rảnh bạn thích làm gì?",
+  "title_en": "What do you do in your leisure time?",
+  "phrases": [
+   [
+    "in my leisure time",
+    "trong thời gian rảnh rỗi của tôi"
+   ],
+   [
+    "do DIY (do-it-yourself)",
+    "tự làm đồ thủ công"
+   ],
+   [
+    "do puzzles",
+    "giải câu đố"
+   ],
+   [
+    "surf the net",
+    "lướt mạng"
+   ],
+   [
+    "message friends",
+    "nhắn tin với bạn bè"
+   ],
+   [
+    "hang out with friends",
+    "đi chơi với bạn bè"
+   ]
+  ],
+  "trans": [
+   "Trong thời gian rảnh rỗi, tôi thích giải câu đố.",
+   "Em gái tôi thường nhắn tin với bạn bè sau giờ học.",
+   "Cuối tuần, chúng tôi thường đi chơi với bạn bè ở công viên."
+  ],
+  "trans_ans": [
+   "In my leisure time, I like doing puzzles.",
+   "My sister often messages her friends after school.",
+   "At the weekend, we often hang out with our friends in the park."
+  ],
+  "write": "Viết 3–4 câu kể bạn thường làm gì trong thời gian rảnh (làm một mình và làm cùng bạn bè).",
+  "speak": "Nói 30–45 giây: Bạn thường làm gì lúc rảnh? Bạn thích làm một mình hay cùng bạn bè? Vì sao?",
+  "transcript": "Nam: Hi Emma! What are you doing here?\nEmma: Hi Nam. I'm looking for a cookbook. In my leisure time, I love cooking for my family.\nNam: Really? I didn't know that. I usually do puzzles. I'm looking for a new puzzle book.\nEmma: So you like spending time on your own?\nNam: Sometimes. But I also hang out with my friends. We go cycling or play football in the park.\nEmma: That sounds fun. I spend too much time surfing the net and messaging friends.\nNam: Would you like to go cycling with us on Saturday morning?\nEmma: Yes, I'd love to!",
+  "questions": [
+   "Emma đang tìm gì, và lúc rảnh cô ấy thích làm gì?",
+   "Nam thường làm gì khi rảnh?",
+   "Nam rủ Emma làm gì, vào lúc nào? Emma trả lời thế nào?"
+  ],
+  "listen_ans": [
+   "Emma tìm một cuốn sách dạy nấu ăn; cô ấy thích nấu ăn cho gia đình.",
+   "Nam giải câu đố; đôi khi đi chơi với bạn: đạp xe hoặc đá bóng ở công viên.",
+   "Rủ đi đạp xe vào sáng thứ Bảy; Emma nhận lời (I'd love to!)."
+  ]
+ },
+ {
+  "day": 2,
+  "unit": "1",
+  "section": "closer_look_1",
+  "type": "lesson",
+  "title": "Nói về điều mình thích và không thích",
+  "title_en": "Expressions about likes and dislikes",
+  "phrases": [
+   [
+    "be fond of + V-ing",
+    "thích (làm gì)"
+   ],
+   [
+    "be keen on + V-ing",
+    "rất thích, say mê"
+   ],
+   [
+    "be interested in + V-ing",
+    "quan tâm, hứng thú với"
+   ],
+   [
+    "be crazy about + V-ing",
+    "cực kì mê"
+   ],
+   [
+    "be into + V-ing",
+    "thích, mê (cách nói thân mật)"
+   ],
+   [
+    "be not into + V-ing",
+    "không thích lắm"
+   ]
+  ],
+  "trans": [
+   "Anh trai tôi cực kì mê chơi trò chơi điện tử.",
+   "Mai thích chụp ảnh thiên nhiên.",
+   "Tôi không hứng thú với việc xem phim kinh dị."
+  ],
+  "trans_ans": [
+   "My brother is crazy about playing computer games.",
+   "Mai is fond of taking photos of nature.",
+   "I'm not interested in watching horror films."
+  ],
+  "pron": {
+   "sounds": [
+    "/ʊ/",
+    "/uː/"
+   ],
+   "words": [
+    [
+     "book",
+     0
+    ],
+    [
+     "food",
+     1
+    ],
+    [
+     "good",
+     0
+    ],
+    [
+     "pool",
+     1
+    ],
+    [
+     "foot",
+     0
+    ],
+    [
+     "juice",
+     1
+    ],
+    [
+     "look",
+     0
+    ],
+    [
+     "moon",
+     1
+    ],
+    [
+     "pull",
+     0
+    ],
+    [
+     "blue",
+     1
+    ]
+   ],
+   "sentences": [
+    "Would you like a good book and some fruit juice?",
+    "We cook noodle soup and swim in the cool pool in June."
+   ]
+  },
+  "write": "Viết 4 câu về sở thích của bạn và người thân, mỗi câu dùng một cụm khác nhau (be fond of, be keen on…), có ít nhất 1 câu phủ định.",
+  "speak": "Nói 30–45 giây: kể 3 sở thích của bạn và 1 việc bạn không thích, dùng be fond of / be into / be not interested in.",
+  "transcript": "Hi, I'm Linh. Everyone in my family has a different hobby. My dad is crazy about fishing. He goes to the lake every Sunday morning. My mum is fond of growing flowers, so our balcony is full of colour. My little brother is into building models. He can sit for hours with his model cars. And me? I'm keen on reading comics, and I'm interested in drawing my own stories. But I'm not into fishing at all. I find it really boring! On Saturday evenings, we all cook dinner together. That's the only hobby we share.",
+  "questions": [
+   "Bố của Linh mê gì, và thường làm việc đó khi nào?",
+   "Mẹ và em trai của Linh thích làm gì?",
+   "Linh không thích việc gì? Cả nhà cùng làm gì?"
+  ],
+  "listen_ans": [
+   "Bố mê câu cá, sáng Chủ nhật nào cũng ra hồ.",
+   "Mẹ thích trồng hoa; em trai thích lắp mô hình xe.",
+   "Linh không thích câu cá; cả nhà cùng nấu bữa tối vào tối thứ Bảy."
+  ]
+ },
+ {
+  "day": 3,
+  "unit": "1",
+  "section": "closer_look_2",
+  "type": "lesson",
+  "title": "Động từ chỉ sự thích, ghét + V-ing / to V",
+  "title_en": "Verbs of liking and disliking",
+  "phrases": [
+   [
+    "enjoy + V-ing",
+    "thích, tận hưởng (việc gì)"
+   ],
+   [
+    "fancy + V-ing",
+    "thích, muốn (làm gì)"
+   ],
+   [
+    "detest + V-ing",
+    "rất ghét (làm gì)"
+   ],
+   [
+    "dislike + V-ing",
+    "không thích (làm gì)"
+   ],
+   [
+    "love / like + V-ing / to V",
+    "yêu thích / thích (làm gì)"
+   ],
+   [
+    "hate / prefer + V-ing / to V",
+    "ghét / thích (làm gì) hơn"
+   ]
+  ],
+  "grammar": {
+   "title": "Động từ chỉ sự thích, ghét",
+   "rules": [
+    "enjoy, fancy, detest, dislike + V-ing (chỉ dùng V-ing).",
+    "love, like, hate, prefer + V-ing hoặc to V (nghĩa gần như nhau).",
+    "Câu phủ định và câu hỏi dùng do/does: She doesn't enjoy dancing. Do you fancy going out?"
+   ],
+   "examples": [
+    "Tom enjoys playing chess with his grandpa.",
+    "I prefer reading / to read at home on rainy days."
+   ]
+  },
+  "trans": [
+   "Bạn tôi thích chơi cầu lông sau giờ học. (dùng enjoy)",
+   "Tôi thích ở nhà hơn vào những ngày mưa. (dùng prefer)",
+   "Em gái tôi ghét dậy sớm vào Chủ nhật. (dùng hate)"
+  ],
+  "trans_ans": [
+   "My friend enjoys playing badminton after school.",
+   "I prefer staying (or: to stay) at home on rainy days.",
+   "My sister hates getting up (or: to get up) early on Sundays."
+  ],
+  "write": "Viết 4 câu về việc bạn thích và ghét làm vào cuối tuần: ít nhất 1 câu với động từ chỉ đi với V-ing (enjoy, fancy, detest, dislike) và 1 câu với động từ đi được cả V-ing lẫn to V.",
+  "speak": "Nói 30–45 giây: kể 2 việc bạn enjoy, 1 việc bạn detest và 1 việc bạn prefer làm vào cuối tuần.",
+  "transcript": "Anna: Huy, do you fancy going to the cinema this weekend?\nHuy: Hmm, I don't really enjoy watching films at the cinema. It's too noisy.\nAnna: Oh. What do you like doing at the weekend, then?\nHuy: I love to cycle around the lake. And I enjoy playing chess with my grandpa.\nAnna: I prefer staying indoors. I detest getting wet in the rain!\nHuy: It will be sunny on Sunday. Why don't you join me? We can cycle and then have ice cream.\nAnna: OK, that sounds great. But I hate getting up early, so let's meet at nine.",
+  "questions": [
+   "Vì sao Huy không thích xem phim ở rạp?",
+   "Huy thích làm gì vào cuối tuần?",
+   "Hai bạn hẹn nhau làm gì, lúc mấy giờ? Vì sao lại chọn giờ đó?"
+  ],
+  "listen_ans": [
+   "Vì ở rạp quá ồn.",
+   "Đạp xe quanh hồ và chơi cờ với ông.",
+   "Chủ nhật đạp xe rồi ăn kem, gặp lúc 9 giờ vì Anna ghét dậy sớm."
+  ]
+ },
+ {
+  "day": 4,
+  "unit": "1",
+  "section": "communication",
+  "type": "lesson",
+  "title": "Mời và nhận lời mời",
+  "title_en": "Inviting and accepting invitations",
+  "phrases": [
+   [
+    "Would you like to + V…?",
+    "Bạn có muốn… không?"
+   ],
+   [
+    "Do you fancy + V-ing…?",
+    "Bạn có thích… không?"
+   ],
+   [
+    "I'd love to.",
+    "Mình rất muốn."
+   ],
+   [
+    "That's great. Thanks.",
+    "Tuyệt quá. Cảm ơn nhé."
+   ],
+   [
+    "Sounds fun!",
+    "Nghe vui đấy!"
+   ],
+   [
+    "Let's meet at…",
+    "Hẹn gặp ở/lúc…"
+   ]
+  ],
+  "trans": [
+   "Bạn có muốn đi bơi với mình chiều nay không?",
+   "Mình rất muốn. Hẹn gặp ở cổng trường lúc 4 giờ nhé."
+  ],
+  "trans_ans": [
+   "Would you like to go swimming with me this afternoon?",
+   "I'd love to. Let's meet at the school gate at 4 o'clock."
+  ],
+  "write": "Viết một đoạn hội thoại 4–6 lượt: mời một người bạn tham gia một hoạt động (chơi cầu lông, làm hoa giấy, ăn pizza tự làm…); bạn ấy nhận lời, hai bạn hẹn giờ và địa điểm.",
+  "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai): mời và nhận lời trong 3 tình huống: chơi cầu lông, làm hoa giấy, ăn thử pizza tự làm.",
+  "transcript": "Mia, 14, Australia: I live near the beach, so I'm crazy about surfing. I go surfing with my dad every Saturday morning. It keeps me fit, and I feel free on the waves.\nArjun, 13, India: My favourite hobby is flying kites. My cousins and I make our own kites from paper and bamboo. In January, we join a big kite festival in our city.\nHoa, 14, Viet Nam: I'm into baking. I usually bake cookies with my grandma on Sunday afternoons. Baking helps me relax, and my family loves eating my cakes!",
+  "questions": [
+   "Mia lướt sóng với ai, khi nào? Lướt sóng có lợi gì cho bạn ấy?",
+   "Arjun và anh em họ làm diều bằng gì? Vào tháng Một họ làm gì?",
+   "Hoa nướng bánh với ai? Vì sao bạn ấy thích nướng bánh?"
+  ],
+  "listen_ans": [
+   "Với bố, mỗi sáng thứ Bảy; giúp bạn khoẻ mạnh và thấy tự do.",
+   "Bằng giấy và tre; tháng Một họ tham gia lễ hội thả diều lớn ở thành phố.",
+   "Với bà, vào chiều Chủ nhật; giúp bạn thư giãn và cả nhà thích ăn bánh bạn làm."
+  ]
+ },
+ {
+  "day": 5,
+  "unit": "1",
+  "section": "skills_1",
+  "type": "lesson",
+  "title": "Đọc: hoạt động cùng gia đình",
+  "title_en": "Reading about leisure activities with family",
+  "phrases": [
+   [
+    "spend time with my family",
+    "dành thời gian cho gia đình"
+   ],
+   [
+    "connect with each other",
+    "gắn kết với nhau"
+   ],
+   [
+    "go for a bike ride",
+    "đi đạp xe"
+   ],
+   [
+    "do gardening",
+    "làm vườn"
+   ],
+   [
+    "look for recipes",
+    "tìm công thức nấu ăn"
+   ],
+   [
+    "win a prize",
+    "đoạt giải"
+   ]
+  ],
+  "trans": [
+   "Gia đình tôi thường đi đạp xe vào sáng Chủ nhật.",
+   "Mẹ và tôi tìm công thức nấu ăn trên mạng."
+  ],
+  "trans_ans": [
+   "My family usually goes for a bike ride on Sunday mornings.",
+   "My mum and I look for recipes online."
+  ],
+  "reading": "My name is Duc, and I live in Hue with my parents and my younger sister, Vy. I love spending time with my family because it helps us connect with each other.\nOn Saturday mornings, we usually go for a bike ride along the Perfume River. The air is fresh and cool, and we often stop for a bowl of noodles on the way home. In the afternoon, my mum and I do gardening on our roof. We grow tomatoes, herbs and some beautiful flowers.\nIn the evening, Vy and I look for recipes online and cook dinner together. Sometimes the food is delicious; sometimes it isn't! But my favourite activity is making paper models with my dad. Last year, our model of Thien Mu Pagoda won a prize at my school's science fair. I felt so proud!",
+  "transcript": "My name is Duc, and I live in Hue with my parents and my younger sister, Vy. I love spending time with my family because it helps us connect with each other.\nOn Saturday mornings, we usually go for a bike ride along the Perfume River. The air is fresh and cool, and we often stop for a bowl of noodles on the way home. In the afternoon, my mum and I do gardening on our roof. We grow tomatoes, herbs and some beautiful flowers.\nIn the evening, Vy and I look for recipes online and cook dinner together. Sometimes the food is delicious; sometimes it isn't! But my favourite activity is making paper models with my dad. Last year, our model of Thien Mu Pagoda won a prize at my school's science fair. I felt so proud!",
+  "questions": [
+   "Vì sao Duc thích dành thời gian cho gia đình?",
+   "Sáng và chiều thứ Bảy, gia đình Duc làm gì?",
+   "Hoạt động Duc thích nhất là gì? Kết quả ra sao?"
+  ],
+  "listen_ans": [
+   "Vì việc đó giúp cả nhà gắn kết với nhau.",
+   "Sáng: đạp xe dọc sông Hương, ăn bún trên đường về; chiều: Duc và mẹ làm vườn trên sân thượng.",
+   "Làm mô hình giấy với bố; mô hình chùa Thiên Mụ đoạt giải ở hội chợ khoa học của trường."
+  ],
+  "write": "Trả lời bằng 2–3 câu: Cuối tuần bạn thường làm gì cùng gia đình? Bạn thích hoạt động nào nhất, vì sao?",
+  "speak": "Nói 30–45 giây trả lời: Bạn thường làm gì với gia đình? Bạn thích hoạt động nào nhất, vì sao? Bạn cảm thấy thế nào khi ở bên gia đình?"
+ },
+ {
+  "day": 6,
+  "unit": "1",
+  "section": "skills_2",
+  "type": "lesson",
+  "title": "Nghe và viết email: hoạt động cùng bạn bè",
+  "title_en": "Leisure activities with friends",
+  "phrases": [
+   [
+    "have free time",
+    "có thời gian rảnh"
+   ],
+   [
+    "invite friends to my house",
+    "mời bạn bè đến nhà"
+   ],
+   [
+    "go to the sports centre",
+    "đến trung tâm thể thao"
+   ],
+   [
+    "go for a walk around…",
+    "đi dạo quanh…"
+   ],
+   [
+    "It's nice to hear from you again.",
+    "Rất vui khi lại nhận được thư của bạn."
+   ],
+   [
+    "Bye for now.",
+    "Tạm biệt nhé. (cuối thư thân mật)"
+   ]
+  ],
+  "trans": [
+   "Khi trời mưa, tôi mời bạn bè đến nhà chơi.",
+   "Rất vui khi lại nhận được thư của bạn."
+  ],
+  "trans_ans": [
+   "When it's rainy, I invite my friends to my house.",
+   "It's nice to hear from you again."
+  ],
+  "write": "Viết email cho một người bạn qua thư (penfriend) kể bạn thường làm gì với bạn bè lúc rảnh: khi nào, làm gì, vì sao. Phần thân 60–80 từ (sách yêu cầu cả email 80–100 từ).",
+  "write_frame": {
+   "open": "Hi Alex,\n\nIt's nice to hear from you again. Let me tell you about what I usually do with my friends in my free time.",
+   "close": "Bye for now,\n[Tên của bạn]"
+  },
+  "speak": "Nói 30 giây trả lời: Khi nào bạn rảnh? Bạn thường làm gì với bạn bè? Vì sao bạn thích những hoạt động đó?",
+  "transcript": "Reporter: Hi Leo. When do you usually have free time?\nLeo: Mostly on Sunday afternoons, after I finish my homework.\nReporter: Who do you spend it with?\nLeo: With my friends from school. Sometimes we go to the sports centre to play table tennis. It's cheap, and we can play for two hours.\nReporter: What else do you do together?\nLeo: When it's rainy, I invite friends to my house. We make pancakes and play board games. On sunny days, we go for a walk around the old town and take photos. It's a great way to relax after a busy week.",
+  "questions": [
+   "Leo thường rảnh vào lúc nào?",
+   "Leo và các bạn chơi gì ở trung tâm thể thao? Vì sao?",
+   "Khi trời mưa và khi trời nắng, các bạn làm gì?"
+  ],
+  "listen_ans": [
+   "Chiều Chủ nhật, sau khi làm xong bài tập.",
+   "Bóng bàn, vì rẻ và chơi được hai tiếng.",
+   "Mưa: mời bạn đến nhà làm bánh kếp, chơi board game; nắng: đi dạo phố cổ và chụp ảnh."
+  ]
+ },
+ {
+  "day": 7,
+  "unit": "1",
+  "section": "looking_back",
+  "type": "lookingback",
+  "title": "Ôn tập Unit 1",
+  "exercises": [
+   {
+    "q": "Lan loves doing ___. She finishes a crossword every evening.",
+    "options": [
+     "puzzles",
+     "DIY",
+     "sport"
+    ],
+    "ans": "puzzles"
+   },
+   {
+    "q": "My brother is fond ___ playing the guitar.",
+    "options": [
+     "of",
+     "on",
+     "in"
+    ],
+    "ans": "of"
+   },
+   {
+    "q": "Are you interested ___ learning Japanese?",
+    "options": [
+     "in",
+     "about",
+     "into"
+    ],
+    "ans": "in"
+   },
+   {
+    "q": "Minh detests ___ up early on Sundays.",
+    "options": [
+     "get",
+     "getting",
+     "to get"
+    ],
+    "ans": "getting"
+   },
+   {
+    "q": "Do you fancy ___ to the cinema tonight?",
+    "options": [
+     "go",
+     "going",
+     "to go"
+    ],
+    "ans": "going"
+   },
+   {
+    "q": "Which word has the sound /uː/ ?",
+    "options": [
+     "good",
+     "foot",
+     "school"
+    ],
+    "ans": "school"
+   }
+  ]
+ },
+ {
+  "day": 8,
+  "unit": "1",
+  "section": "project",
+  "type": "project",
+  "title": "Dự án: khảo sát thời gian rảnh",
+  "intro": "Làm theo nhóm: phỏng vấn các bạn trong lớp về thời gian rảnh, rồi báo cáo kết quả trước lớp.",
+  "steps": [
+   "Chuẩn bị 5 câu hỏi, ví dụ: When do you have free time? What do you like doing with your family / with your friends / on your own? What would you like to try in the future?",
+   "Phỏng vấn 4–6 bạn, ghi câu trả lời vào bảng: Tên – Câu 1 – … – Câu 5.",
+   "Cả nhóm tìm hoạt động được nhiều bạn chọn nhất ở mỗi câu.",
+   "Báo cáo 1–2 phút: How many students did you interview? What are the most popular activities with family, with friends and on their own?"
+  ],
+  "can_do": [
+   "use words about leisure activities and expressions for likes and dislikes",
+   "say the sounds /ʊ/ and /uː/ correctly in words and sentences",
+   "use verbs of liking and disliking + V-ing / to-infinitive",
+   "invite someone and accept an invitation",
+   "read and talk about leisure activities with family",
+   "listen to and write an email about leisure activities with friends"
+  ]
+ }
+];

@@ -50,3 +50,16 @@ test('Review: Language có bài tập, Skills có 3 bước', async () => {
     assert.deepStrictEqual((await prog(page, 10)).map((s) => s[0]), ['Đọc/Nghe', 'Viết', 'Nói']);
   } finally { await browser.close(); }
 });
+
+test('nội dung thật (data.js): mọi ngày mở được không lỗi', async () => {
+  const { page, browser, errors } = await openApp({ data: 'real' });
+  try {
+    const n = await page.evaluate(() => window.DAYS.length);
+    assert.ok(n >= 8);
+    for (let i = 1; i <= n; i++) {
+      await page.evaluate((x) => { location.hash = '#/day/' + x; }, i); await page.waitForTimeout(120);
+      assert.ok(await page.$('.dayhead'), 'ngày ' + i);
+    }
+    assert.deepStrictEqual(errors, []);
+  } finally { await browser.close(); }
+});
