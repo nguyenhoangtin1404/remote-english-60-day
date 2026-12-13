@@ -1,0 +1,286 @@
+{
+  "days": [
+    {
+      "section": "getting_started",
+      "type": "lesson",
+      "title": "Tin vui cho học sinh",
+      "title_en": "Great news for students",
+      "phrases": [
+        ["face-to-face classes", "lớp học trực tiếp"],
+        ["interact with classmates", "tương tác với bạn cùng lớp"],
+        ["breakout rooms", "phòng thảo luận nhóm (trực tuyến)"],
+        ["3D contact lenses", "kính áp tròng 3D"],
+        ["robot teacher", "giáo viên rô-bốt"],
+        ["mark our work and give feedback", "chấm bài và nhận xét"]
+      ],
+      "trans": [
+        "Mình thích học trực tiếp vì có thể tương tác với bạn cùng lớp.",
+        "Cô giáo chia chúng tôi vào các phòng thảo luận nhóm.",
+        "Giáo viên rô-bốt có thể chấm bài và nhận xét."
+      ],
+      "trans_ans": [
+        "I prefer face-to-face classes because I can interact with my classmates.",
+        "Our teacher put us into breakout rooms.",
+        "Robot teachers can mark our work and give feedback."
+      ],
+      "write": "Viết 3–4 câu: Bạn thích học trực tuyến hay học trực tiếp hơn? Vì sao?",
+      "speak": "Nói 30–45 giây: Nếu lớp bạn có một giáo viên rô-bốt, bạn muốn nó giúp bạn những việc gì?",
+      "transcript": "Khang: Emma, did you enjoy the online lesson this morning?\nEmma: Not much. I prefer face-to-face classes. I like to interact with my classmates and my teacher.\nKhang: But we could still work together in breakout rooms.\nEmma: That's true. But my Internet connection was slow, and my eyes got tired after two hours.\nKhang: Then I've got great news for you. My cousin read that 3D contact lenses will be available soon. You can read texts on them without a computer screen.\nEmma: Really? That's cool.\nKhang: And there's more. Some schools are testing robot teachers. They can mark our work and give us feedback.\nEmma: Wow! But I still want a real teacher.",
+      "questions": [
+        "Vì sao Emma thích học trực tiếp hơn? Sáng nay Emma gặp vấn đề gì?",
+        "Kính áp tròng 3D giúp được gì?",
+        "Giáo viên rô-bốt làm được những gì? Emma nghĩ sao?"
+      ],
+      "listen_ans": [
+        "Thích tương tác với bạn và thầy cô; mạng chậm, mỏi mắt sau hai tiếng.",
+        "Đọc được chữ trên kính mà không cần màn hình máy tính.",
+        "Chấm bài và nhận xét; Emma vẫn muốn có giáo viên thật."
+      ]
+    },
+    {
+      "section": "closer_look_1",
+      "type": "lesson",
+      "title": "Từ vựng khoa học và công nghệ",
+      "title_en": "Science and technology",
+      "phrases": [
+        ["invent", "phát minh"],
+        ["discover", "phát hiện ra"],
+        ["carry out experiments", "tiến hành thí nghiệm"],
+        ["fingerprint scanner", "máy quét vân tay"],
+        ["face recognition", "nhận diện khuôn mặt"],
+        ["eye-tracking", "công nghệ theo dõi chuyển động mắt"]
+      ],
+      "trans": [
+        "Alexander Graham Bell đã phát minh ra điện thoại.",
+        "Các nhà khoa học đã tiến hành nhiều thí nghiệm.",
+        "Trường tôi dùng máy quét vân tay để điểm danh."
+      ],
+      "trans_ans": [
+        "Alexander Graham Bell invented the telephone.",
+        "Scientists have carried out many experiments.",
+        "My school uses a fingerprint scanner to check attendance."
+      ],
+      "pron": {
+        "label": "Trọng âm câu: từ nào thường được nhấn?",
+        "sounds": [
+          "thường nhấn",
+          "thường không nhấn"
+        ],
+        "words": [["robot", 0], ["the", 1], ["invent", 0], ["an", 1], ["won't", 0], ["to", 1], ["what", 0], ["he", 1], ["quickly", 0], ["is", 1]],
+        "sentences": [
+          "What did he invent?",
+          "We won't have a robot teacher next year.",
+          "Did she buy a new smartphone? – No, she didn't."
+        ]
+      },
+      "write": "Viết 4 câu về một phát minh hoặc phát hiện khoa học bạn biết (ai, khi nào, để làm gì), dùng invent / discover / create.",
+      "speak": "Nói 30–45 giây: Trường bạn hoặc nơi bạn sống đã dùng những công nghệ nào (máy quét vân tay, nhận diện khuôn mặt, gọi video…)? Bạn thấy thế nào?",
+      "transcript": "Welcome to our science podcast. Today, let's talk about inventions and discoveries. Inventors create things that did not exist before. For example, Thomas Edison invented a long-lasting light bulb in 1879. Scientists also discover things that already exist in nature. Marie Curie and Pierre Curie discovered radium after carrying out many experiments. Today, new technologies are changing our lives. Many phones have a fingerprint scanner or use face recognition to unlock. Some schools test eye-tracking glasses to see if students are following the lesson. And thanks to video conferencing, scientists in different countries can work together every day.",
+      "questions": [
+        "Phát minh và phát hiện khác nhau thế nào? Edison đã phát minh ra gì, năm nào?",
+        "Ông bà Curie đã phát hiện ra gì?",
+        "Những công nghệ mới nào được nhắc đến, dùng để làm gì?"
+      ],
+      "listen_ans": [
+        "Nhà phát minh tạo ra thứ chưa từng có; nhà khoa học phát hiện ra thứ đã có trong tự nhiên; Edison phát minh bóng đèn dùng được lâu năm 1879.",
+        "Chất radium, sau khi tiến hành nhiều thí nghiệm.",
+        "Máy quét vân tay và nhận diện khuôn mặt để mở khoá điện thoại; kính theo dõi mắt để xem học sinh có theo kịp bài không; hội nghị trực tuyến giúp các nhà khoa học ở nhiều nước làm việc cùng nhau."
+      ]
+    },
+    {
+      "section": "closer_look_2",
+      "type": "lesson",
+      "title": "Câu tường thuật (câu trần thuật)",
+      "title_en": "Reported speech (statements)",
+      "phrases": [
+        ["She said that she loved science.", "Cô ấy nói rằng cô ấy yêu khoa học."],
+        ["He said he was using a new app.", "Anh ấy nói anh ấy đang dùng một ứng dụng mới."],
+        ["My uncle said robots would teach us.", "Chú tôi nói rô-bốt sẽ dạy chúng tôi."],
+        ["Tom said they were going to build a lab.", "Tom nói họ sắp xây một phòng thí nghiệm."],
+        ["Mai said she didn't have a laptop.", "Mai nói cô ấy không có máy tính xách tay."],
+        ["The teacher said there were no classes the next day.", "Thầy nói hôm sau không có tiết học."]
+      ],
+      "grammar": {
+        "title": "Câu tường thuật (câu trần thuật)",
+        "rules": [
+          "Dùng câu tường thuật để kể lại lời người khác nói: Mi said, \"I want a new computer.\" → Mi said (that) she wanted a new computer.",
+          "Lùi thì: hiện tại đơn → quá khứ đơn; hiện tại tiếp diễn → quá khứ tiếp diễn; will → would; am / is / are going to → was / were going to; can → could.",
+          "Đổi đại từ và tính từ sở hữu theo người nói: I → he / she; my → his / her; we → they; our → their.",
+          "Đổi trạng từ thời gian, nơi chốn: now → then; today → that day; tomorrow → the next day / the following day; next week → the following week; here → there; this → that."
+        ],
+        "examples": [
+          "\"We will live much longer in the future,\" said the scientist. → The scientist said that they would live much longer in the future.",
+          "\"I am talking to Phong now,\" Tom said. → Tom said he was talking to Phong then."
+        ]
+      },
+      "trans": [
+        "Nam nói rằng bạn ấy là thành viên câu lạc bộ tin học.",
+        "Cô giáo nói hôm sau chúng tôi sẽ học trực tuyến.",
+        "Bố tôi nói ông ấy đang tìm hiểu về rô-bốt."
+      ],
+      "trans_ans": [
+        "Nam said that he was a member of the IT club.",
+        "Our teacher said we would learn online the next day.",
+        "My dad said he was learning about robots."
+      ],
+      "write": "Viết lại 4 câu bạn nghe được hôm nay (của bố mẹ, thầy cô, bạn bè) bằng câu tường thuật, ví dụ: My mum said that she was busy.",
+      "speak": "Nói 30–45 giây: Kể lại cho người khác nghe 3 điều thầy cô hoặc bạn bè đã nói với bạn tuần này, dùng câu tường thuật.",
+      "transcript": "Ha: Duy, you missed the science club meeting yesterday. Do you want to know what happened?\nDuy: Yes, please!\nHa: Well, Mr Long said that our school was going to open a new robotics lab next month.\nDuy: Wow! What else did he say?\nHa: He said that a company would give us five robots. And he said they were looking for students to join a robot competition.\nDuy: Did anyone say anything about the science fair?\nHa: Yes. Linh said that her group was building a smart rubbish bin. She said it could sort plastic and paper by itself.\nDuy: That's amazing. I'll go to the next meeting!",
+      "questions": [
+        "Thầy Long nói gì về phòng thí nghiệm rô-bốt?",
+        "Thầy còn nói gì về rô-bốt và cuộc thi?",
+        "Linh nói gì về dự án của nhóm mình?"
+      ],
+      "listen_ans": [
+        "Trường sắp mở phòng thí nghiệm rô-bốt mới vào tháng sau.",
+        "Một công ty sẽ tặng 5 con rô-bốt; đang tìm học sinh tham gia cuộc thi rô-bốt.",
+        "Nhóm Linh đang làm thùng rác thông minh, tự phân loại nhựa và giấy."
+      ]
+    },
+    {
+      "section": "communication",
+      "type": "lesson",
+      "title": "Báo tin vui và đáp lại",
+      "title_en": "Giving and responding to good news",
+      "phrases": [
+        ["Great news for us!", "Tin vui cho chúng ta đây!"],
+        ["Guess what? I won first prize.", "Đoán xem? Mình đạt giải nhất."],
+        ["Congratulations!", "Chúc mừng bạn!"],
+        ["That's fantastic!", "Thật tuyệt vời!"],
+        ["Well done!", "Giỏi lắm!"],
+        ["become more independent", "trở nên tự lập hơn"]
+      ],
+      "trans": [
+        "Tin vui cho chúng ta đây! Trường sắp có thư viện điện tử.",
+        "Chúc mừng bạn! Thật tuyệt vời!"
+      ],
+      "trans_ans": [
+        "Great news for us! Our school is going to have an e-library.",
+        "Congratulations! That's fantastic!"
+      ],
+      "write": "Viết một đoạn hội thoại 4–6 lượt: một bạn báo tin vui (đạt giải, trường có máy bán hàng tự động mới, được đi tham quan…), bạn kia đáp lại (Congratulations! / That's fantastic! / Well done!).",
+      "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) báo tin vui và đáp lại trong 2 tình huống: trường sắp có phòng máy tính mới; bạn đạt giải nhì cuộc thi khoa học. Sau đó nói: học trực tuyến có lợi và có vấn đề gì với bạn?",
+      "transcript": "Sam: Our school uses an online learning platform. My teacher posts videos and exercises there. It's quite convenient, and I can study at my own speed. But sometimes the Internet connection is weak.\nTrang: We have online classes when the weather is bad. I don't like them much because my eyes get tired and I can't concentrate well. But they help me become more independent.\nNick: We use video conferencing to discuss and share ideas. We work in breakout rooms. It saves time because we don't have to travel. However, some students in my class don't have computers at home.",
+      "questions": [
+        "Trường của Sam dùng gì? Bạn ấy thấy có lợi và có vấn đề gì?",
+        "Khi nào Trang học trực tuyến? Bạn ấy nêu nhược điểm và ưu điểm nào?",
+        "Lớp Nick dùng hội nghị trực tuyến để làm gì? Có lợi và có vấn đề gì?"
+      ],
+      "listen_ans": [
+        "Một nền tảng học trực tuyến (thầy cô đăng video, bài tập); tiện lợi, học theo tốc độ của mình; đôi khi mạng yếu.",
+        "Khi thời tiết xấu; mỏi mắt, khó tập trung; nhưng giúp bạn ấy tự lập hơn.",
+        "Thảo luận và chia sẻ ý tưởng, làm việc trong phòng nhóm; tiết kiệm thời gian đi lại; một số bạn không có máy tính ở nhà."
+      ]
+    },
+    {
+      "section": "skills_1",
+      "type": "lesson",
+      "title": "Đọc: quảng cáo về công nghệ mới",
+      "title_en": "Advertisements about new technologies",
+      "phrases": [
+        ["check attendance", "điểm danh"],
+        ["identify students", "nhận diện học sinh"],
+        ["save time", "tiết kiệm thời gian"],
+        ["follow the lesson", "theo kịp bài học"],
+        ["report results to teachers", "báo kết quả cho giáo viên"],
+        ["effortless", "không tốn sức, nhẹ nhàng"]
+      ],
+      "trans": [
+        "Máy này điểm danh chỉ trong vài giây.",
+        "Ứng dụng báo kết quả học tập cho giáo viên."
+      ],
+      "trans_ans": [
+        "This machine checks attendance in just a few seconds.",
+        "The app reports study results to teachers."
+      ],
+      "reading": "SMARTGATE. Say goodbye to calling the register!\nSmartGate uses face recognition to identify students as they walk through the school gate. It checks attendance in just two seconds and sends the list to teachers immediately. Parents get a message when their child arrives at school. SmartGate can also be used in libraries, so students can borrow books without a library card. Save time and keep your school safe!\nEYELEARN GLASSES. Learning made effortless!\nAre your students really following the lesson? EyeLearn glasses use eye-tracking technology to find out. When a student looks confused or stops paying attention, the glasses tell the teacher. They also show short notes and pictures in front of the student's eyes to explain difficult words. After each lesson, EyeLearn reports every student's results to the teacher. Visit our website for a free one-month trial.",
+      "transcript": "SMARTGATE. Say goodbye to calling the register!\nSmartGate uses face recognition to identify students as they walk through the school gate. It checks attendance in just two seconds and sends the list to teachers immediately. Parents get a message when their child arrives at school. SmartGate can also be used in libraries, so students can borrow books without a library card. Save time and keep your school safe!\nEYELEARN GLASSES. Learning made effortless!\nAre your students really following the lesson? EyeLearn glasses use eye-tracking technology to find out. When a student looks confused or stops paying attention, the glasses tell the teacher. They also show short notes and pictures in front of the student's eyes to explain difficult words. After each lesson, EyeLearn reports every student's results to the teacher. Visit our website for a free one-month trial.",
+      "questions": [
+        "SmartGate dùng công nghệ gì? Nó điểm danh thế nào?",
+        "SmartGate còn có lợi gì cho phụ huynh và thư viện?",
+        "Kính EyeLearn hoạt động thế nào và giúp gì cho học sinh, giáo viên?"
+      ],
+      "listen_ans": [
+        "Nhận diện khuôn mặt; nhận diện học sinh khi đi qua cổng, điểm danh trong 2 giây và gửi ngay danh sách cho giáo viên.",
+        "Phụ huynh nhận tin nhắn khi con đến trường; ở thư viện học sinh mượn sách không cần thẻ.",
+        "Dùng công nghệ theo dõi mắt: báo giáo viên khi học sinh bối rối hoặc mất tập trung, hiện ghi chú và hình ảnh giải thích từ khó, sau mỗi buổi báo kết quả cho giáo viên."
+      ],
+      "write": "Trả lời bằng 2–3 câu: Bạn có muốn trường mình dùng SmartGate hoặc EyeLearn không? Vì sao?",
+      "speak": "Nói 45–60 giây về một công nghệ hoặc phát minh bạn thích: nó là gì, ai phát minh, khi nào, nó có lợi ích gì."
+    },
+    {
+      "section": "skills_2",
+      "type": "lesson",
+      "title": "Nghe và viết: giáo viên rô-bốt",
+      "title_en": "A robot teacher",
+      "phrases": [
+        ["replace teachers", "thay thế giáo viên"],
+        ["speak many languages", "nói được nhiều thứ tiếng"],
+        ["in real time", "ngay lập tức, theo thời gian thực"],
+        ["have emotional connections", "có sự gắn kết tình cảm"],
+        ["never get tired", "không bao giờ mệt"],
+        ["teach students how to behave", "dạy học sinh cách cư xử"]
+      ],
+      "trans": [
+        "Rô-bốt không bao giờ mệt khi lặp lại từ mới.",
+        "Rô-bốt không thể có sự gắn kết tình cảm với học sinh."
+      ],
+      "trans_ans": [
+        "Robots never get tired when they repeat new words.",
+        "Robots can't have emotional connections with students."
+      ],
+      "write": "Viết đoạn văn nêu ý kiến: bạn đồng ý hay không đồng ý rằng rô-bốt sẽ sớm thay thế giáo viên ở trường (chọn một, xoá phần còn lại trong câu mở và câu kết). Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+      "write_frame": {
+        "open": "I agree / disagree that robots will soon replace teachers at school. First, they",
+        "close": "For these reasons, I think robots will / won't replace teachers soon."
+      },
+      "speak": "Nói 30 giây: Theo bạn, việc gì giáo viên rô-bốt làm tốt hơn giáo viên thật, và việc gì nó không làm được?",
+      "transcript": "Reporter: Today I'm at Sunrise Primary School, where a robot called Ivy teaches English. Ms Hoa, what can Ivy do?\nMs Hoa: Ivy can speak twelve languages. She teaches vocabulary and pronunciation, and students can practise speaking with her in real time.\nReporter: Do students like her?\nMs Hoa: Yes, very much. She never gets tired when she repeats words, and she can even dance and sing.\nReporter: So will robots replace teachers?\nMs Hoa: I don't think so. Ivy can't teach students how to behave, and she can't have emotional connections with them. She also can't solve problems between students. Real teachers are still very important.",
+      "questions": [
+        "Rô-bốt Ivy dạy ở đâu, dạy môn gì? Ivy nói được bao nhiêu thứ tiếng?",
+        "Ivy làm được những gì? Vì sao học sinh thích Ivy?",
+        "Ivy không làm được những gì? Cô Hoa nghĩ rô-bốt có thay thế giáo viên không?"
+      ],
+      "listen_ans": [
+        "Trường tiểu học Sunrise, dạy tiếng Anh; 12 thứ tiếng.",
+        "Dạy từ vựng và phát âm, học sinh luyện nói với Ivy ngay lập tức; không bao giờ mệt khi lặp lại từ, còn biết nhảy và hát.",
+        "Không dạy được cách cư xử, không có gắn kết tình cảm với học sinh, không giải quyết được mâu thuẫn giữa học sinh; cô Hoa nghĩ là không, giáo viên thật vẫn rất quan trọng."
+      ]
+    },
+    {
+      "section": "looking_back",
+      "type": "lookingback",
+      "title": "Ôn tập Unit 11",
+      "exercises": [
+        { "q": "Thomas Edison ___ the light bulb.", "options": ["invented", "discovered", "explored"], "ans": "invented" },
+        { "q": "Marie Curie and Pierre Curie ___ radium.", "options": ["discovered", "invented", "created"], "ans": "discovered" },
+        { "q": "Scan your finger on this ___ to check attendance, please.", "options": ["fingerprint scanner", "contact lens", "breakout room"], "ans": "fingerprint scanner" },
+        { "q": "Mi said, \"I love science.\" → Mi said that she ___ science.", "options": ["loved", "loves", "will love"], "ans": "loved" },
+        { "q": "\"We will have a new lab,\" said the teacher. → The teacher said that they ___ a new lab.", "options": ["would have", "will have", "had had"], "ans": "would have" },
+        { "q": "\"I'm talking to Phong now,\" Tom said. → Tom said he was talking to Phong ___.", "options": ["then", "now", "tomorrow"], "ans": "then" }
+      ]
+    },
+    {
+      "section": "project",
+      "type": "project",
+      "title": "Dự án: phát minh của em",
+      "intro": "Làm theo nhóm: nghĩ về một vấn đề bạn gặp ở nhà hoặc ở trường, rồi tưởng tượng một phát minh (dụng cụ, máy móc, ứng dụng…) giúp giải quyết vấn đề đó.",
+      "steps": [
+        "Chọn vấn đề cần giải quyết (quên mang đồ, cặp sách nặng, phòng học nóng…).",
+        "Trả lời các câu hỏi: Phát minh tên là gì? Nó trông như thế nào? Nó giúp bạn giải quyết vấn đề ra sao?",
+        "Làm poster có hình minh hoạ hoặc làm mô hình bằng giấy.",
+        "Thuyết trình 1–2 phút, ví dụ: Our invention is called… It looks like… It can help us…"
+      ],
+      "can_do": [
+        "use the words related to science and technology in the future",
+        "say sentences with correct stress",
+        "use reported speech for statements",
+        "give and respond to good news",
+        "read advertisements about new technologies",
+        "talk about a technology or an invention",
+        "listen about a robot teacher",
+        "write an opinion paragraph about whether robots will replace teachers at school"
+      ]
+    }
+  ]
+}

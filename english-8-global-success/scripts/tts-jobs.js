@@ -83,7 +83,7 @@ function jobs(root) {
   return out;
 }
 
-module.exports = { speakable, parseScript, jobs };
+module.exports = { speakable, parseScript, jobs, genderOf };
 
 if (require.main === module) {
   const root = path.join(__dirname, '..'), js = jobs(root);

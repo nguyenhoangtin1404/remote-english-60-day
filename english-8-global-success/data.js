@@ -1,5 +1,5 @@
 /* TỰ SINH từ content/ bằng scripts/build-data.js — đừng sửa tay. */
-window.UNITS = {"1":{"name":"Leisure time","name_vi":"Thời gian rảnh rỗi"},"2":{"name":"Life in the countryside","name_vi":"Cuộc sống ở nông thôn"},"3":{"name":"Teenagers","name_vi":"Tuổi thiếu niên"},"4":{"name":"Ethnic groups of Viet Nam","name_vi":"Các dân tộc Việt Nam"},"5":{"name":"Our customs and traditions","name_vi":"Phong tục và truyền thống"},"6":{"name":"Lifestyles","name_vi":"Lối sống"},"7":{"name":"Environmental protection","name_vi":"Bảo vệ môi trường"},"8":{"name":"Shopping","name_vi":"Mua sắm"},"9":{"name":"Natural disasters","name_vi":"Thiên tai"},"R1":{"name":"Review 1","name_vi":"Ôn tập Unit 1–3"},"R2":{"name":"Review 2","name_vi":"Ôn tập Unit 4–6"},"R3":{"name":"Review 3","name_vi":"Ôn tập Unit 7–9"}};
+window.UNITS = {"1":{"name":"Leisure time","name_vi":"Thời gian rảnh rỗi"},"2":{"name":"Life in the countryside","name_vi":"Cuộc sống ở nông thôn"},"3":{"name":"Teenagers","name_vi":"Tuổi thiếu niên"},"4":{"name":"Ethnic groups of Viet Nam","name_vi":"Các dân tộc Việt Nam"},"5":{"name":"Our customs and traditions","name_vi":"Phong tục và truyền thống"},"6":{"name":"Lifestyles","name_vi":"Lối sống"},"7":{"name":"Environmental protection","name_vi":"Bảo vệ môi trường"},"8":{"name":"Shopping","name_vi":"Mua sắm"},"9":{"name":"Natural disasters","name_vi":"Thiên tai"},"10":{"name":"Communication in the future","name_vi":"Giao tiếp trong tương lai"},"11":{"name":"Science and technology","name_vi":"Khoa học và công nghệ"},"12":{"name":"Life on other planets","name_vi":"Sự sống trên hành tinh khác"},"R1":{"name":"Review 1","name_vi":"Ôn tập Unit 1–3"},"R2":{"name":"Review 2","name_vi":"Ôn tập Unit 4–6"},"R3":{"name":"Review 3","name_vi":"Ôn tập Unit 7–9"},"R4":{"name":"Review 4","name_vi":"Ôn tập Unit 10–12"}};
 window.DAYS = [
  {
   "day": 1,
@@ -772,7 +772,7 @@ window.DAYS = [
   ],
   "write": "Viết một đoạn hội thoại 4–6 lượt: khen một người bạn (áo mới, xe đạp, cặp sách…), người bạn đáp lời khen và kể thêm về món đồ đó.",
   "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai): khen và đáp lời khen trong 3 tình huống: một chiếc áo, một chiếc xe đạp, một chiếc cặp sách. Sau đó nói: bạn muốn đến làng nào trong bài nghe, vì sao?",
-  "transcript": "Bat Trang Village: Come to Bat Trang, an old pottery village about fifteen kilometres from the centre of Ha Noi. You can get there by bus, by motorbike, or even by boat along the Red River. Visitors can walk around the pottery market and watch the locals make bowls and vases. You can also make your own pot and take it home!\nGiethoorn Village: Giethoorn is a quiet village in the Netherlands. The old part has no roads, so people travel by boat along its canals. Visitors love its old farmhouses, green gardens and small wooden bridges. You can rent a small boat and explore the village yourself.",
+  "transcript": "Bat Trang Village.\nCome to Bat Trang, an old pottery village about fifteen kilometres from the centre of Ha Noi. You can get there by bus, by motorbike, or even by boat along the Red River. Visitors can walk around the pottery market and watch the locals make bowls and vases. You can also make your own pot and take it home!\nGiethoorn Village.\nGiethoorn is a quiet village in the Netherlands. The old part has no roads, so people travel by boat along its canals. Visitors love its old farmhouses, green gardens and small wooden bridges. You can rent a small boat and explore the village yourself.",
   "questions": [
    "Có thể đến Bát Tràng bằng những cách nào?",
    "Du khách có thể làm gì ở Bát Tràng?",
@@ -4800,5 +4800,1609 @@ window.DAYS = [
   ],
   "write": "Viết đoạn văn 80–100 từ về nơi gia đình bạn thường mua sắm và lý do bạn chọn nơi đó (sự tiện lợi, giá cả, độ tươi của thực phẩm…). Có thể bắt đầu: My family usually shops at…",
   "speak": "Nói 45–60 giây: Nơi bạn sống có gặp thiên tai nào không (bão, lũ, sạt lở, hạn hán, động đất…)? Nó có thể gây ra những thiệt hại gì?"
+ },
+ {
+  "day": 79,
+  "unit": "10",
+  "section": "getting_started",
+  "type": "lesson",
+  "title": "Ở câu lạc bộ công nghệ",
+  "title_en": "At the technology club",
+  "phrases": [
+   [
+    "video conference",
+    "hội nghị trực tuyến (có hình)"
+   ],
+   [
+    "make a video call",
+    "gọi video"
+   ],
+   [
+    "webcam",
+    "webcam, máy quay gắn máy tính"
+   ],
+   [
+    "a high-speed Internet connection",
+    "đường truyền mạng tốc độ cao"
+   ],
+   [
+    "zoom in",
+    "phóng to"
+   ],
+   [
+    "It's a piece of cake.",
+    "Dễ như ăn bánh."
+   ]
+  ],
+  "trans": [
+   "Chúng ta cần đường truyền mạng tốc độ cao để gọi video.",
+   "Bạn phóng to tài liệu này được không?",
+   "Gọi video dễ như ăn bánh."
+  ],
+  "trans_ans": [
+   "We need a high-speed Internet connection to make video calls.",
+   "Can you zoom in on this document?",
+   "Making a video call is a piece of cake."
+  ],
+  "write": "Viết 3–4 câu: Bạn đã bao giờ gọi video hoặc học trong một buổi hội nghị trực tuyến chưa? Bạn dùng thiết bị gì, gặp khó khăn gì?",
+  "speak": "Nói 30–45 giây: Hướng dẫn một người bạn cách gọi video cho ông bà (bật máy, mở ứng dụng, chỉnh webcam…).",
+  "transcript": "Long: Amy, our video conference with the school in Singapore starts in ten minutes. Are you ready?\nAmy: Not really. I've never joined a video conference before.\nLong: Don't worry. It's a piece of cake. Just sit in front of the laptop and click this blue button.\nAmy: OK. But I can only see the top of my head on the screen!\nLong: Let me adjust the webcam. Use this button to move it down. There, that's better.\nAmy: Thanks. The text on the screen is too small, though.\nLong: Click here to zoom in.\nAmy: Great. Is our Internet connection fast enough?\nLong: Yes, the school has a high-speed connection. We'll be fine.",
+  "questions": [
+   "Long và Amy chuẩn bị tham gia hoạt động gì, với ai?",
+   "Amy gặp những vấn đề gì với webcam và màn hình?",
+   "Long giúp Amy thế nào? Đường truyền mạng của trường thế nào?"
+  ],
+  "listen_ans": [
+   "Một buổi hội nghị trực tuyến với một trường ở Singapore, bắt đầu sau 10 phút.",
+   "Chỉ thấy đỉnh đầu mình trên màn hình; chữ trên màn hình quá nhỏ.",
+   "Chỉnh webcam xuống bằng một nút, bảo Amy bấm để phóng to; trường có đường truyền tốc độ cao."
+  ]
+ },
+ {
+  "day": 80,
+  "unit": "10",
+  "section": "closer_look_1",
+  "type": "lesson",
+  "title": "Từ vựng về công nghệ giao tiếp",
+  "title_en": "Communication technology",
+  "phrases": [
+   [
+    "send a voice message",
+    "gửi tin nhắn thoại"
+   ],
+   [
+    "social network",
+    "mạng xã hội"
+   ],
+   [
+    "emoji",
+    "biểu tượng cảm xúc"
+   ],
+   [
+    "group call",
+    "cuộc gọi nhóm"
+   ],
+   [
+    "holography",
+    "công nghệ ảnh ba chiều (toàn ảnh)"
+   ],
+   [
+    "the language barrier",
+    "rào cản ngôn ngữ"
+   ]
+  ],
+  "trans": [
+   "Nhiều người thêm biểu tượng cảm xúc vào tin nhắn để thể hiện cảm xúc.",
+   "Cuộc gọi nhóm cho phép nhiều người ở nhiều nơi cùng nói chuyện.",
+   "Học tiếng Anh giúp bạn vượt qua rào cản ngôn ngữ."
+  ],
+  "trans_ans": [
+   "Many people add emojis to their messages to express their feelings.",
+   "A group call lets many people in different places talk together.",
+   "Learning English helps you overcome the language barrier."
+  ],
+  "pron": {
+   "label": "Trọng âm của từ tận cùng -ese và -ee",
+   "sounds": [
+    "nhấn âm cuối",
+    "không nhấn âm cuối"
+   ],
+   "words": [
+    [
+     "Chinese",
+     0
+    ],
+    [
+     "China",
+     1
+    ],
+    [
+     "Portuguese",
+     0
+    ],
+    [
+     "Portugal",
+     1
+    ],
+    [
+     "employee",
+     0
+    ],
+    [
+     "employer",
+     1
+    ],
+    [
+     "trainee",
+     0
+    ],
+    [
+     "trainer",
+     1
+    ],
+    [
+     "interviewee",
+     0
+    ],
+    [
+     "interview",
+     1
+    ]
+   ],
+   "sentences": [
+    "The trainee from China speaks Chinese and Vietnamese.",
+    "Every employee agreed to meet the interviewees on Monday."
+   ]
+  },
+  "write": "Viết 4 câu về cách bạn và bạn bè liên lạc với nhau (tin nhắn thoại, mạng xã hội, cuộc gọi nhóm…), dùng ít nhất 3 cụm hôm nay.",
+  "speak": "Nói 30–45 giây: Bạn hay dùng biểu tượng cảm xúc nào nhất khi nhắn tin? Vì sao?",
+  "transcript": "Hi, I'm Mai. My family uses many ways to keep in touch. My grandma doesn't like typing, so she always sends voice messages. My dad uses a social network to talk to his old classmates. Every Sunday evening, we make a group call with my uncle in Japan and my aunt in Australia. Everyone can see and talk to each other in real time. My little brother loves adding funny emojis to his text messages. My uncle says that in the future, people will use holography to attend meetings as 3D images. He also says translation machines will help people overcome the language barrier.",
+  "questions": [
+   "Bà và bố của Mai liên lạc bằng cách nào?",
+   "Mỗi tối Chủ nhật gia đình Mai làm gì? Em trai Mai thích làm gì?",
+   "Chú của Mai dự đoán gì về tương lai?"
+  ],
+  "listen_ans": [
+   "Bà không thích gõ chữ nên luôn gửi tin nhắn thoại; bố dùng mạng xã hội để nói chuyện với bạn học cũ.",
+   "Gọi nhóm với chú ở Nhật và cô ở Úc, mọi người thấy và nói chuyện với nhau ngay lập tức; em trai thích thêm biểu tượng cảm xúc vui nhộn vào tin nhắn.",
+   "Người ta sẽ dùng công nghệ ảnh ba chiều để dự họp dưới dạng hình 3D; máy dịch sẽ giúp vượt qua rào cản ngôn ngữ."
+  ]
+ },
+ {
+  "day": 81,
+  "unit": "10",
+  "section": "closer_look_2",
+  "type": "lesson",
+  "title": "Giới từ chỉ nơi chốn, thời gian và đại từ sở hữu",
+  "title_en": "Prepositions of place and time; possessive pronouns",
+  "phrases": [
+   [
+    "The meeting starts at 9 a.m. on Monday.",
+    "Cuộc họp bắt đầu lúc 9 giờ sáng thứ Hai."
+   ],
+   [
+    "Robots will replace shop assistants in ten years.",
+    "Mười năm nữa rô-bốt sẽ thay thế nhân viên bán hàng."
+   ],
+   [
+    "We talked on the phone for an hour.",
+    "Chúng tôi nói chuyện điện thoại một tiếng."
+   ],
+   [
+    "Please be here by 8 o'clock.",
+    "Hãy có mặt ở đây trước 8 giờ."
+   ],
+   [
+    "The library is opposite the lab.",
+    "Thư viện ở đối diện phòng thí nghiệm."
+   ],
+   [
+    "This tablet is mine, not yours.",
+    "Máy tính bảng này là của tôi, không phải của bạn."
+   ]
+  ],
+  "grammar": {
+   "title": "Giới từ chỉ nơi chốn, thời gian và đại từ sở hữu",
+   "rules": [
+    "Giới từ nơi chốn: in (trong), on (trên), at (tại), in front of (phía trước), behind (phía sau), opposite (đối diện), next to (bên cạnh).",
+    "Giới từ thời gian: at + giờ; on + ngày, thứ; in + tháng, năm. in + khoảng thời gian có thể mang nghĩa tương lai (in ten years = mười năm nữa); for + khoảng thời gian = trong bao lâu; by + mốc thời gian = không muộn hơn lúc đó.",
+    "Đại từ sở hữu thay cho tính từ sở hữu + danh từ: mine, yours, his, hers, ours, theirs. This phone is mine (= my phone).",
+    "Có thể dùng đại từ sở hữu sau of: Mi is one of my friends = Mi is a friend of mine."
+   ],
+   "examples": [
+    "We have to finish the project by Friday.",
+    "Is this smartphone yours or hers? – It's hers."
+   ]
+  },
+  "trans": [
+   "Chúng ta phải có mặt ở đó trước 6 giờ chiều.",
+   "Hai mươi năm nữa con người sẽ dùng công nghệ ảnh ba chiều.",
+   "Tom là một người bạn của tôi."
+  ],
+  "trans_ans": [
+   "We must be there by 6 p.m.",
+   "People will use holography in twenty years.",
+   "Tom is a friend of mine."
+  ],
+  "write": "Viết 4 câu: 2 câu về lịch học tuần này dùng giới từ thời gian (at, on, in, for, by), 1 câu tả vị trí phòng học dùng giới từ nơi chốn, 1 câu có đại từ sở hữu (mine, yours…).",
+  "speak": "Nói 30–45 giây: Tả đường từ cổng trường đến phòng máy tính, rồi nói lịch học tin học của bạn (vào thứ mấy, lúc mấy giờ, học bao lâu).",
+  "transcript": "Quan: Lucy, is this tablet yours? I found it in the computer room.\nLucy: No, it isn't mine. Mine is in my bag. I think it's Hoa's. She sat in front of me this morning.\nQuan: OK, I'll give it to her. By the way, when is our video conference with the club in Japan?\nLucy: It's on Thursday at 3 p.m. It'll last for one hour.\nQuan: Where will we have it?\nLucy: In the meeting room on the second floor, opposite the library.\nQuan: Do we need to prepare anything?\nLucy: Yes, we must send our slides to the teacher by Wednesday.",
+  "questions": [
+   "Máy tính bảng Quân tìm thấy là của ai? Quân tìm thấy nó ở đâu?",
+   "Buổi hội nghị trực tuyến diễn ra khi nào, kéo dài bao lâu?",
+   "Buổi đó ở đâu? Các bạn phải gửi gì, trước khi nào?"
+  ],
+  "listen_ans": [
+   "Có lẽ là của Hoa (ngồi trước Lucy sáng nay), không phải của Lucy; tìm thấy trong phòng máy tính.",
+   "Thứ Năm lúc 3 giờ chiều; kéo dài một tiếng.",
+   "Phòng họp tầng hai, đối diện thư viện; gửi bài trình chiếu cho thầy cô trước thứ Tư."
+  ]
+ },
+ {
+  "day": 82,
+  "unit": "10",
+  "section": "communication",
+  "type": "lesson",
+  "title": "Ngắt lời một cách lịch sự",
+  "title_en": "Interrupting politely",
+  "phrases": [
+   [
+    "Sorry for interrupting, but I have a question.",
+    "Xin lỗi vì ngắt lời, nhưng mình có một câu hỏi."
+   ],
+   [
+    "Excuse me, can I say something?",
+    "Xin lỗi, mình nói một chút được không?"
+   ],
+   [
+    "Hold on. Can you repeat that, please?",
+    "Khoan đã. Bạn nhắc lại được không?"
+   ],
+   [
+    "Sorry to interrupt, but we're late.",
+    "Xin lỗi phải ngắt lời, nhưng chúng ta muộn rồi."
+   ],
+   [
+    "automatic translation",
+    "dịch tự động"
+   ],
+   [
+    "chatbot",
+    "trợ lý trò chuyện tự động (chatbot)"
+   ]
+  ],
+  "trans": [
+   "Xin lỗi vì ngắt lời, nhưng mình nghĩ chúng ta nên gặp nhau lúc 9 giờ.",
+   "Khoan đã. Bạn nhắc lại được không?"
+  ],
+  "trans_ans": [
+   "Sorry for interrupting, but I think we should meet at 9 o'clock.",
+   "Hold on. Can you repeat that, please?"
+  ],
+  "write": "Viết một đoạn hội thoại 4–6 lượt: một bạn đang hướng dẫn cách làm gì đó (gọi video, gửi tin nhắn thoại…), bạn kia ngắt lời lịch sự để hỏi hoặc góp ý.",
+  "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) ngắt lời lịch sự trong 2 tình huống: bạn đang hướng dẫn cách gọi video thì bạn kia muốn hỏi lại; giáo viên đang nói về lịch họp thì bạn muốn đề xuất giờ khác. Sau đó nói: bạn có muốn dùng chatbot hoặc dịch tự động không, vì sao?",
+  "transcript": "Hello, everyone. Today I'd like to share my prediction about two ways of communication in the future. The first is automatic translation. In about ten years, social networks will translate comments and private messages into all languages instantly. Users will be able to talk to people from any country, so the language barrier will disappear. The second is the chatbot. In ten years, most online shops will use chatbots. A chatbot can reply to customers at any time of the day, in many languages. This will help sellers save time and sell more products to customers from other countries. Thank you for listening.",
+  "questions": [
+   "Người nói dự đoán về những cách giao tiếp nào trong tương lai?",
+   "Dịch tự động sẽ giúp gì cho người dùng mạng xã hội, khi nào?",
+   "Ai sẽ dùng chatbot? Chatbot giúp được gì?"
+  ],
+  "listen_ans": [
+   "Dịch tự động và chatbot.",
+   "Khoảng 10 năm nữa, mạng xã hội sẽ dịch ngay bình luận và tin nhắn riêng sang mọi ngôn ngữ, nói chuyện với người nước nào cũng được, rào cản ngôn ngữ biến mất.",
+   "Phần lớn các cửa hàng trực tuyến (trong 10 năm tới); trả lời khách bất cứ lúc nào bằng nhiều ngôn ngữ, giúp người bán tiết kiệm thời gian và bán thêm hàng cho khách nước ngoài."
+  ]
+ },
+ {
+  "day": 83,
+  "unit": "10",
+  "section": "skills_1",
+  "type": "lesson",
+  "title": "Đọc: một cách giao tiếp trong tương lai",
+  "title_en": "A way of communicating in the future",
+  "phrases": [
+   [
+    "keep in contact",
+    "giữ liên lạc"
+   ],
+   [
+    "in person",
+    "trực tiếp, gặp mặt"
+   ],
+   [
+    "a 3D image",
+    "hình ảnh ba chiều"
+   ],
+   [
+    "take advantage of",
+    "lợi dụng"
+   ],
+   [
+    "be too expensive for",
+    "quá đắt đối với"
+   ],
+   [
+    "feel as if",
+    "cảm thấy như thể"
+   ]
+  ],
+  "trans": [
+   "Tôi thường gặp trực tiếp bạn bè vào cuối tuần.",
+   "Bạn sẽ cảm thấy như thể bạn bè đang ngồi cạnh mình."
+  ],
+  "trans_ans": [
+   "I often see my friends in person at the weekend.",
+   "You will feel as if your friends are sitting next to you."
+  ],
+  "reading": "Our school magazine asked Duc, a member of the Technology Club, how people will communicate in the future.\nReporter: Duc, how do you keep in contact with your friends now?\nDuc: I usually text them or make video calls. I also see them in person at school.\nReporter: How will people communicate in 2050?\nDuc: I think we'll use holographic calls. A small device will send a 3D image of you to your friend's room. You'll feel as if your friends are really sitting next to you.\nReporter: Sounds amazing! What are the advantages?\nDuc: Families who live far apart will feel closer. Doctors and teachers can also work with people in distant places.\nReporter: Will there be any problems?\nDuc: Yes. At first, the devices will be too expensive for many families. Also, bad people might take advantage of fake 3D images to trick others.",
+  "transcript": "Our school magazine asked Duc, a member of the Technology Club, how people will communicate in the future.\nReporter: Duc, how do you keep in contact with your friends now?\nDuc: I usually text them or make video calls. I also see them in person at school.\nReporter: How will people communicate in 2050?\nDuc: I think we'll use holographic calls. A small device will send a 3D image of you to your friend's room. You'll feel as if your friends are really sitting next to you.\nReporter: Sounds amazing! What are the advantages?\nDuc: Families who live far apart will feel closer. Doctors and teachers can also work with people in distant places.\nReporter: Will there be any problems?\nDuc: Yes. At first, the devices will be too expensive for many families. Also, bad people might take advantage of fake 3D images to trick others.",
+  "questions": [
+   "Hiện nay Đức giữ liên lạc với bạn bè bằng cách nào?",
+   "Theo Đức, năm 2050 người ta sẽ giao tiếp thế nào? Cuộc gọi đó hoạt động ra sao?",
+   "Cách giao tiếp này có ưu điểm và vấn đề gì?"
+  ],
+  "listen_ans": [
+   "Nhắn tin, gọi video và gặp trực tiếp ở trường.",
+   "Cuộc gọi ảnh ba chiều: một thiết bị nhỏ gửi hình 3D của bạn đến phòng bạn của bạn, cảm giác như bạn bè đang ngồi cạnh.",
+   "Ưu điểm: gia đình ở xa thấy gần nhau hơn, bác sĩ và giáo viên làm việc được với người ở nơi xa; vấn đề: thiết bị lúc đầu quá đắt, kẻ xấu có thể lợi dụng hình 3D giả để lừa người khác."
+  ],
+  "write": "Trả lời bằng 2–3 câu: Bạn có muốn dùng cuộc gọi ảnh ba chiều không? Vì sao?",
+  "speak": "Nói 45–60 giây về ưu điểm và nhược điểm của một cách giao tiếp (gọi trực tuyến, mạng xã hội, tin nhắn thoại…). Có thể bắt đầu: I think there are both advantages and disadvantages of…"
+ },
+ {
+  "day": 84,
+  "unit": "10",
+  "section": "skills_2",
+  "type": "lesson",
+  "title": "Nghe và viết: triển lãm về giao tiếp",
+  "title_en": "A communication exhibition",
+  "phrases": [
+   [
+    "exhibition",
+    "cuộc triển lãm"
+   ],
+   [
+    "opening ceremony",
+    "lễ khai mạc"
+   ],
+   [
+    "main hall",
+    "hội trường chính"
+   ],
+   [
+    "smart devices",
+    "các thiết bị thông minh"
+   ],
+   [
+    "in real time",
+    "theo thời gian thực, ngay lập tức"
+   ],
+   [
+    "transmit live images",
+    "truyền hình ảnh trực tiếp"
+   ]
+  ],
+  "trans": [
+   "Lễ khai mạc diễn ra ở hội trường chính.",
+   "Cuộc gọi video truyền hình ảnh trực tiếp theo thời gian thực."
+  ],
+  "trans_ans": [
+   "The opening ceremony takes place in the main hall.",
+   "A video call transmits live images in real time."
+  ],
+  "write": "Viết đoạn văn tả một cách giao tiếp hiện đại (gọi video, tin nhắn thoại, mạng xã hội…): nó là gì, ưu điểm, nhược điểm, tương lai có còn dùng không. Điền tên cách giao tiếp vào chỗ ___. Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+  "write_frame": {
+   "open": "___ is a popular way of modern communication. It is",
+   "close": "I think people will still use it in the future."
+  },
+  "speak": "Nói 30 giây: Nếu được đi triển lãm trong bài nghe, bạn muốn vào khu nào nhất? Vì sao?",
+  "transcript": "Good morning, everyone. This is Nam from class 8B with some information about today's exhibition, Communication: Past, Present and Future. Please be in the Main Hall by 8:30 a.m. for the opening ceremony. Then, at 9:15, we'll visit the History section on the first floor. There you'll see many old telephones and letters from a hundred years ago. At 10 a.m., we'll go to the Modern Time section in the Tech Room. You can try the newest smartphones and smartwatches there. Finally, at 11:30, there will be an animated film about translation devices in the Cinema Room. Enjoy the exhibition!",
+  "questions": [
+   "Ai thông báo? Tên cuộc triển lãm là gì? Phải có mặt ở hội trường chính lúc mấy giờ, để làm gì?",
+   "Khu Lịch sử ở đâu, có gì? Khu Hiện đại có gì?",
+   "Lúc 11 giờ 30 có hoạt động gì, ở đâu?"
+  ],
+  "listen_ans": [
+   "Nam, học sinh lớp 8B; Communication: Past, Present and Future; trước 8 giờ 30 để dự lễ khai mạc.",
+   "Tầng một, lúc 9 giờ 15: nhiều điện thoại cũ và thư từ 100 năm trước; khu Hiện đại (Tech Room, 10 giờ): thử điện thoại và đồng hồ thông minh mới nhất.",
+   "Chiếu phim hoạt hình về thiết bị dịch ở phòng chiếu phim."
+  ]
+ },
+ {
+  "day": 85,
+  "unit": "10",
+  "section": "looking_back",
+  "type": "lookingback",
+  "title": "Ôn tập Unit 10",
+  "exercises": [
+   {
+    "q": "My grandma doesn't like typing, so she sends ___ messages.",
+    "options": [
+     "voice",
+     "emoji",
+     "holography"
+    ],
+    "ans": "voice"
+   },
+   {
+    "q": "In the future, ___ will let people attend meetings as 3D images.",
+    "options": [
+     "holography",
+     "telescopes",
+     "emojis"
+    ],
+    "ans": "holography"
+   },
+   {
+    "q": "Please send your homework to me ___ Friday.",
+    "options": [
+     "by",
+     "for",
+     "in"
+    ],
+    "ans": "by"
+   },
+   {
+    "q": "Phong waited ___ an hour, then he went home.",
+    "options": [
+     "for",
+     "by",
+     "on"
+    ],
+    "ans": "for"
+   },
+   {
+    "q": "This is Ann, a friend of ___ from the UK.",
+    "options": [
+     "mine",
+     "my",
+     "me"
+    ],
+    "ans": "mine"
+   },
+   {
+    "q": "Which word has the stress on the LAST syllable?",
+    "options": [
+     "China",
+     "trainer",
+     "Japanese"
+    ],
+    "ans": "Japanese"
+   }
+  ]
+ },
+ {
+  "day": 86,
+  "unit": "10",
+  "section": "project",
+  "type": "project",
+  "title": "Dự án: giao tiếp trong tương lai",
+  "intro": "Làm theo nhóm: tưởng tượng một phương tiện giao tiếp vào năm 2050, mô tả nó rồi trình bày trước lớp (có thể làm poster hoặc mô hình).",
+  "steps": [
+   "Đặt tên cho phương tiện giao tiếp và vẽ hoặc làm mô hình đơn giản.",
+   "Trả lời các câu hỏi: Nó là gì? Nó giúp bạn giao tiếp thế nào? Nó có ưu điểm gì? Có nhược điểm không, đó là gì?",
+   "Viết mỗi câu trả lời thành 1–2 câu tiếng Anh trên poster.",
+   "Thuyết trình 1–2 phút, ví dụ: In 2050, people will use… It will help us… However, it might…"
+  ],
+  "can_do": [
+   "use the words related to communication technology",
+   "say words ending in -ese and -ee with correct stress",
+   "recognise and use prepositions of place and time, and possessive pronouns",
+   "interrupt politely",
+   "read about a way of communication in the future",
+   "talk about the advantages and disadvantages of a way of communicating",
+   "listen to an announcement about a communication exhibition",
+   "write a paragraph to describe a way of modern communication"
+  ]
+ },
+ {
+  "day": 87,
+  "unit": "11",
+  "section": "getting_started",
+  "type": "lesson",
+  "title": "Tin vui cho học sinh",
+  "title_en": "Great news for students",
+  "phrases": [
+   [
+    "face-to-face classes",
+    "lớp học trực tiếp"
+   ],
+   [
+    "interact with classmates",
+    "tương tác với bạn cùng lớp"
+   ],
+   [
+    "breakout rooms",
+    "phòng thảo luận nhóm (trực tuyến)"
+   ],
+   [
+    "3D contact lenses",
+    "kính áp tròng 3D"
+   ],
+   [
+    "robot teacher",
+    "giáo viên rô-bốt"
+   ],
+   [
+    "mark our work and give feedback",
+    "chấm bài và nhận xét"
+   ]
+  ],
+  "trans": [
+   "Mình thích học trực tiếp vì có thể tương tác với bạn cùng lớp.",
+   "Cô giáo chia chúng tôi vào các phòng thảo luận nhóm.",
+   "Giáo viên rô-bốt có thể chấm bài và nhận xét."
+  ],
+  "trans_ans": [
+   "I prefer face-to-face classes because I can interact with my classmates.",
+   "Our teacher put us into breakout rooms.",
+   "Robot teachers can mark our work and give feedback."
+  ],
+  "write": "Viết 3–4 câu: Bạn thích học trực tuyến hay học trực tiếp hơn? Vì sao?",
+  "speak": "Nói 30–45 giây: Nếu lớp bạn có một giáo viên rô-bốt, bạn muốn nó giúp bạn những việc gì?",
+  "transcript": "Khang: Emma, did you enjoy the online lesson this morning?\nEmma: Not much. I prefer face-to-face classes. I like to interact with my classmates and my teacher.\nKhang: But we could still work together in breakout rooms.\nEmma: That's true. But my Internet connection was slow, and my eyes got tired after two hours.\nKhang: Then I've got great news for you. My cousin read that 3D contact lenses will be available soon. You can read texts on them without a computer screen.\nEmma: Really? That's cool.\nKhang: And there's more. Some schools are testing robot teachers. They can mark our work and give us feedback.\nEmma: Wow! But I still want a real teacher.",
+  "questions": [
+   "Vì sao Emma thích học trực tiếp hơn? Sáng nay Emma gặp vấn đề gì?",
+   "Kính áp tròng 3D giúp được gì?",
+   "Giáo viên rô-bốt làm được những gì? Emma nghĩ sao?"
+  ],
+  "listen_ans": [
+   "Thích tương tác với bạn và thầy cô; mạng chậm, mỏi mắt sau hai tiếng.",
+   "Đọc được chữ trên kính mà không cần màn hình máy tính.",
+   "Chấm bài và nhận xét; Emma vẫn muốn có giáo viên thật."
+  ]
+ },
+ {
+  "day": 88,
+  "unit": "11",
+  "section": "closer_look_1",
+  "type": "lesson",
+  "title": "Từ vựng khoa học và công nghệ",
+  "title_en": "Science and technology",
+  "phrases": [
+   [
+    "invent",
+    "phát minh"
+   ],
+   [
+    "discover",
+    "phát hiện ra"
+   ],
+   [
+    "carry out experiments",
+    "tiến hành thí nghiệm"
+   ],
+   [
+    "fingerprint scanner",
+    "máy quét vân tay"
+   ],
+   [
+    "face recognition",
+    "nhận diện khuôn mặt"
+   ],
+   [
+    "eye-tracking",
+    "công nghệ theo dõi chuyển động mắt"
+   ]
+  ],
+  "trans": [
+   "Alexander Graham Bell đã phát minh ra điện thoại.",
+   "Các nhà khoa học đã tiến hành nhiều thí nghiệm.",
+   "Trường tôi dùng máy quét vân tay để điểm danh."
+  ],
+  "trans_ans": [
+   "Alexander Graham Bell invented the telephone.",
+   "Scientists have carried out many experiments.",
+   "My school uses a fingerprint scanner to check attendance."
+  ],
+  "pron": {
+   "label": "Trọng âm câu: từ nào thường được nhấn?",
+   "sounds": [
+    "thường nhấn",
+    "thường không nhấn"
+   ],
+   "words": [
+    [
+     "robot",
+     0
+    ],
+    [
+     "the",
+     1
+    ],
+    [
+     "invent",
+     0
+    ],
+    [
+     "an",
+     1
+    ],
+    [
+     "won't",
+     0
+    ],
+    [
+     "to",
+     1
+    ],
+    [
+     "what",
+     0
+    ],
+    [
+     "he",
+     1
+    ],
+    [
+     "quickly",
+     0
+    ],
+    [
+     "is",
+     1
+    ]
+   ],
+   "sentences": [
+    "What did he invent?",
+    "We won't have a robot teacher next year.",
+    "Did she buy a new smartphone? – No, she didn't."
+   ]
+  },
+  "write": "Viết 4 câu về một phát minh hoặc phát hiện khoa học bạn biết (ai, khi nào, để làm gì), dùng invent / discover / create.",
+  "speak": "Nói 30–45 giây: Trường bạn hoặc nơi bạn sống đã dùng những công nghệ nào (máy quét vân tay, nhận diện khuôn mặt, gọi video…)? Bạn thấy thế nào?",
+  "transcript": "Welcome to our science podcast. Today, let's talk about inventions and discoveries. Inventors create things that did not exist before. For example, Thomas Edison invented a long-lasting light bulb in 1879. Scientists also discover things that already exist in nature. Marie Curie and Pierre Curie discovered radium after carrying out many experiments. Today, new technologies are changing our lives. Many phones have a fingerprint scanner or use face recognition to unlock. Some schools test eye-tracking glasses to see if students are following the lesson. And thanks to video conferencing, scientists in different countries can work together every day.",
+  "questions": [
+   "Phát minh và phát hiện khác nhau thế nào? Edison đã phát minh ra gì, năm nào?",
+   "Ông bà Curie đã phát hiện ra gì?",
+   "Những công nghệ mới nào được nhắc đến, dùng để làm gì?"
+  ],
+  "listen_ans": [
+   "Nhà phát minh tạo ra thứ chưa từng có; nhà khoa học phát hiện ra thứ đã có trong tự nhiên; Edison phát minh bóng đèn dùng được lâu năm 1879.",
+   "Chất radium, sau khi tiến hành nhiều thí nghiệm.",
+   "Máy quét vân tay và nhận diện khuôn mặt để mở khoá điện thoại; kính theo dõi mắt để xem học sinh có theo kịp bài không; hội nghị trực tuyến giúp các nhà khoa học ở nhiều nước làm việc cùng nhau."
+  ]
+ },
+ {
+  "day": 89,
+  "unit": "11",
+  "section": "closer_look_2",
+  "type": "lesson",
+  "title": "Câu tường thuật (câu trần thuật)",
+  "title_en": "Reported speech (statements)",
+  "phrases": [
+   [
+    "She said that she loved science.",
+    "Cô ấy nói rằng cô ấy yêu khoa học."
+   ],
+   [
+    "He said he was using a new app.",
+    "Anh ấy nói anh ấy đang dùng một ứng dụng mới."
+   ],
+   [
+    "My uncle said robots would teach us.",
+    "Chú tôi nói rô-bốt sẽ dạy chúng tôi."
+   ],
+   [
+    "Tom said they were going to build a lab.",
+    "Tom nói họ sắp xây một phòng thí nghiệm."
+   ],
+   [
+    "Mai said she didn't have a laptop.",
+    "Mai nói cô ấy không có máy tính xách tay."
+   ],
+   [
+    "The teacher said there were no classes the next day.",
+    "Thầy nói hôm sau không có tiết học."
+   ]
+  ],
+  "grammar": {
+   "title": "Câu tường thuật (câu trần thuật)",
+   "rules": [
+    "Dùng câu tường thuật để kể lại lời người khác nói: Mi said, \"I want a new computer.\" → Mi said (that) she wanted a new computer.",
+    "Lùi thì: hiện tại đơn → quá khứ đơn; hiện tại tiếp diễn → quá khứ tiếp diễn; will → would; am / is / are going to → was / were going to; can → could.",
+    "Đổi đại từ và tính từ sở hữu theo người nói: I → he / she; my → his / her; we → they; our → their.",
+    "Đổi trạng từ thời gian, nơi chốn: now → then; today → that day; tomorrow → the next day / the following day; next week → the following week; here → there; this → that."
+   ],
+   "examples": [
+    "\"We will live much longer in the future,\" said the scientist. → The scientist said that they would live much longer in the future.",
+    "\"I am talking to Phong now,\" Tom said. → Tom said he was talking to Phong then."
+   ]
+  },
+  "trans": [
+   "Nam nói rằng bạn ấy là thành viên câu lạc bộ tin học.",
+   "Cô giáo nói hôm sau chúng tôi sẽ học trực tuyến.",
+   "Bố tôi nói ông ấy đang tìm hiểu về rô-bốt."
+  ],
+  "trans_ans": [
+   "Nam said that he was a member of the IT club.",
+   "Our teacher said we would learn online the next day.",
+   "My dad said he was learning about robots."
+  ],
+  "write": "Viết lại 4 câu bạn nghe được hôm nay (của bố mẹ, thầy cô, bạn bè) bằng câu tường thuật, ví dụ: My mum said that she was busy.",
+  "speak": "Nói 30–45 giây: Kể lại cho người khác nghe 3 điều thầy cô hoặc bạn bè đã nói với bạn tuần này, dùng câu tường thuật.",
+  "transcript": "Ha: Duy, you missed the science club meeting yesterday. Do you want to know what happened?\nDuy: Yes, please!\nHa: Well, Mr Long said that our school was going to open a new robotics lab next month.\nDuy: Wow! What else did he say?\nHa: He said that a company would give us five robots. And he said they were looking for students to join a robot competition.\nDuy: Did anyone say anything about the science fair?\nHa: Yes. Linh said that her group was building a smart rubbish bin. She said it could sort plastic and paper by itself.\nDuy: That's amazing. I'll go to the next meeting!",
+  "questions": [
+   "Thầy Long nói gì về phòng thí nghiệm rô-bốt?",
+   "Thầy còn nói gì về rô-bốt và cuộc thi?",
+   "Linh nói gì về dự án của nhóm mình?"
+  ],
+  "listen_ans": [
+   "Trường sắp mở phòng thí nghiệm rô-bốt mới vào tháng sau.",
+   "Một công ty sẽ tặng 5 con rô-bốt; đang tìm học sinh tham gia cuộc thi rô-bốt.",
+   "Nhóm Linh đang làm thùng rác thông minh, tự phân loại nhựa và giấy."
+  ]
+ },
+ {
+  "day": 90,
+  "unit": "11",
+  "section": "communication",
+  "type": "lesson",
+  "title": "Báo tin vui và đáp lại",
+  "title_en": "Giving and responding to good news",
+  "phrases": [
+   [
+    "Great news for us!",
+    "Tin vui cho chúng ta đây!"
+   ],
+   [
+    "Guess what? I won first prize.",
+    "Đoán xem? Mình đạt giải nhất."
+   ],
+   [
+    "Congratulations!",
+    "Chúc mừng bạn!"
+   ],
+   [
+    "That's fantastic!",
+    "Thật tuyệt vời!"
+   ],
+   [
+    "Well done!",
+    "Giỏi lắm!"
+   ],
+   [
+    "become more independent",
+    "trở nên tự lập hơn"
+   ]
+  ],
+  "trans": [
+   "Tin vui cho chúng ta đây! Trường sắp có thư viện điện tử.",
+   "Chúc mừng bạn! Thật tuyệt vời!"
+  ],
+  "trans_ans": [
+   "Great news for us! Our school is going to have an e-library.",
+   "Congratulations! That's fantastic!"
+  ],
+  "write": "Viết một đoạn hội thoại 4–6 lượt: một bạn báo tin vui (đạt giải, trường có máy bán hàng tự động mới, được đi tham quan…), bạn kia đáp lại (Congratulations! / That's fantastic! / Well done!).",
+  "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) báo tin vui và đáp lại trong 2 tình huống: trường sắp có phòng máy tính mới; bạn đạt giải nhì cuộc thi khoa học. Sau đó nói: học trực tuyến có lợi và có vấn đề gì với bạn?",
+  "transcript": "Sam: Our school uses an online learning platform. My teacher posts videos and exercises there. It's quite convenient, and I can study at my own speed. But sometimes the Internet connection is weak.\nTrang: We have online classes when the weather is bad. I don't like them much because my eyes get tired and I can't concentrate well. But they help me become more independent.\nNick: We use video conferencing to discuss and share ideas. We work in breakout rooms. It saves time because we don't have to travel. However, some students in my class don't have computers at home.",
+  "questions": [
+   "Trường của Sam dùng gì? Bạn ấy thấy có lợi và có vấn đề gì?",
+   "Khi nào Trang học trực tuyến? Bạn ấy nêu nhược điểm và ưu điểm nào?",
+   "Lớp Nick dùng hội nghị trực tuyến để làm gì? Có lợi và có vấn đề gì?"
+  ],
+  "listen_ans": [
+   "Một nền tảng học trực tuyến (thầy cô đăng video, bài tập); tiện lợi, học theo tốc độ của mình; đôi khi mạng yếu.",
+   "Khi thời tiết xấu; mỏi mắt, khó tập trung; nhưng giúp bạn ấy tự lập hơn.",
+   "Thảo luận và chia sẻ ý tưởng, làm việc trong phòng nhóm; tiết kiệm thời gian đi lại; một số bạn không có máy tính ở nhà."
+  ]
+ },
+ {
+  "day": 91,
+  "unit": "11",
+  "section": "skills_1",
+  "type": "lesson",
+  "title": "Đọc: quảng cáo về công nghệ mới",
+  "title_en": "Advertisements about new technologies",
+  "phrases": [
+   [
+    "check attendance",
+    "điểm danh"
+   ],
+   [
+    "identify students",
+    "nhận diện học sinh"
+   ],
+   [
+    "save time",
+    "tiết kiệm thời gian"
+   ],
+   [
+    "follow the lesson",
+    "theo kịp bài học"
+   ],
+   [
+    "report results to teachers",
+    "báo kết quả cho giáo viên"
+   ],
+   [
+    "effortless",
+    "không tốn sức, nhẹ nhàng"
+   ]
+  ],
+  "trans": [
+   "Máy này điểm danh chỉ trong vài giây.",
+   "Ứng dụng báo kết quả học tập cho giáo viên."
+  ],
+  "trans_ans": [
+   "This machine checks attendance in just a few seconds.",
+   "The app reports study results to teachers."
+  ],
+  "reading": "SMARTGATE. Say goodbye to calling the register!\nSmartGate uses face recognition to identify students as they walk through the school gate. It checks attendance in just two seconds and sends the list to teachers immediately. Parents get a message when their child arrives at school. SmartGate can also be used in libraries, so students can borrow books without a library card. Save time and keep your school safe!\nEYELEARN GLASSES. Learning made effortless!\nAre your students really following the lesson? EyeLearn glasses use eye-tracking technology to find out. When a student looks confused or stops paying attention, the glasses tell the teacher. They also show short notes and pictures in front of the student's eyes to explain difficult words. After each lesson, EyeLearn reports every student's results to the teacher. Visit our website for a free one-month trial.",
+  "transcript": "SMARTGATE. Say goodbye to calling the register!\nSmartGate uses face recognition to identify students as they walk through the school gate. It checks attendance in just two seconds and sends the list to teachers immediately. Parents get a message when their child arrives at school. SmartGate can also be used in libraries, so students can borrow books without a library card. Save time and keep your school safe!\nEYELEARN GLASSES. Learning made effortless!\nAre your students really following the lesson? EyeLearn glasses use eye-tracking technology to find out. When a student looks confused or stops paying attention, the glasses tell the teacher. They also show short notes and pictures in front of the student's eyes to explain difficult words. After each lesson, EyeLearn reports every student's results to the teacher. Visit our website for a free one-month trial.",
+  "questions": [
+   "SmartGate dùng công nghệ gì? Nó điểm danh thế nào?",
+   "SmartGate còn có lợi gì cho phụ huynh và thư viện?",
+   "Kính EyeLearn hoạt động thế nào và giúp gì cho học sinh, giáo viên?"
+  ],
+  "listen_ans": [
+   "Nhận diện khuôn mặt; nhận diện học sinh khi đi qua cổng, điểm danh trong 2 giây và gửi ngay danh sách cho giáo viên.",
+   "Phụ huynh nhận tin nhắn khi con đến trường; ở thư viện học sinh mượn sách không cần thẻ.",
+   "Dùng công nghệ theo dõi mắt: báo giáo viên khi học sinh bối rối hoặc mất tập trung, hiện ghi chú và hình ảnh giải thích từ khó, sau mỗi buổi báo kết quả cho giáo viên."
+  ],
+  "write": "Trả lời bằng 2–3 câu: Bạn có muốn trường mình dùng SmartGate hoặc EyeLearn không? Vì sao?",
+  "speak": "Nói 45–60 giây về một công nghệ hoặc phát minh bạn thích: nó là gì, ai phát minh, khi nào, nó có lợi ích gì."
+ },
+ {
+  "day": 92,
+  "unit": "11",
+  "section": "skills_2",
+  "type": "lesson",
+  "title": "Nghe và viết: giáo viên rô-bốt",
+  "title_en": "A robot teacher",
+  "phrases": [
+   [
+    "replace teachers",
+    "thay thế giáo viên"
+   ],
+   [
+    "speak many languages",
+    "nói được nhiều thứ tiếng"
+   ],
+   [
+    "in real time",
+    "ngay lập tức, theo thời gian thực"
+   ],
+   [
+    "have emotional connections",
+    "có sự gắn kết tình cảm"
+   ],
+   [
+    "never get tired",
+    "không bao giờ mệt"
+   ],
+   [
+    "teach students how to behave",
+    "dạy học sinh cách cư xử"
+   ]
+  ],
+  "trans": [
+   "Rô-bốt không bao giờ mệt khi lặp lại từ mới.",
+   "Rô-bốt không thể có sự gắn kết tình cảm với học sinh."
+  ],
+  "trans_ans": [
+   "Robots never get tired when they repeat new words.",
+   "Robots can't have emotional connections with students."
+  ],
+  "write": "Viết đoạn văn nêu ý kiến: bạn đồng ý hay không đồng ý rằng rô-bốt sẽ sớm thay thế giáo viên ở trường (chọn một, xoá phần còn lại trong câu mở và câu kết). Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+  "write_frame": {
+   "open": "I agree / disagree that robots will soon replace teachers at school. First, they",
+   "close": "For these reasons, I think robots will / won't replace teachers soon."
+  },
+  "speak": "Nói 30 giây: Theo bạn, việc gì giáo viên rô-bốt làm tốt hơn giáo viên thật, và việc gì nó không làm được?",
+  "transcript": "Reporter: Today I'm at Sunrise Primary School, where a robot called Ivy teaches English. Ms Hoa, what can Ivy do?\nMs Hoa: Ivy can speak twelve languages. She teaches vocabulary and pronunciation, and students can practise speaking with her in real time.\nReporter: Do students like her?\nMs Hoa: Yes, very much. She never gets tired when she repeats words, and she can even dance and sing.\nReporter: So will robots replace teachers?\nMs Hoa: I don't think so. Ivy can't teach students how to behave, and she can't have emotional connections with them. She also can't solve problems between students. Real teachers are still very important.",
+  "questions": [
+   "Rô-bốt Ivy dạy ở đâu, dạy môn gì? Ivy nói được bao nhiêu thứ tiếng?",
+   "Ivy làm được những gì? Vì sao học sinh thích Ivy?",
+   "Ivy không làm được những gì? Cô Hoa nghĩ rô-bốt có thay thế giáo viên không?"
+  ],
+  "listen_ans": [
+   "Trường tiểu học Sunrise, dạy tiếng Anh; 12 thứ tiếng.",
+   "Dạy từ vựng và phát âm, học sinh luyện nói với Ivy ngay lập tức; không bao giờ mệt khi lặp lại từ, còn biết nhảy và hát.",
+   "Không dạy được cách cư xử, không có gắn kết tình cảm với học sinh, không giải quyết được mâu thuẫn giữa học sinh; cô Hoa nghĩ là không, giáo viên thật vẫn rất quan trọng."
+  ]
+ },
+ {
+  "day": 93,
+  "unit": "11",
+  "section": "looking_back",
+  "type": "lookingback",
+  "title": "Ôn tập Unit 11",
+  "exercises": [
+   {
+    "q": "Thomas Edison ___ the light bulb.",
+    "options": [
+     "invented",
+     "discovered",
+     "explored"
+    ],
+    "ans": "invented"
+   },
+   {
+    "q": "Marie Curie and Pierre Curie ___ radium.",
+    "options": [
+     "discovered",
+     "invented",
+     "created"
+    ],
+    "ans": "discovered"
+   },
+   {
+    "q": "Scan your finger on this ___ to check attendance, please.",
+    "options": [
+     "fingerprint scanner",
+     "contact lens",
+     "breakout room"
+    ],
+    "ans": "fingerprint scanner"
+   },
+   {
+    "q": "Mi said, \"I love science.\" → Mi said that she ___ science.",
+    "options": [
+     "loved",
+     "loves",
+     "will love"
+    ],
+    "ans": "loved"
+   },
+   {
+    "q": "\"We will have a new lab,\" said the teacher. → The teacher said that they ___ a new lab.",
+    "options": [
+     "would have",
+     "will have",
+     "had had"
+    ],
+    "ans": "would have"
+   },
+   {
+    "q": "\"I'm talking to Phong now,\" Tom said. → Tom said he was talking to Phong ___.",
+    "options": [
+     "then",
+     "now",
+     "tomorrow"
+    ],
+    "ans": "then"
+   }
+  ]
+ },
+ {
+  "day": 94,
+  "unit": "11",
+  "section": "project",
+  "type": "project",
+  "title": "Dự án: phát minh của em",
+  "intro": "Làm theo nhóm: nghĩ về một vấn đề bạn gặp ở nhà hoặc ở trường, rồi tưởng tượng một phát minh (dụng cụ, máy móc, ứng dụng…) giúp giải quyết vấn đề đó.",
+  "steps": [
+   "Chọn vấn đề cần giải quyết (quên mang đồ, cặp sách nặng, phòng học nóng…).",
+   "Trả lời các câu hỏi: Phát minh tên là gì? Nó trông như thế nào? Nó giúp bạn giải quyết vấn đề ra sao?",
+   "Làm poster có hình minh hoạ hoặc làm mô hình bằng giấy.",
+   "Thuyết trình 1–2 phút, ví dụ: Our invention is called… It looks like… It can help us…"
+  ],
+  "can_do": [
+   "use the words related to science and technology in the future",
+   "say sentences with correct stress",
+   "use reported speech for statements",
+   "give and respond to good news",
+   "read advertisements about new technologies",
+   "talk about a technology or an invention",
+   "listen about a robot teacher",
+   "write an opinion paragraph about whether robots will replace teachers at school"
+  ]
+ },
+ {
+  "day": 95,
+  "unit": "12",
+  "section": "getting_started",
+  "type": "lesson",
+  "title": "Một bộ phim khoa học viễn tưởng hấp dẫn",
+  "title_en": "An exciting science fiction film",
+  "phrases": [
+   [
+    "science fiction",
+    "khoa học viễn tưởng"
+   ],
+   [
+    "alien",
+    "người ngoài hành tinh"
+   ],
+   [
+    "creature",
+    "sinh vật"
+   ],
+   [
+    "spaceship",
+    "tàu vũ trụ"
+   ],
+   [
+    "commander",
+    "chỉ huy"
+   ],
+   [
+    "the possibility of life on other planets",
+    "khả năng có sự sống trên hành tinh khác"
+   ]
+  ],
+  "trans": [
+   "Mình thích đọc truyện khoa học viễn tưởng.",
+   "Tàu vũ trụ của họ bị hỏng nên họ phải hạ cánh xuống Trái Đất.",
+   "Các nhà khoa học đang tìm hiểu khả năng có sự sống trên hành tinh khác."
+  ],
+  "trans_ans": [
+   "I like reading science fiction stories.",
+   "Their spaceship broke down, so they had to land on Earth.",
+   "Scientists are studying the possibility of life on other planets."
+  ],
+  "write": "Viết 3–4 câu về một bộ phim, cuốn truyện khoa học viễn tưởng bạn biết: nó kể về ai, chuyện gì xảy ra.",
+  "speak": "Nói 30–45 giây: Bạn có tin có người ngoài hành tinh không? Nếu gặp họ, bạn muốn hỏi điều gì?",
+  "transcript": "Quan: Lucy, what film did you watch last night?\nLucy: Star Friends. It's a science fiction film.\nQuan: What's it about?\nLucy: It's about three aliens from a planet called Zora. Their spaceship breaks down, so they have to land in a small village on Earth.\nQuan: Are they dangerous creatures?\nLucy: No, they're friendly. A girl called Ana finds them and helps them repair their spaceship.\nQuan: What happens next?\nLucy: Their commander orders them to bring Earth's water back to Zora. But the aliens refuse, because they don't want to hurt their new friend.\nQuan: Sounds exciting! It makes me think about the possibility of life on other planets.",
+  "questions": [
+   "Bộ phim tên là gì, thuộc thể loại nào?",
+   "Ba người ngoài hành tinh từ đâu đến? Vì sao họ phải hạ cánh xuống Trái Đất? Ai giúp họ?",
+   "Chỉ huy ra lệnh gì? Vì sao các sinh vật từ chối?"
+  ],
+  "listen_ans": [
+   "Star Friends; khoa học viễn tưởng.",
+   "Từ hành tinh Zora; tàu vũ trụ bị hỏng; cô bé Ana tìm thấy và giúp họ sửa tàu.",
+   "Mang nước của Trái Đất về Zora; họ không muốn làm hại người bạn mới."
+  ]
+ },
+ {
+  "day": 96,
+  "unit": "12",
+  "section": "closer_look_1",
+  "type": "lesson",
+  "title": "Từ vựng về vũ trụ",
+  "title_en": "Outer space",
+  "phrases": [
+   [
+    "solar system",
+    "hệ Mặt Trời"
+   ],
+   [
+    "galaxy",
+    "thiên hà"
+   ],
+   [
+    "telescope",
+    "kính thiên văn"
+   ],
+   [
+    "rocket",
+    "tên lửa"
+   ],
+   [
+    "crater",
+    "miệng hố (trên bề mặt hành tinh, Mặt Trăng)"
+   ],
+   [
+    "UFO",
+    "vật thể bay không xác định"
+   ]
+  ],
+  "trans": [
+   "Dải Ngân Hà là thiên hà có hệ Mặt Trời của chúng ta.",
+   "Chúng ta dùng kính thiên văn để nhìn rõ bề mặt Mặt Trăng.",
+   "Có nhiều miệng hố trên bề mặt Mặt Trăng."
+  ],
+  "trans_ans": [
+   "The Milky Way is the galaxy that includes our solar system.",
+   "We use a telescope to see the surface of the moon clearly.",
+   "There are many craters on the surface of the moon."
+  ],
+  "pron": {
+   "label": "Ngữ điệu khi liệt kê: lên giọng ở các mục trước, xuống giọng ở mục cuối (xem câu bên dưới)",
+   "sounds": [
+    "lên giọng ↗",
+    "xuống giọng ↘"
+   ],
+   "words": [
+    [
+     "Mercury",
+     0
+    ],
+    [
+     "Venus",
+     0
+    ],
+    [
+     "Earth",
+     0
+    ],
+    [
+     "Mars",
+     1
+    ],
+    [
+     "football",
+     0
+    ],
+    [
+     "tennis",
+     0
+    ],
+    [
+     "volleyball",
+     1
+    ],
+    [
+     "cute",
+     0
+    ],
+    [
+     "smart",
+     0
+    ],
+    [
+     "playful",
+     1
+    ]
+   ],
+   "sentences": [
+    "The inner planets are Mercury, Venus, Earth, and Mars.",
+    "My favourite sports are football, tennis, and volleyball.",
+    "My kitten is cute, smart, and playful."
+   ]
+  },
+  "write": "Viết 4 câu về hệ Mặt Trời, trong đó có ít nhất 1 câu liệt kê (ví dụ: The outer planets are Jupiter, Saturn, Uranus, and Neptune.).",
+  "speak": "Nói 30–45 giây: Đọc to tên 8 hành tinh theo thứ tự từ gần đến xa Mặt Trời, chú ý lên giọng ở các mục trước và xuống giọng ở mục cuối. Rồi nói bạn thích hành tinh nào nhất.",
+  "transcript": "Hi, I'm Tuan. Last weekend I visited the planetarium with my class. First, we learnt about our solar system. There are eight planets that go around the sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. The guide taught us a funny sentence to remember them: My Very Excellent Mother Just Served Us Noodles. Then we looked at the moon through a big telescope. I could see many craters on its surface. Our solar system is only a small part of the Milky Way galaxy. At the end, we watched a short film about a rocket going to Mars. It was amazing!",
+  "questions": [
+   "Tuấn đã đi đâu? Hệ Mặt Trời có những hành tinh nào?",
+   "Câu nói vui giúp nhớ thứ tự các hành tinh là gì? Tuấn nhìn thấy gì qua kính thiên văn?",
+   "Hệ Mặt Trời thuộc thiên hà nào? Cuối buổi các bạn xem gì?"
+  ],
+  "listen_ans": [
+   "Nhà chiếu hình vũ trụ (planetarium); 8 hành tinh: Sao Thuỷ, Sao Kim, Trái Đất, Sao Hoả, Sao Mộc, Sao Thổ, Sao Thiên Vương, Sao Hải Vương.",
+   "My Very Excellent Mother Just Served Us Noodles; nhiều miệng hố trên bề mặt Mặt Trăng.",
+   "Dải Ngân Hà; một bộ phim ngắn về tên lửa bay tới Sao Hoả."
+  ]
+ },
+ {
+  "day": 97,
+  "unit": "12",
+  "section": "closer_look_2",
+  "type": "lesson",
+  "title": "Câu tường thuật (câu hỏi)",
+  "title_en": "Reported speech (questions)",
+  "phrases": [
+   [
+    "She asked me what I was doing then.",
+    "Cô ấy hỏi tôi lúc đó đang làm gì."
+   ],
+   [
+    "He asked if I liked science fiction.",
+    "Anh ấy hỏi tôi có thích khoa học viễn tưởng không."
+   ],
+   [
+    "I wondered whether aliens existed.",
+    "Tôi tự hỏi liệu người ngoài hành tinh có tồn tại không."
+   ],
+   [
+    "They wanted to know when the rocket would leave.",
+    "Họ muốn biết khi nào tên lửa khởi hành."
+   ],
+   [
+    "My brother asked me how many moons Mars had.",
+    "Em trai hỏi tôi Sao Hoả có mấy mặt trăng."
+   ],
+   [
+    "The teacher asked where we could find the information.",
+    "Cô giáo hỏi chúng tôi có thể tìm thông tin ở đâu."
+   ]
+  ],
+  "grammar": {
+   "title": "Câu tường thuật (câu hỏi)",
+   "rules": [
+    "Dùng ask, wonder, want to know để tường thuật câu hỏi; trật tự từ như câu trần thuật (chủ ngữ trước động từ) và bỏ dấu chấm hỏi.",
+    "Câu hỏi có từ để hỏi (what, where, when, how…): She asked me, \"What are you doing now?\" → She asked me what I was doing then.",
+    "Câu hỏi Yes/No: dùng if hoặc whether: \"Do you like science fiction?\" he asked. → He asked if / whether I liked science fiction.",
+    "Lùi thì, đổi đại từ, tính từ sở hữu, trạng từ thời gian và nơi chốn giống câu tường thuật dạng trần thuật."
+   ],
+   "examples": [
+    "\"Which planet is the closest to the sun?\" she asked. → She wanted to know which planet was the closest to the sun.",
+    "\"Can humans live on Mars?\" Mai wondered. → Mai wondered if humans could live on Mars."
+   ]
+  },
+  "trans": [
+   "Nam hỏi tôi đang đọc gì.",
+   "Cô ấy hỏi tôi có muốn lên Sao Hoả không.",
+   "Các nhà khoa học muốn biết liệu có nước trên hành tinh đó không."
+  ],
+  "trans_ans": [
+   "Nam asked me what I was reading.",
+   "She asked me if I wanted to go to Mars.",
+   "The scientists wanted to know whether there was water on that planet."
+  ],
+  "write": "Hỏi một người trong gia đình 4 câu về thói quen hằng ngày của họ, rồi viết lại 4 câu hỏi đó bằng câu tường thuật (I asked my mum what time she got up…).",
+  "speak": "Nói 30–45 giây: Kể lại 3 câu hỏi thầy cô hoặc bạn bè đã hỏi bạn tuần này, dùng asked / wanted to know / wondered.",
+  "transcript": "Nick: Mai, what did the reporter ask you at the space exhibition yesterday?\nMai: Oh, she asked me lots of questions! First, she asked me what my favourite planet was.\nNick: What did you say?\nMai: I said it was Saturn. Then she wanted to know why I liked it. I told her I loved its beautiful rings.\nNick: Did she ask anything else?\nMai: Yes. She asked if I wanted to travel into space one day. And she wondered whether I believed in aliens.\nNick: And do you?\nMai: I'm not sure! Finally, she asked me which part of the exhibition I enjoyed most. I said the rocket model.",
+  "questions": [
+   "Phóng viên hỏi Mai câu đầu tiên là gì? Mai trả lời thế nào?",
+   "Phóng viên muốn biết điều gì tiếp theo? Mai trả lời ra sao?",
+   "Phóng viên còn hỏi những gì? Mai thích phần nào của triển lãm nhất?"
+  ],
+  "listen_ans": [
+   "Hành tinh yêu thích của Mai là gì; Sao Thổ.",
+   "Vì sao Mai thích nó; vì những vành đai rất đẹp.",
+   "Mai có muốn bay vào vũ trụ một ngày nào đó không, Mai có tin có người ngoài hành tinh không, Mai thích phần nào nhất; mô hình tên lửa."
+  ]
+ },
+ {
+  "day": 98,
+  "unit": "12",
+  "section": "communication",
+  "type": "lesson",
+  "title": "Thể hiện sự không chắc chắn",
+  "title_en": "Expressing uncertainty",
+  "phrases": [
+   [
+    "I'm not sure about it.",
+    "Mình không chắc về điều đó."
+   ],
+   [
+    "I doubt it.",
+    "Mình nghi ngờ điều đó."
+   ],
+   [
+    "Maybe, but I'm not certain.",
+    "Có thể, nhưng mình không chắc."
+   ],
+   [
+    "It's hard to say.",
+    "Khó nói lắm."
+   ],
+   [
+    "the hottest planet",
+    "hành tinh nóng nhất"
+   ],
+   [
+    "the morning star",
+    "sao Mai"
+   ]
+  ],
+  "trans": [
+   "Mình không chắc về điều đó. Các nhà khoa học vẫn đang tìm kiếm.",
+   "Mình nghi ngờ điều đó. Trời đang mưa to."
+  ],
+  "trans_ans": [
+   "I'm not sure about it. Scientists are still looking.",
+   "I doubt it. It's raining heavily."
+  ],
+  "write": "Viết một đoạn hội thoại 4–6 lượt: một bạn hỏi ý kiến về một điều chưa chắc chắn (có nước trên Sao Hoả không, mai trời có đẹp không…), bạn kia trả lời thể hiện sự không chắc chắn (I'm not sure / I doubt it / It's hard to say).",
+  "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) thể hiện sự không chắc chắn trong 2 tình huống: có nước trên Sao Hoả không; một bạn có được điểm cao bài kiểm tra tiếng Anh không. Sau đó nói: hành tinh nào trong bài nghe bạn thấy thú vị nhất?",
+  "transcript": "Welcome to Space Corner. Today, let's meet three planets in our solar system. Mercury is the smallest planet and the closest to the sun. It has no moon, and a year there lasts only eighty-eight days. Venus is nearly as big as Earth, but it's the hottest planet because thick clouds keep the heat in. It has no moon either. Venus is often very bright in the early morning, so people call it the morning star. Jupiter is the largest and stormiest planet. Its Great Red Spot is a huge storm, bigger than Earth. Jupiter also has more than ninety moons.",
+  "questions": [
+   "Sao Thuỷ có đặc điểm gì?",
+   "Vì sao Sao Kim là hành tinh nóng nhất? Vì sao người ta gọi nó là sao Mai?",
+   "Sao Mộc có đặc điểm gì?"
+  ],
+  "listen_ans": [
+   "Nhỏ nhất, gần Mặt Trời nhất, không có mặt trăng, một năm chỉ 88 ngày.",
+   "Mây dày giữ nhiệt; thường rất sáng vào sáng sớm.",
+   "Lớn nhất, nhiều bão nhất; Vết Đỏ Lớn là một cơn bão khổng lồ lớn hơn Trái Đất; có hơn 90 mặt trăng."
+  ]
+ },
+ {
+  "day": 99,
+  "unit": "12",
+  "section": "skills_1",
+  "type": "lesson",
+  "title": "Đọc: sự sống trên hành tinh khác",
+  "title_en": "The possibility of life on other planets",
+  "phrases": [
+   [
+    "support life",
+    "duy trì sự sống"
+   ],
+   [
+    "liquid water",
+    "nước ở dạng lỏng"
+   ],
+   [
+    "atmosphere",
+    "bầu khí quyển"
+   ],
+   [
+    "gravity",
+    "trọng lực"
+   ],
+   [
+    "habitable",
+    "có thể sống được"
+   ],
+   [
+    "traces of water",
+    "dấu vết của nước"
+   ]
+  ],
+  "trans": [
+   "Một hành tinh cần có nước ở dạng lỏng để duy trì sự sống.",
+   "Các nhà khoa học đã tìm thấy dấu vết của nước trên Sao Hoả."
+  ],
+  "trans_ans": [
+   "A planet needs liquid water to support life.",
+   "Scientists have found traces of water on Mars."
+  ],
+  "reading": "Is there life on other planets? Scientists believe that a planet must meet three main conditions to support life.\nFirst, it needs liquid water. This means the temperature must not be too hot or too cold. Second, it needs an atmosphere with the right gases. The atmosphere protects living things from the sun's dangerous rays. Third, the planet must have enough gravity to hold its atmosphere. If a planet is too small, its gravity is too weak, and the air escapes into space.\nMars is the most promising planet in our solar system. Scientists have found traces of water there, and a day on Mars lasts about twenty-four and a half hours, almost the same as on Earth. However, humans cannot live there yet. Its atmosphere is very thin, the air has almost no oxygen, and the average temperature is about minus sixty degrees Celsius.",
+  "transcript": "Is there life on other planets? Scientists believe that a planet must meet three main conditions to support life.\nFirst, it needs liquid water. This means the temperature must not be too hot or too cold. Second, it needs an atmosphere with the right gases. The atmosphere protects living things from the sun's dangerous rays. Third, the planet must have enough gravity to hold its atmosphere. If a planet is too small, its gravity is too weak, and the air escapes into space.\nMars is the most promising planet in our solar system. Scientists have found traces of water there, and a day on Mars lasts about twenty-four and a half hours, almost the same as on Earth. However, humans cannot live there yet. Its atmosphere is very thin, the air has almost no oxygen, and the average temperature is about minus sixty degrees Celsius.",
+  "questions": [
+   "Một hành tinh cần đáp ứng những điều kiện nào để duy trì sự sống?",
+   "Điều gì xảy ra nếu một hành tinh quá nhỏ?",
+   "Vì sao Sao Hoả hứa hẹn nhất? Vì sao con người chưa thể sống ở đó?"
+  ],
+  "listen_ans": [
+   "Có nước ở dạng lỏng (nhiệt độ không quá nóng, không quá lạnh), có bầu khí quyển với các loại khí phù hợp, có đủ trọng lực để giữ khí quyển.",
+   "Trọng lực quá yếu, không khí thoát ra ngoài vũ trụ.",
+   "Có dấu vết của nước, một ngày dài khoảng 24 giờ rưỡi gần giống Trái Đất; nhưng khí quyển rất mỏng, hầu như không có ô-xy, nhiệt độ trung bình khoảng âm 60 độ C."
+  ],
+  "write": "Trả lời bằng 2–3 câu: Bạn có muốn sống trên một hành tinh khác không? Vì sao?",
+  "speak": "Nói 45–60 giây: Một hành tinh cần những điều kiện gì để con người có thể sống (nước, không khí, nhiệt độ, trọng lực…)? Điều kiện nào quan trọng nhất theo bạn?"
+ },
+ {
+  "day": 100,
+  "unit": "12",
+  "section": "skills_2",
+  "type": "lesson",
+  "title": "Nghe và viết: một hành tinh tưởng tượng",
+  "title_en": "An imaginary planet and its creatures",
+  "phrases": [
+   [
+    "an imaginary planet",
+    "một hành tinh tưởng tượng"
+   ],
+   [
+    "appearance",
+    "ngoại hình"
+   ],
+   [
+    "behaviour",
+    "cách cư xử"
+   ],
+   [
+    "lifestyle",
+    "lối sống"
+   ],
+   [
+    "thick skin",
+    "lớp da dày"
+   ],
+   [
+    "at very high speeds",
+    "với tốc độ rất cao"
+   ]
+  ],
+  "trans": [
+   "Chúng có lớp da dày để chịu lạnh.",
+   "Chúng di chuyển với tốc độ rất cao."
+  ],
+  "trans_ans": [
+   "They have thick skin to protect them from the cold.",
+   "They travel at very high speeds."
+  ],
+  "write": "Viết đoạn văn tả những sinh vật tưởng tượng sống trên một hành tinh khác: tên, nơi sống, ngoại hình, cách cư xử, lối sống. Điền tên hành tinh và tên sinh vật vào chỗ ___. Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+  "write_frame": {
+   "open": "Creatures living on Planet ___ are called ___. They",
+   "close": "I would love to meet them one day!"
+  },
+  "speak": "Nói 30 giây: Nếu người ngoài hành tinh đến thăm Trái Đất, bạn sẽ dẫn họ đi đâu đầu tiên? Vì sao?",
+  "transcript": "Hello, everyone. Today I'd like to tell you about an imaginary planet called Frost. It's in the Andromeda Galaxy, and it's twice the size of Earth. Frost is very cold all year round. The creatures living there are called Frostians. They have a small head, four eyes, three legs and two long arms. They have thick skin to protect them from the cold. Frostians are very friendly and peaceful. They only get angry when someone damages their ice forests. They eat special blue plants and drink water from under the ice. They travel on ice boards at very high speeds.",
+  "questions": [
+   "Hành tinh Frost ở đâu, to bằng bao nhiêu, khí hậu thế nào?",
+   "Người Frostian trông như thế nào? Vì sao họ có da dày?",
+   "Người Frostian cư xử ra sao, ăn uống và di chuyển thế nào?"
+  ],
+  "listen_ans": [
+   "Ở thiên hà Andromeda, to gấp đôi Trái Đất; rất lạnh quanh năm.",
+   "Đầu nhỏ, 4 mắt, 3 chân, 2 cánh tay dài; da dày để chịu lạnh.",
+   "Rất thân thiện, hoà bình, chỉ nổi giận khi ai đó phá rừng băng của họ; ăn một loại cây xanh lam đặc biệt, uống nước dưới lớp băng; di chuyển trên ván băng với tốc độ rất cao."
+  ]
+ },
+ {
+  "day": 101,
+  "unit": "12",
+  "section": "looking_back",
+  "type": "lookingback",
+  "title": "Ôn tập Unit 12",
+  "exercises": [
+   {
+    "q": "We use a ___ to see the stars and planets clearly.",
+    "options": [
+     "telescope",
+     "rocket",
+     "crater"
+    ],
+    "ans": "telescope"
+   },
+   {
+    "q": "The ___ of the Earth makes things fall to the ground.",
+    "options": [
+     "gravity",
+     "atmosphere",
+     "galaxy"
+    ],
+    "ans": "gravity"
+   },
+   {
+    "q": "Scientists are looking for a ___ planet where humans can live.",
+    "options": [
+     "habitable",
+     "imaginary",
+     "stormy"
+    ],
+    "ans": "habitable"
+   },
+   {
+    "q": "\"What are you doing now?\" she asked. → She asked me what I ___ then.",
+    "options": [
+     "was doing",
+     "am doing",
+     "did"
+    ],
+    "ans": "was doing"
+   },
+   {
+    "q": "\"Do you like science fiction?\" he asked. → He asked ___ I liked science fiction.",
+    "options": [
+     "if",
+     "what",
+     "that"
+    ],
+    "ans": "if"
+   },
+   {
+    "q": "\"Why can't humans live on Mars?\" → Mai wondered why humans ___ live on Mars.",
+    "options": [
+     "couldn't",
+     "can't",
+     "don't"
+    ],
+    "ans": "couldn't"
+   }
+  ]
+ },
+ {
+  "day": 102,
+  "unit": "12",
+  "section": "project",
+  "type": "project",
+  "title": "Dự án: hành tinh yêu thích của chúng em",
+  "intro": "Làm theo nhóm: chọn một hành tinh trong hệ Mặt Trời mà nhóm thích, tìm thông tin, thiết kế poster rồi trình bày trước lớp.",
+  "steps": [
+   "Tìm thông tin về hành tinh: tên và ý nghĩa của tên, kích thước, bầu khí quyển (dày hay mỏng), nhiệt độ trung bình, nóng nhất và lạnh nhất bao nhiêu.",
+   "Ghi lại hình dáng bên ngoài và một điều đặc biệt về hành tinh đó.",
+   "Làm poster có hình ảnh, mỗi mục viết 1–2 câu tiếng Anh.",
+   "Thuyết trình 1–2 phút, ví dụ: Our favourite planet is… Its name means… It is about… times bigger than Earth. Something special about it is…"
+  ],
+  "can_do": [
+   "use the words related to the topic Life on other planets",
+   "use intonation for making lists correctly",
+   "use reported speech for questions",
+   "express uncertainty",
+   "read about the possibility of life on other planets",
+   "talk about the conditions needed for planets to support human life",
+   "listen about an imaginary planet and its creatures",
+   "write a paragraph to describe imaginary creatures living on another planet"
+  ]
+ },
+ {
+  "day": 103,
+  "unit": "R4",
+  "section": "review_language",
+  "type": "review",
+  "title": "Ôn tập Unit 10–12: phát âm, từ vựng, ngữ pháp",
+  "exercises": [
+   {
+    "q": "Trọng âm: chọn từ có trọng âm KHÁC các từ còn lại.",
+    "options": [
+     "Chinese",
+     "employee",
+     "conference"
+    ],
+    "ans": "conference"
+   },
+   {
+    "q": "Trọng âm câu: trong câu \"What did he invent?\", từ nào thường KHÔNG được nhấn?",
+    "options": [
+     "what",
+     "he",
+     "invent"
+    ],
+    "ans": "he"
+   },
+   {
+    "q": "Ngữ điệu liệt kê: trong câu \"We have a TV, a fridge, and four chairs.\", giọng xuống ở từ nào?",
+    "options": [
+     "TV",
+     "fridge",
+     "chairs"
+    ],
+    "ans": "chairs"
+   },
+   {
+    "q": "A(n) ___ is a small digital image used to express emotions in messages.",
+    "options": [
+     "emoji",
+     "crater",
+     "telescope"
+    ],
+    "ans": "emoji"
+   },
+   {
+    "q": "Scientists have carried out many ___ to find a cure for the disease.",
+    "options": [
+     "experiments",
+     "galaxies",
+     "emojis"
+    ],
+    "ans": "experiments"
+   },
+   {
+    "q": "Translation machines will help people overcome the language ___.",
+    "options": [
+     "barrier",
+     "connection",
+     "recognition"
+    ],
+    "ans": "barrier"
+   },
+   {
+    "q": "These contact lenses are ___; they aren't yours.",
+    "options": [
+     "mine",
+     "my",
+     "me"
+    ],
+    "ans": "mine"
+   },
+   {
+    "q": "You should be at school ___ 7 a.m., so hurry up.",
+    "options": [
+     "by",
+     "for",
+     "in"
+    ],
+    "ans": "by"
+   },
+   {
+    "q": "\"I'm reading a book about robots now,\" she told me. → She told me that she ___ a book about robots then.",
+    "options": [
+     "was reading",
+     "is reading",
+     "read"
+    ],
+    "ans": "was reading"
+   },
+   {
+    "q": "\"What planet do you want to visit?\" my friend asked me. → My friend asked me what planet I ___ to visit.",
+    "options": [
+     "wanted",
+     "want",
+     "do you want"
+    ],
+    "ans": "wanted"
+   }
+  ]
+ },
+ {
+  "day": 104,
+  "unit": "R4",
+  "section": "review_skills",
+  "type": "review",
+  "title": "Ôn tập Unit 10–12: đọc, nghe, viết, nói",
+  "reading": "A. NEW CODING CLUB MEMBERS WANTED\nDo you want to make your own apps and games? Our new coding club needs members aged 12 to 14. You don't need any experience, but you must be creative and hard-working. The club meets every Saturday morning in the school computer room. To join, email coding@school.edu.vn before 30 March.\nB. SPACE DRAWING CONTEST\nOur school is holding a drawing contest called Life on Other Planets. Students should draw an imaginary planet and the creatures living on it, then write a short description in English. Please give your drawing to your English teacher no later than 15 April. The best drawings will be shown in the school library.\nC. TALK: STAYING SAFE ONLINE\nDo you chat with friends on social networks? Come and learn how to protect your private information from an IT expert.\nTime: 3 p.m., 10 April. Place: School hall.",
+  "transcript": "Hi, I'm Duc. Today I'd like to tell you about life on the International Space Station. The station goes around the Earth about every ninety minutes, so astronauts see about sixteen sunrises every day! There is almost no gravity on the station, so everything floats. Astronauts sleep in sleeping bags fixed to the wall. Their food comes in special packets, and they drink water that is cleaned and used again and again. To keep their bodies strong, they must exercise for about two hours a day. In their free time, they look out of the window at the Earth, take photos and make video calls to their families.",
+  "questions": [
+   "(Đọc) Một bạn 13 tuổi chưa từng học lập trình có tham gia câu lạc bộ lập trình được không? Câu lạc bộ họp khi nào, đăng ký thế nào?",
+   "(Đọc) Cuộc thi vẽ yêu cầu gì, nộp bài cho ai, trước ngày nào? Buổi nói chuyện C về chủ đề gì, ở đâu, lúc nào?",
+   "(Nghe) Vì sao các phi hành gia thấy khoảng 16 lần mặt trời mọc mỗi ngày? Họ ngủ, ăn uống, tập thể dục và thư giãn thế nào?"
+  ],
+  "listen_ans": [
+   "Được: câu lạc bộ dành cho học sinh 12–14 tuổi, không cần kinh nghiệm, chỉ cần sáng tạo và chăm chỉ; họp sáng thứ Bảy ở phòng máy tính; gửi email trước 30 tháng 3.",
+   "Vẽ một hành tinh tưởng tượng và các sinh vật sống trên đó, viết mô tả ngắn bằng tiếng Anh; nộp cho giáo viên tiếng Anh trước 15 tháng 4. Buổi C: cách bảo vệ thông tin cá nhân khi trò chuyện trên mạng xã hội, ở hội trường trường, 3 giờ chiều 10 tháng 4.",
+   "Trạm bay quanh Trái Đất khoảng 90 phút một vòng; ngủ trong túi ngủ gắn vào tường, ăn đồ ăn đóng gói đặc biệt, uống nước được lọc và dùng lại nhiều lần, tập thể dục khoảng 2 tiếng mỗi ngày; lúc rảnh ngắm Trái Đất qua cửa sổ, chụp ảnh, gọi video cho gia đình."
+  ],
+  "write": "Viết đoạn văn 80–100 từ về phương tiện giao tiếp yêu thích của bạn. Gợi ý: Đó là gì? Bạn dùng nó bao lâu một lần? Nó có lợi ích gì? Bạn nghĩ tương lai bạn có còn dùng nó không? Có thể bắt đầu: My favourite means of communication is…",
+  "speak": "Nói 45–60 giây về một thiết bị hoặc ứng dụng bạn dùng để học: nó là gì, bạn dùng bao lâu một lần, nó có lợi ích gì, dùng nó có gặp vấn đề gì không."
  }
 ];

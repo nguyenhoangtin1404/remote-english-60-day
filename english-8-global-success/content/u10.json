@@ -1,0 +1,282 @@
+{
+  "days": [
+    {
+      "section": "getting_started",
+      "type": "lesson",
+      "title": "Ở câu lạc bộ công nghệ",
+      "title_en": "At the technology club",
+      "phrases": [
+        ["video conference", "hội nghị trực tuyến (có hình)"],
+        ["make a video call", "gọi video"],
+        ["webcam", "webcam, máy quay gắn máy tính"],
+        ["a high-speed Internet connection", "đường truyền mạng tốc độ cao"],
+        ["zoom in", "phóng to"],
+        ["It's a piece of cake.", "Dễ như ăn bánh."]
+      ],
+      "trans": [
+        "Chúng ta cần đường truyền mạng tốc độ cao để gọi video.",
+        "Bạn phóng to tài liệu này được không?",
+        "Gọi video dễ như ăn bánh."
+      ],
+      "trans_ans": [
+        "We need a high-speed Internet connection to make video calls.",
+        "Can you zoom in on this document?",
+        "Making a video call is a piece of cake."
+      ],
+      "write": "Viết 3–4 câu: Bạn đã bao giờ gọi video hoặc học trong một buổi hội nghị trực tuyến chưa? Bạn dùng thiết bị gì, gặp khó khăn gì?",
+      "speak": "Nói 30–45 giây: Hướng dẫn một người bạn cách gọi video cho ông bà (bật máy, mở ứng dụng, chỉnh webcam…).",
+      "transcript": "Long: Amy, our video conference with the school in Singapore starts in ten minutes. Are you ready?\nAmy: Not really. I've never joined a video conference before.\nLong: Don't worry. It's a piece of cake. Just sit in front of the laptop and click this blue button.\nAmy: OK. But I can only see the top of my head on the screen!\nLong: Let me adjust the webcam. Use this button to move it down. There, that's better.\nAmy: Thanks. The text on the screen is too small, though.\nLong: Click here to zoom in.\nAmy: Great. Is our Internet connection fast enough?\nLong: Yes, the school has a high-speed connection. We'll be fine.",
+      "questions": [
+        "Long và Amy chuẩn bị tham gia hoạt động gì, với ai?",
+        "Amy gặp những vấn đề gì với webcam và màn hình?",
+        "Long giúp Amy thế nào? Đường truyền mạng của trường thế nào?"
+      ],
+      "listen_ans": [
+        "Một buổi hội nghị trực tuyến với một trường ở Singapore, bắt đầu sau 10 phút.",
+        "Chỉ thấy đỉnh đầu mình trên màn hình; chữ trên màn hình quá nhỏ.",
+        "Chỉnh webcam xuống bằng một nút, bảo Amy bấm để phóng to; trường có đường truyền tốc độ cao."
+      ]
+    },
+    {
+      "section": "closer_look_1",
+      "type": "lesson",
+      "title": "Từ vựng về công nghệ giao tiếp",
+      "title_en": "Communication technology",
+      "phrases": [
+        ["send a voice message", "gửi tin nhắn thoại"],
+        ["social network", "mạng xã hội"],
+        ["emoji", "biểu tượng cảm xúc"],
+        ["group call", "cuộc gọi nhóm"],
+        ["holography", "công nghệ ảnh ba chiều (toàn ảnh)"],
+        ["the language barrier", "rào cản ngôn ngữ"]
+      ],
+      "trans": [
+        "Nhiều người thêm biểu tượng cảm xúc vào tin nhắn để thể hiện cảm xúc.",
+        "Cuộc gọi nhóm cho phép nhiều người ở nhiều nơi cùng nói chuyện.",
+        "Học tiếng Anh giúp bạn vượt qua rào cản ngôn ngữ."
+      ],
+      "trans_ans": [
+        "Many people add emojis to their messages to express their feelings.",
+        "A group call lets many people in different places talk together.",
+        "Learning English helps you overcome the language barrier."
+      ],
+      "pron": {
+        "label": "Trọng âm của từ tận cùng -ese và -ee",
+        "sounds": ["nhấn âm cuối", "không nhấn âm cuối"],
+        "words": [["Chinese", 0], ["China", 1], ["Portuguese", 0], ["Portugal", 1], ["employee", 0], ["employer", 1], ["trainee", 0], ["trainer", 1], ["interviewee", 0], ["interview", 1]],
+        "sentences": [
+          "The trainee from China speaks Chinese and Vietnamese.",
+          "Every employee agreed to meet the interviewees on Monday."
+        ]
+      },
+      "write": "Viết 4 câu về cách bạn và bạn bè liên lạc với nhau (tin nhắn thoại, mạng xã hội, cuộc gọi nhóm…), dùng ít nhất 3 cụm hôm nay.",
+      "speak": "Nói 30–45 giây: Bạn hay dùng biểu tượng cảm xúc nào nhất khi nhắn tin? Vì sao?",
+      "transcript": "Hi, I'm Mai. My family uses many ways to keep in touch. My grandma doesn't like typing, so she always sends voice messages. My dad uses a social network to talk to his old classmates. Every Sunday evening, we make a group call with my uncle in Japan and my aunt in Australia. Everyone can see and talk to each other in real time. My little brother loves adding funny emojis to his text messages. My uncle says that in the future, people will use holography to attend meetings as 3D images. He also says translation machines will help people overcome the language barrier.",
+      "questions": [
+        "Bà và bố của Mai liên lạc bằng cách nào?",
+        "Mỗi tối Chủ nhật gia đình Mai làm gì? Em trai Mai thích làm gì?",
+        "Chú của Mai dự đoán gì về tương lai?"
+      ],
+      "listen_ans": [
+        "Bà không thích gõ chữ nên luôn gửi tin nhắn thoại; bố dùng mạng xã hội để nói chuyện với bạn học cũ.",
+        "Gọi nhóm với chú ở Nhật và cô ở Úc, mọi người thấy và nói chuyện với nhau ngay lập tức; em trai thích thêm biểu tượng cảm xúc vui nhộn vào tin nhắn.",
+        "Người ta sẽ dùng công nghệ ảnh ba chiều để dự họp dưới dạng hình 3D; máy dịch sẽ giúp vượt qua rào cản ngôn ngữ."
+      ]
+    },
+    {
+      "section": "closer_look_2",
+      "type": "lesson",
+      "title": "Giới từ chỉ nơi chốn, thời gian và đại từ sở hữu",
+      "title_en": "Prepositions of place and time; possessive pronouns",
+      "phrases": [
+        ["The meeting starts at 9 a.m. on Monday.", "Cuộc họp bắt đầu lúc 9 giờ sáng thứ Hai."],
+        ["Robots will replace shop assistants in ten years.", "Mười năm nữa rô-bốt sẽ thay thế nhân viên bán hàng."],
+        ["We talked on the phone for an hour.", "Chúng tôi nói chuyện điện thoại một tiếng."],
+        ["Please be here by 8 o'clock.", "Hãy có mặt ở đây trước 8 giờ."],
+        ["The library is opposite the lab.", "Thư viện ở đối diện phòng thí nghiệm."],
+        ["This tablet is mine, not yours.", "Máy tính bảng này là của tôi, không phải của bạn."]
+      ],
+      "grammar": {
+        "title": "Giới từ chỉ nơi chốn, thời gian và đại từ sở hữu",
+        "rules": [
+          "Giới từ nơi chốn: in (trong), on (trên), at (tại), in front of (phía trước), behind (phía sau), opposite (đối diện), next to (bên cạnh).",
+          "Giới từ thời gian: at + giờ; on + ngày, thứ; in + tháng, năm. in + khoảng thời gian có thể mang nghĩa tương lai (in ten years = mười năm nữa); for + khoảng thời gian = trong bao lâu; by + mốc thời gian = không muộn hơn lúc đó.",
+          "Đại từ sở hữu thay cho tính từ sở hữu + danh từ: mine, yours, his, hers, ours, theirs. This phone is mine (= my phone).",
+          "Có thể dùng đại từ sở hữu sau of: Mi is one of my friends = Mi is a friend of mine."
+        ],
+        "examples": [
+          "We have to finish the project by Friday.",
+          "Is this smartphone yours or hers? – It's hers."
+        ]
+      },
+      "trans": [
+        "Chúng ta phải có mặt ở đó trước 6 giờ chiều.",
+        "Hai mươi năm nữa con người sẽ dùng công nghệ ảnh ba chiều.",
+        "Tom là một người bạn của tôi."
+      ],
+      "trans_ans": [
+        "We must be there by 6 p.m.",
+        "People will use holography in twenty years.",
+        "Tom is a friend of mine."
+      ],
+      "write": "Viết 4 câu: 2 câu về lịch học tuần này dùng giới từ thời gian (at, on, in, for, by), 1 câu tả vị trí phòng học dùng giới từ nơi chốn, 1 câu có đại từ sở hữu (mine, yours…).",
+      "speak": "Nói 30–45 giây: Tả đường từ cổng trường đến phòng máy tính, rồi nói lịch học tin học của bạn (vào thứ mấy, lúc mấy giờ, học bao lâu).",
+      "transcript": "Quan: Lucy, is this tablet yours? I found it in the computer room.\nLucy: No, it isn't mine. Mine is in my bag. I think it's Hoa's. She sat in front of me this morning.\nQuan: OK, I'll give it to her. By the way, when is our video conference with the club in Japan?\nLucy: It's on Thursday at 3 p.m. It'll last for one hour.\nQuan: Where will we have it?\nLucy: In the meeting room on the second floor, opposite the library.\nQuan: Do we need to prepare anything?\nLucy: Yes, we must send our slides to the teacher by Wednesday.",
+      "questions": [
+        "Máy tính bảng Quân tìm thấy là của ai? Quân tìm thấy nó ở đâu?",
+        "Buổi hội nghị trực tuyến diễn ra khi nào, kéo dài bao lâu?",
+        "Buổi đó ở đâu? Các bạn phải gửi gì, trước khi nào?"
+      ],
+      "listen_ans": [
+        "Có lẽ là của Hoa (ngồi trước Lucy sáng nay), không phải của Lucy; tìm thấy trong phòng máy tính.",
+        "Thứ Năm lúc 3 giờ chiều; kéo dài một tiếng.",
+        "Phòng họp tầng hai, đối diện thư viện; gửi bài trình chiếu cho thầy cô trước thứ Tư."
+      ]
+    },
+    {
+      "section": "communication",
+      "type": "lesson",
+      "title": "Ngắt lời một cách lịch sự",
+      "title_en": "Interrupting politely",
+      "phrases": [
+        ["Sorry for interrupting, but I have a question.", "Xin lỗi vì ngắt lời, nhưng mình có một câu hỏi."],
+        ["Excuse me, can I say something?", "Xin lỗi, mình nói một chút được không?"],
+        ["Hold on. Can you repeat that, please?", "Khoan đã. Bạn nhắc lại được không?"],
+        ["Sorry to interrupt, but we're late.", "Xin lỗi phải ngắt lời, nhưng chúng ta muộn rồi."],
+        ["automatic translation", "dịch tự động"],
+        ["chatbot", "trợ lý trò chuyện tự động (chatbot)"]
+      ],
+      "trans": [
+        "Xin lỗi vì ngắt lời, nhưng mình nghĩ chúng ta nên gặp nhau lúc 9 giờ.",
+        "Khoan đã. Bạn nhắc lại được không?"
+      ],
+      "trans_ans": [
+        "Sorry for interrupting, but I think we should meet at 9 o'clock.",
+        "Hold on. Can you repeat that, please?"
+      ],
+      "write": "Viết một đoạn hội thoại 4–6 lượt: một bạn đang hướng dẫn cách làm gì đó (gọi video, gửi tin nhắn thoại…), bạn kia ngắt lời lịch sự để hỏi hoặc góp ý.",
+      "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) ngắt lời lịch sự trong 2 tình huống: bạn đang hướng dẫn cách gọi video thì bạn kia muốn hỏi lại; giáo viên đang nói về lịch họp thì bạn muốn đề xuất giờ khác. Sau đó nói: bạn có muốn dùng chatbot hoặc dịch tự động không, vì sao?",
+      "transcript": "Hello, everyone. Today I'd like to share my prediction about two ways of communication in the future. The first is automatic translation. In about ten years, social networks will translate comments and private messages into all languages instantly. Users will be able to talk to people from any country, so the language barrier will disappear. The second is the chatbot. In ten years, most online shops will use chatbots. A chatbot can reply to customers at any time of the day, in many languages. This will help sellers save time and sell more products to customers from other countries. Thank you for listening.",
+      "questions": [
+        "Người nói dự đoán về những cách giao tiếp nào trong tương lai?",
+        "Dịch tự động sẽ giúp gì cho người dùng mạng xã hội, khi nào?",
+        "Ai sẽ dùng chatbot? Chatbot giúp được gì?"
+      ],
+      "listen_ans": [
+        "Dịch tự động và chatbot.",
+        "Khoảng 10 năm nữa, mạng xã hội sẽ dịch ngay bình luận và tin nhắn riêng sang mọi ngôn ngữ, nói chuyện với người nước nào cũng được, rào cản ngôn ngữ biến mất.",
+        "Phần lớn các cửa hàng trực tuyến (trong 10 năm tới); trả lời khách bất cứ lúc nào bằng nhiều ngôn ngữ, giúp người bán tiết kiệm thời gian và bán thêm hàng cho khách nước ngoài."
+      ]
+    },
+    {
+      "section": "skills_1",
+      "type": "lesson",
+      "title": "Đọc: một cách giao tiếp trong tương lai",
+      "title_en": "A way of communicating in the future",
+      "phrases": [
+        ["keep in contact", "giữ liên lạc"],
+        ["in person", "trực tiếp, gặp mặt"],
+        ["a 3D image", "hình ảnh ba chiều"],
+        ["take advantage of", "lợi dụng"],
+        ["be too expensive for", "quá đắt đối với"],
+        ["feel as if", "cảm thấy như thể"]
+      ],
+      "trans": [
+        "Tôi thường gặp trực tiếp bạn bè vào cuối tuần.",
+        "Bạn sẽ cảm thấy như thể bạn bè đang ngồi cạnh mình."
+      ],
+      "trans_ans": [
+        "I often see my friends in person at the weekend.",
+        "You will feel as if your friends are sitting next to you."
+      ],
+      "reading": "Our school magazine asked Duc, a member of the Technology Club, how people will communicate in the future.\nReporter: Duc, how do you keep in contact with your friends now?\nDuc: I usually text them or make video calls. I also see them in person at school.\nReporter: How will people communicate in 2050?\nDuc: I think we'll use holographic calls. A small device will send a 3D image of you to your friend's room. You'll feel as if your friends are really sitting next to you.\nReporter: Sounds amazing! What are the advantages?\nDuc: Families who live far apart will feel closer. Doctors and teachers can also work with people in distant places.\nReporter: Will there be any problems?\nDuc: Yes. At first, the devices will be too expensive for many families. Also, bad people might take advantage of fake 3D images to trick others.",
+      "transcript": "Our school magazine asked Duc, a member of the Technology Club, how people will communicate in the future.\nReporter: Duc, how do you keep in contact with your friends now?\nDuc: I usually text them or make video calls. I also see them in person at school.\nReporter: How will people communicate in 2050?\nDuc: I think we'll use holographic calls. A small device will send a 3D image of you to your friend's room. You'll feel as if your friends are really sitting next to you.\nReporter: Sounds amazing! What are the advantages?\nDuc: Families who live far apart will feel closer. Doctors and teachers can also work with people in distant places.\nReporter: Will there be any problems?\nDuc: Yes. At first, the devices will be too expensive for many families. Also, bad people might take advantage of fake 3D images to trick others.",
+      "questions": [
+        "Hiện nay Đức giữ liên lạc với bạn bè bằng cách nào?",
+        "Theo Đức, năm 2050 người ta sẽ giao tiếp thế nào? Cuộc gọi đó hoạt động ra sao?",
+        "Cách giao tiếp này có ưu điểm và vấn đề gì?"
+      ],
+      "listen_ans": [
+        "Nhắn tin, gọi video và gặp trực tiếp ở trường.",
+        "Cuộc gọi ảnh ba chiều: một thiết bị nhỏ gửi hình 3D của bạn đến phòng bạn của bạn, cảm giác như bạn bè đang ngồi cạnh.",
+        "Ưu điểm: gia đình ở xa thấy gần nhau hơn, bác sĩ và giáo viên làm việc được với người ở nơi xa; vấn đề: thiết bị lúc đầu quá đắt, kẻ xấu có thể lợi dụng hình 3D giả để lừa người khác."
+      ],
+      "write": "Trả lời bằng 2–3 câu: Bạn có muốn dùng cuộc gọi ảnh ba chiều không? Vì sao?",
+      "speak": "Nói 45–60 giây về ưu điểm và nhược điểm của một cách giao tiếp (gọi trực tuyến, mạng xã hội, tin nhắn thoại…). Có thể bắt đầu: I think there are both advantages and disadvantages of…"
+    },
+    {
+      "section": "skills_2",
+      "type": "lesson",
+      "title": "Nghe và viết: triển lãm về giao tiếp",
+      "title_en": "A communication exhibition",
+      "phrases": [
+        ["exhibition", "cuộc triển lãm"],
+        ["opening ceremony", "lễ khai mạc"],
+        ["main hall", "hội trường chính"],
+        ["smart devices", "các thiết bị thông minh"],
+        ["in real time", "theo thời gian thực, ngay lập tức"],
+        ["transmit live images", "truyền hình ảnh trực tiếp"]
+      ],
+      "trans": [
+        "Lễ khai mạc diễn ra ở hội trường chính.",
+        "Cuộc gọi video truyền hình ảnh trực tiếp theo thời gian thực."
+      ],
+      "trans_ans": [
+        "The opening ceremony takes place in the main hall.",
+        "A video call transmits live images in real time."
+      ],
+      "write": "Viết đoạn văn tả một cách giao tiếp hiện đại (gọi video, tin nhắn thoại, mạng xã hội…): nó là gì, ưu điểm, nhược điểm, tương lai có còn dùng không. Điền tên cách giao tiếp vào chỗ ___. Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+      "write_frame": {
+        "open": "___ is a popular way of modern communication. It is",
+        "close": "I think people will still use it in the future."
+      },
+      "speak": "Nói 30 giây: Nếu được đi triển lãm trong bài nghe, bạn muốn vào khu nào nhất? Vì sao?",
+      "transcript": "Good morning, everyone. This is Nam from class 8B with some information about today's exhibition, Communication: Past, Present and Future. Please be in the Main Hall by 8:30 a.m. for the opening ceremony. Then, at 9:15, we'll visit the History section on the first floor. There you'll see many old telephones and letters from a hundred years ago. At 10 a.m., we'll go to the Modern Time section in the Tech Room. You can try the newest smartphones and smartwatches there. Finally, at 11:30, there will be an animated film about translation devices in the Cinema Room. Enjoy the exhibition!",
+      "questions": [
+        "Ai thông báo? Tên cuộc triển lãm là gì? Phải có mặt ở hội trường chính lúc mấy giờ, để làm gì?",
+        "Khu Lịch sử ở đâu, có gì? Khu Hiện đại có gì?",
+        "Lúc 11 giờ 30 có hoạt động gì, ở đâu?"
+      ],
+      "listen_ans": [
+        "Nam, học sinh lớp 8B; Communication: Past, Present and Future; trước 8 giờ 30 để dự lễ khai mạc.",
+        "Tầng một, lúc 9 giờ 15: nhiều điện thoại cũ và thư từ 100 năm trước; khu Hiện đại (Tech Room, 10 giờ): thử điện thoại và đồng hồ thông minh mới nhất.",
+        "Chiếu phim hoạt hình về thiết bị dịch ở phòng chiếu phim."
+      ]
+    },
+    {
+      "section": "looking_back",
+      "type": "lookingback",
+      "title": "Ôn tập Unit 10",
+      "exercises": [
+        { "q": "My grandma doesn't like typing, so she sends ___ messages.", "options": ["voice", "emoji", "holography"], "ans": "voice" },
+        { "q": "In the future, ___ will let people attend meetings as 3D images.", "options": ["holography", "telescopes", "emojis"], "ans": "holography" },
+        { "q": "Please send your homework to me ___ Friday.", "options": ["by", "for", "in"], "ans": "by" },
+        { "q": "Phong waited ___ an hour, then he went home.", "options": ["for", "by", "on"], "ans": "for" },
+        { "q": "This is Ann, a friend of ___ from the UK.", "options": ["mine", "my", "me"], "ans": "mine" },
+        { "q": "Which word has the stress on the LAST syllable?", "options": ["China", "trainer", "Japanese"], "ans": "Japanese" }
+      ]
+    },
+    {
+      "section": "project",
+      "type": "project",
+      "title": "Dự án: giao tiếp trong tương lai",
+      "intro": "Làm theo nhóm: tưởng tượng một phương tiện giao tiếp vào năm 2050, mô tả nó rồi trình bày trước lớp (có thể làm poster hoặc mô hình).",
+      "steps": [
+        "Đặt tên cho phương tiện giao tiếp và vẽ hoặc làm mô hình đơn giản.",
+        "Trả lời các câu hỏi: Nó là gì? Nó giúp bạn giao tiếp thế nào? Nó có ưu điểm gì? Có nhược điểm không, đó là gì?",
+        "Viết mỗi câu trả lời thành 1–2 câu tiếng Anh trên poster.",
+        "Thuyết trình 1–2 phút, ví dụ: In 2050, people will use… It will help us… However, it might…"
+      ],
+      "can_do": [
+        "use the words related to communication technology",
+        "say words ending in -ese and -ee with correct stress",
+        "recognise and use prepositions of place and time, and possessive pronouns",
+        "interrupt politely",
+        "read about a way of communication in the future",
+        "talk about the advantages and disadvantages of a way of communicating",
+        "listen to an announcement about a communication exhibition",
+        "write a paragraph to describe a way of modern communication"
+      ]
+    }
+  ]
+}

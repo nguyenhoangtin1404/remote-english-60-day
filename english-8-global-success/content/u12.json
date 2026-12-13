@@ -1,0 +1,283 @@
+{
+  "days": [
+    {
+      "section": "getting_started",
+      "type": "lesson",
+      "title": "Một bộ phim khoa học viễn tưởng hấp dẫn",
+      "title_en": "An exciting science fiction film",
+      "phrases": [
+        ["science fiction", "khoa học viễn tưởng"],
+        ["alien", "người ngoài hành tinh"],
+        ["creature", "sinh vật"],
+        ["spaceship", "tàu vũ trụ"],
+        ["commander", "chỉ huy"],
+        ["the possibility of life on other planets", "khả năng có sự sống trên hành tinh khác"]
+      ],
+      "trans": [
+        "Mình thích đọc truyện khoa học viễn tưởng.",
+        "Tàu vũ trụ của họ bị hỏng nên họ phải hạ cánh xuống Trái Đất.",
+        "Các nhà khoa học đang tìm hiểu khả năng có sự sống trên hành tinh khác."
+      ],
+      "trans_ans": [
+        "I like reading science fiction stories.",
+        "Their spaceship broke down, so they had to land on Earth.",
+        "Scientists are studying the possibility of life on other planets."
+      ],
+      "write": "Viết 3–4 câu về một bộ phim, cuốn truyện khoa học viễn tưởng bạn biết: nó kể về ai, chuyện gì xảy ra.",
+      "speak": "Nói 30–45 giây: Bạn có tin có người ngoài hành tinh không? Nếu gặp họ, bạn muốn hỏi điều gì?",
+      "transcript": "Quan: Lucy, what film did you watch last night?\nLucy: Star Friends. It's a science fiction film.\nQuan: What's it about?\nLucy: It's about three aliens from a planet called Zora. Their spaceship breaks down, so they have to land in a small village on Earth.\nQuan: Are they dangerous creatures?\nLucy: No, they're friendly. A girl called Ana finds them and helps them repair their spaceship.\nQuan: What happens next?\nLucy: Their commander orders them to bring Earth's water back to Zora. But the aliens refuse, because they don't want to hurt their new friend.\nQuan: Sounds exciting! It makes me think about the possibility of life on other planets.",
+      "questions": [
+        "Bộ phim tên là gì, thuộc thể loại nào?",
+        "Ba người ngoài hành tinh từ đâu đến? Vì sao họ phải hạ cánh xuống Trái Đất? Ai giúp họ?",
+        "Chỉ huy ra lệnh gì? Vì sao các sinh vật từ chối?"
+      ],
+      "listen_ans": [
+        "Star Friends; khoa học viễn tưởng.",
+        "Từ hành tinh Zora; tàu vũ trụ bị hỏng; cô bé Ana tìm thấy và giúp họ sửa tàu.",
+        "Mang nước của Trái Đất về Zora; họ không muốn làm hại người bạn mới."
+      ]
+    },
+    {
+      "section": "closer_look_1",
+      "type": "lesson",
+      "title": "Từ vựng về vũ trụ",
+      "title_en": "Outer space",
+      "phrases": [
+        ["solar system", "hệ Mặt Trời"],
+        ["galaxy", "thiên hà"],
+        ["telescope", "kính thiên văn"],
+        ["rocket", "tên lửa"],
+        ["crater", "miệng hố (trên bề mặt hành tinh, Mặt Trăng)"],
+        ["UFO", "vật thể bay không xác định"]
+      ],
+      "trans": [
+        "Dải Ngân Hà là thiên hà có hệ Mặt Trời của chúng ta.",
+        "Chúng ta dùng kính thiên văn để nhìn rõ bề mặt Mặt Trăng.",
+        "Có nhiều miệng hố trên bề mặt Mặt Trăng."
+      ],
+      "trans_ans": [
+        "The Milky Way is the galaxy that includes our solar system.",
+        "We use a telescope to see the surface of the moon clearly.",
+        "There are many craters on the surface of the moon."
+      ],
+      "pron": {
+        "label": "Ngữ điệu khi liệt kê: lên giọng ở các mục trước, xuống giọng ở mục cuối (xem câu bên dưới)",
+        "sounds": ["lên giọng ↗", "xuống giọng ↘"],
+        "words": [["Mercury", 0], ["Venus", 0], ["Earth", 0], ["Mars", 1], ["football", 0], ["tennis", 0], ["volleyball", 1], ["cute", 0], ["smart", 0], ["playful", 1]],
+        "sentences": [
+          "The inner planets are Mercury, Venus, Earth, and Mars.",
+          "My favourite sports are football, tennis, and volleyball.",
+          "My kitten is cute, smart, and playful."
+        ]
+      },
+      "write": "Viết 4 câu về hệ Mặt Trời, trong đó có ít nhất 1 câu liệt kê (ví dụ: The outer planets are Jupiter, Saturn, Uranus, and Neptune.).",
+      "speak": "Nói 30–45 giây: Đọc to tên 8 hành tinh theo thứ tự từ gần đến xa Mặt Trời, chú ý lên giọng ở các mục trước và xuống giọng ở mục cuối. Rồi nói bạn thích hành tinh nào nhất.",
+      "transcript": "Hi, I'm Tuan. Last weekend I visited the planetarium with my class. First, we learnt about our solar system. There are eight planets that go around the sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. The guide taught us a funny sentence to remember them: My Very Excellent Mother Just Served Us Noodles. Then we looked at the moon through a big telescope. I could see many craters on its surface. Our solar system is only a small part of the Milky Way galaxy. At the end, we watched a short film about a rocket going to Mars. It was amazing!",
+      "questions": [
+        "Tuấn đã đi đâu? Hệ Mặt Trời có những hành tinh nào?",
+        "Câu nói vui giúp nhớ thứ tự các hành tinh là gì? Tuấn nhìn thấy gì qua kính thiên văn?",
+        "Hệ Mặt Trời thuộc thiên hà nào? Cuối buổi các bạn xem gì?"
+      ],
+      "listen_ans": [
+        "Nhà chiếu hình vũ trụ (planetarium); 8 hành tinh: Sao Thuỷ, Sao Kim, Trái Đất, Sao Hoả, Sao Mộc, Sao Thổ, Sao Thiên Vương, Sao Hải Vương.",
+        "My Very Excellent Mother Just Served Us Noodles; nhiều miệng hố trên bề mặt Mặt Trăng.",
+        "Dải Ngân Hà; một bộ phim ngắn về tên lửa bay tới Sao Hoả."
+      ]
+    },
+    {
+      "section": "closer_look_2",
+      "type": "lesson",
+      "title": "Câu tường thuật (câu hỏi)",
+      "title_en": "Reported speech (questions)",
+      "phrases": [
+        ["She asked me what I was doing then.", "Cô ấy hỏi tôi lúc đó đang làm gì."],
+        ["He asked if I liked science fiction.", "Anh ấy hỏi tôi có thích khoa học viễn tưởng không."],
+        ["I wondered whether aliens existed.", "Tôi tự hỏi liệu người ngoài hành tinh có tồn tại không."],
+        ["They wanted to know when the rocket would leave.", "Họ muốn biết khi nào tên lửa khởi hành."],
+        ["My brother asked me how many moons Mars had.", "Em trai hỏi tôi Sao Hoả có mấy mặt trăng."],
+        ["The teacher asked where we could find the information.", "Cô giáo hỏi chúng tôi có thể tìm thông tin ở đâu."]
+      ],
+      "grammar": {
+        "title": "Câu tường thuật (câu hỏi)",
+        "rules": [
+          "Dùng ask, wonder, want to know để tường thuật câu hỏi; trật tự từ như câu trần thuật (chủ ngữ trước động từ) và bỏ dấu chấm hỏi.",
+          "Câu hỏi có từ để hỏi (what, where, when, how…): She asked me, \"What are you doing now?\" → She asked me what I was doing then.",
+          "Câu hỏi Yes/No: dùng if hoặc whether: \"Do you like science fiction?\" he asked. → He asked if / whether I liked science fiction.",
+          "Lùi thì, đổi đại từ, tính từ sở hữu, trạng từ thời gian và nơi chốn giống câu tường thuật dạng trần thuật."
+        ],
+        "examples": [
+          "\"Which planet is the closest to the sun?\" she asked. → She wanted to know which planet was the closest to the sun.",
+          "\"Can humans live on Mars?\" Mai wondered. → Mai wondered if humans could live on Mars."
+        ]
+      },
+      "trans": [
+        "Nam hỏi tôi đang đọc gì.",
+        "Cô ấy hỏi tôi có muốn lên Sao Hoả không.",
+        "Các nhà khoa học muốn biết liệu có nước trên hành tinh đó không."
+      ],
+      "trans_ans": [
+        "Nam asked me what I was reading.",
+        "She asked me if I wanted to go to Mars.",
+        "The scientists wanted to know whether there was water on that planet."
+      ],
+      "write": "Hỏi một người trong gia đình 4 câu về thói quen hằng ngày của họ, rồi viết lại 4 câu hỏi đó bằng câu tường thuật (I asked my mum what time she got up…).",
+      "speak": "Nói 30–45 giây: Kể lại 3 câu hỏi thầy cô hoặc bạn bè đã hỏi bạn tuần này, dùng asked / wanted to know / wondered.",
+      "transcript": "Nick: Mai, what did the reporter ask you at the space exhibition yesterday?\nMai: Oh, she asked me lots of questions! First, she asked me what my favourite planet was.\nNick: What did you say?\nMai: I said it was Saturn. Then she wanted to know why I liked it. I told her I loved its beautiful rings.\nNick: Did she ask anything else?\nMai: Yes. She asked if I wanted to travel into space one day. And she wondered whether I believed in aliens.\nNick: And do you?\nMai: I'm not sure! Finally, she asked me which part of the exhibition I enjoyed most. I said the rocket model.",
+      "questions": [
+        "Phóng viên hỏi Mai câu đầu tiên là gì? Mai trả lời thế nào?",
+        "Phóng viên muốn biết điều gì tiếp theo? Mai trả lời ra sao?",
+        "Phóng viên còn hỏi những gì? Mai thích phần nào của triển lãm nhất?"
+      ],
+      "listen_ans": [
+        "Hành tinh yêu thích của Mai là gì; Sao Thổ.",
+        "Vì sao Mai thích nó; vì những vành đai rất đẹp.",
+        "Mai có muốn bay vào vũ trụ một ngày nào đó không, Mai có tin có người ngoài hành tinh không, Mai thích phần nào nhất; mô hình tên lửa."
+      ]
+    },
+    {
+      "section": "communication",
+      "type": "lesson",
+      "title": "Thể hiện sự không chắc chắn",
+      "title_en": "Expressing uncertainty",
+      "phrases": [
+        ["I'm not sure about it.", "Mình không chắc về điều đó."],
+        ["I doubt it.", "Mình nghi ngờ điều đó."],
+        ["Maybe, but I'm not certain.", "Có thể, nhưng mình không chắc."],
+        ["It's hard to say.", "Khó nói lắm."],
+        ["the hottest planet", "hành tinh nóng nhất"],
+        ["the morning star", "sao Mai"]
+      ],
+      "trans": [
+        "Mình không chắc về điều đó. Các nhà khoa học vẫn đang tìm kiếm.",
+        "Mình nghi ngờ điều đó. Trời đang mưa to."
+      ],
+      "trans_ans": [
+        "I'm not sure about it. Scientists are still looking.",
+        "I doubt it. It's raining heavily."
+      ],
+      "write": "Viết một đoạn hội thoại 4–6 lượt: một bạn hỏi ý kiến về một điều chưa chắc chắn (có nước trên Sao Hoả không, mai trời có đẹp không…), bạn kia trả lời thể hiện sự không chắc chắn (I'm not sure / I doubt it / It's hard to say).",
+      "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) thể hiện sự không chắc chắn trong 2 tình huống: có nước trên Sao Hoả không; một bạn có được điểm cao bài kiểm tra tiếng Anh không. Sau đó nói: hành tinh nào trong bài nghe bạn thấy thú vị nhất?",
+      "transcript": "Welcome to Space Corner. Today, let's meet three planets in our solar system. Mercury is the smallest planet and the closest to the sun. It has no moon, and a year there lasts only eighty-eight days. Venus is nearly as big as Earth, but it's the hottest planet because thick clouds keep the heat in. It has no moon either. Venus is often very bright in the early morning, so people call it the morning star. Jupiter is the largest and stormiest planet. Its Great Red Spot is a huge storm, bigger than Earth. Jupiter also has more than ninety moons.",
+      "questions": [
+        "Sao Thuỷ có đặc điểm gì?",
+        "Vì sao Sao Kim là hành tinh nóng nhất? Vì sao người ta gọi nó là sao Mai?",
+        "Sao Mộc có đặc điểm gì?"
+      ],
+      "listen_ans": [
+        "Nhỏ nhất, gần Mặt Trời nhất, không có mặt trăng, một năm chỉ 88 ngày.",
+        "Mây dày giữ nhiệt; thường rất sáng vào sáng sớm.",
+        "Lớn nhất, nhiều bão nhất; Vết Đỏ Lớn là một cơn bão khổng lồ lớn hơn Trái Đất; có hơn 90 mặt trăng."
+      ]
+    },
+    {
+      "section": "skills_1",
+      "type": "lesson",
+      "title": "Đọc: sự sống trên hành tinh khác",
+      "title_en": "The possibility of life on other planets",
+      "phrases": [
+        ["support life", "duy trì sự sống"],
+        ["liquid water", "nước ở dạng lỏng"],
+        ["atmosphere", "bầu khí quyển"],
+        ["gravity", "trọng lực"],
+        ["habitable", "có thể sống được"],
+        ["traces of water", "dấu vết của nước"]
+      ],
+      "trans": [
+        "Một hành tinh cần có nước ở dạng lỏng để duy trì sự sống.",
+        "Các nhà khoa học đã tìm thấy dấu vết của nước trên Sao Hoả."
+      ],
+      "trans_ans": [
+        "A planet needs liquid water to support life.",
+        "Scientists have found traces of water on Mars."
+      ],
+      "reading": "Is there life on other planets? Scientists believe that a planet must meet three main conditions to support life.\nFirst, it needs liquid water. This means the temperature must not be too hot or too cold. Second, it needs an atmosphere with the right gases. The atmosphere protects living things from the sun's dangerous rays. Third, the planet must have enough gravity to hold its atmosphere. If a planet is too small, its gravity is too weak, and the air escapes into space.\nMars is the most promising planet in our solar system. Scientists have found traces of water there, and a day on Mars lasts about twenty-four and a half hours, almost the same as on Earth. However, humans cannot live there yet. Its atmosphere is very thin, the air has almost no oxygen, and the average temperature is about minus sixty degrees Celsius.",
+      "transcript": "Is there life on other planets? Scientists believe that a planet must meet three main conditions to support life.\nFirst, it needs liquid water. This means the temperature must not be too hot or too cold. Second, it needs an atmosphere with the right gases. The atmosphere protects living things from the sun's dangerous rays. Third, the planet must have enough gravity to hold its atmosphere. If a planet is too small, its gravity is too weak, and the air escapes into space.\nMars is the most promising planet in our solar system. Scientists have found traces of water there, and a day on Mars lasts about twenty-four and a half hours, almost the same as on Earth. However, humans cannot live there yet. Its atmosphere is very thin, the air has almost no oxygen, and the average temperature is about minus sixty degrees Celsius.",
+      "questions": [
+        "Một hành tinh cần đáp ứng những điều kiện nào để duy trì sự sống?",
+        "Điều gì xảy ra nếu một hành tinh quá nhỏ?",
+        "Vì sao Sao Hoả hứa hẹn nhất? Vì sao con người chưa thể sống ở đó?"
+      ],
+      "listen_ans": [
+        "Có nước ở dạng lỏng (nhiệt độ không quá nóng, không quá lạnh), có bầu khí quyển với các loại khí phù hợp, có đủ trọng lực để giữ khí quyển.",
+        "Trọng lực quá yếu, không khí thoát ra ngoài vũ trụ.",
+        "Có dấu vết của nước, một ngày dài khoảng 24 giờ rưỡi gần giống Trái Đất; nhưng khí quyển rất mỏng, hầu như không có ô-xy, nhiệt độ trung bình khoảng âm 60 độ C."
+      ],
+      "write": "Trả lời bằng 2–3 câu: Bạn có muốn sống trên một hành tinh khác không? Vì sao?",
+      "speak": "Nói 45–60 giây: Một hành tinh cần những điều kiện gì để con người có thể sống (nước, không khí, nhiệt độ, trọng lực…)? Điều kiện nào quan trọng nhất theo bạn?"
+    },
+    {
+      "section": "skills_2",
+      "type": "lesson",
+      "title": "Nghe và viết: một hành tinh tưởng tượng",
+      "title_en": "An imaginary planet and its creatures",
+      "phrases": [
+        ["an imaginary planet", "một hành tinh tưởng tượng"],
+        ["appearance", "ngoại hình"],
+        ["behaviour", "cách cư xử"],
+        ["lifestyle", "lối sống"],
+        ["thick skin", "lớp da dày"],
+        ["at very high speeds", "với tốc độ rất cao"]
+      ],
+      "trans": [
+        "Chúng có lớp da dày để chịu lạnh.",
+        "Chúng di chuyển với tốc độ rất cao."
+      ],
+      "trans_ans": [
+        "They have thick skin to protect them from the cold.",
+        "They travel at very high speeds."
+      ],
+      "write": "Viết đoạn văn tả những sinh vật tưởng tượng sống trên một hành tinh khác: tên, nơi sống, ngoại hình, cách cư xử, lối sống. Điền tên hành tinh và tên sinh vật vào chỗ ___. Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+      "write_frame": {
+        "open": "Creatures living on Planet ___ are called ___. They",
+        "close": "I would love to meet them one day!"
+      },
+      "speak": "Nói 30 giây: Nếu người ngoài hành tinh đến thăm Trái Đất, bạn sẽ dẫn họ đi đâu đầu tiên? Vì sao?",
+      "transcript": "Hello, everyone. Today I'd like to tell you about an imaginary planet called Frost. It's in the Andromeda Galaxy, and it's twice the size of Earth. Frost is very cold all year round. The creatures living there are called Frostians. They have a small head, four eyes, three legs and two long arms. They have thick skin to protect them from the cold. Frostians are very friendly and peaceful. They only get angry when someone damages their ice forests. They eat special blue plants and drink water from under the ice. They travel on ice boards at very high speeds.",
+      "questions": [
+        "Hành tinh Frost ở đâu, to bằng bao nhiêu, khí hậu thế nào?",
+        "Người Frostian trông như thế nào? Vì sao họ có da dày?",
+        "Người Frostian cư xử ra sao, ăn uống và di chuyển thế nào?"
+      ],
+      "listen_ans": [
+        "Ở thiên hà Andromeda, to gấp đôi Trái Đất; rất lạnh quanh năm.",
+        "Đầu nhỏ, 4 mắt, 3 chân, 2 cánh tay dài; da dày để chịu lạnh.",
+        "Rất thân thiện, hoà bình, chỉ nổi giận khi ai đó phá rừng băng của họ; ăn một loại cây xanh lam đặc biệt, uống nước dưới lớp băng; di chuyển trên ván băng với tốc độ rất cao."
+      ]
+    },
+    {
+      "section": "looking_back",
+      "type": "lookingback",
+      "title": "Ôn tập Unit 12",
+      "exercises": [
+        { "q": "We use a ___ to see the stars and planets clearly.", "options": ["telescope", "rocket", "crater"], "ans": "telescope" },
+        { "q": "The ___ of the Earth makes things fall to the ground.", "options": ["gravity", "atmosphere", "galaxy"], "ans": "gravity" },
+        { "q": "Scientists are looking for a ___ planet where humans can live.", "options": ["habitable", "imaginary", "stormy"], "ans": "habitable" },
+        { "q": "\"What are you doing now?\" she asked. → She asked me what I ___ then.", "options": ["was doing", "am doing", "did"], "ans": "was doing" },
+        { "q": "\"Do you like science fiction?\" he asked. → He asked ___ I liked science fiction.", "options": ["if", "what", "that"], "ans": "if" },
+        { "q": "\"Why can't humans live on Mars?\" → Mai wondered why humans ___ live on Mars.", "options": ["couldn't", "can't", "don't"], "ans": "couldn't" }
+      ]
+    },
+    {
+      "section": "project",
+      "type": "project",
+      "title": "Dự án: hành tinh yêu thích của chúng em",
+      "intro": "Làm theo nhóm: chọn một hành tinh trong hệ Mặt Trời mà nhóm thích, tìm thông tin, thiết kế poster rồi trình bày trước lớp.",
+      "steps": [
+        "Tìm thông tin về hành tinh: tên và ý nghĩa của tên, kích thước, bầu khí quyển (dày hay mỏng), nhiệt độ trung bình, nóng nhất và lạnh nhất bao nhiêu.",
+        "Ghi lại hình dáng bên ngoài và một điều đặc biệt về hành tinh đó.",
+        "Làm poster có hình ảnh, mỗi mục viết 1–2 câu tiếng Anh.",
+        "Thuyết trình 1–2 phút, ví dụ: Our favourite planet is… Its name means… It is about… times bigger than Earth. Something special about it is…"
+      ],
+      "can_do": [
+        "use the words related to the topic Life on other planets",
+        "use intonation for making lists correctly",
+        "use reported speech for questions",
+        "express uncertainty",
+        "read about the possibility of life on other planets",
+        "talk about the conditions needed for planets to support human life",
+        "listen about an imaginary planet and its creatures",
+        "write a paragraph to describe imaginary creatures living on another planet"
+      ]
+    }
+  ]
+}

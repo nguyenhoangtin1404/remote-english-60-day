@@ -62,3 +62,16 @@ test('audio/tts-jobs.json đã cập nhật theo nội dung (chạy: npm run tts
   const saved = JSON.parse(fs.readFileSync(path.join(root, 'audio/tts-jobs.json'), 'utf8'));
   assert.deepStrictEqual(saved, jobs(root));
 });
+
+test('nội dung thật: nhãn "X:" đầu dòng transcript là người nói (tên quen hoặc vai), không phải tiêu đề bị TTS bỏ qua', () => {
+  const { genderOf } = require('../scripts/tts-jobs');
+  const ROLES = ['Host', 'Reporter', 'Club leader', 'MC'];
+  const dir = path.join(__dirname, '..', 'content'), bad = [];
+  fs.readdirSync(dir).filter((f) => f !== 'units.json').forEach((f) => {
+    JSON.parse(fs.readFileSync(path.join(dir, f))).days.forEach((d) => String(d.transcript || '').split('\n').forEach((l) => {
+      const m = /^([A-Z][^:]{0,40}):\s+/.exec(l.trim());
+      if (m && !ROLES.includes(m[1]) && !genderOf(m[1])) bad.push(f + ' ' + d.section + ': ' + m[1]);
+    }));
+  });
+  assert.deepStrictEqual(bad, []);
+});

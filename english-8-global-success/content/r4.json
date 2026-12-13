@@ -1,0 +1,40 @@
+{
+  "days": [
+    {
+      "section": "review_language",
+      "type": "review",
+      "title": "Ôn tập Unit 10–12: phát âm, từ vựng, ngữ pháp",
+      "exercises": [
+        { "q": "Trọng âm: chọn từ có trọng âm KHÁC các từ còn lại.", "options": ["Chinese", "employee", "conference"], "ans": "conference" },
+        { "q": "Trọng âm câu: trong câu \"What did he invent?\", từ nào thường KHÔNG được nhấn?", "options": ["what", "he", "invent"], "ans": "he" },
+        { "q": "Ngữ điệu liệt kê: trong câu \"We have a TV, a fridge, and four chairs.\", giọng xuống ở từ nào?", "options": ["TV", "fridge", "chairs"], "ans": "chairs" },
+        { "q": "A(n) ___ is a small digital image used to express emotions in messages.", "options": ["emoji", "crater", "telescope"], "ans": "emoji" },
+        { "q": "Scientists have carried out many ___ to find a cure for the disease.", "options": ["experiments", "galaxies", "emojis"], "ans": "experiments" },
+        { "q": "Translation machines will help people overcome the language ___.", "options": ["barrier", "connection", "recognition"], "ans": "barrier" },
+        { "q": "These contact lenses are ___; they aren't yours.", "options": ["mine", "my", "me"], "ans": "mine" },
+        { "q": "You should be at school ___ 7 a.m., so hurry up.", "options": ["by", "for", "in"], "ans": "by" },
+        { "q": "\"I'm reading a book about robots now,\" she told me. → She told me that she ___ a book about robots then.", "options": ["was reading", "is reading", "read"], "ans": "was reading" },
+        { "q": "\"What planet do you want to visit?\" my friend asked me. → My friend asked me what planet I ___ to visit.", "options": ["wanted", "want", "do you want"], "ans": "wanted" }
+      ]
+    },
+    {
+      "section": "review_skills",
+      "type": "review",
+      "title": "Ôn tập Unit 10–12: đọc, nghe, viết, nói",
+      "reading": "A. NEW CODING CLUB MEMBERS WANTED\nDo you want to make your own apps and games? Our new coding club needs members aged 12 to 14. You don't need any experience, but you must be creative and hard-working. The club meets every Saturday morning in the school computer room. To join, email coding@school.edu.vn before 30 March.\nB. SPACE DRAWING CONTEST\nOur school is holding a drawing contest called Life on Other Planets. Students should draw an imaginary planet and the creatures living on it, then write a short description in English. Please give your drawing to your English teacher no later than 15 April. The best drawings will be shown in the school library.\nC. TALK: STAYING SAFE ONLINE\nDo you chat with friends on social networks? Come and learn how to protect your private information from an IT expert.\nTime: 3 p.m., 10 April. Place: School hall.",
+      "transcript": "Hi, I'm Duc. Today I'd like to tell you about life on the International Space Station. The station goes around the Earth about every ninety minutes, so astronauts see about sixteen sunrises every day! There is almost no gravity on the station, so everything floats. Astronauts sleep in sleeping bags fixed to the wall. Their food comes in special packets, and they drink water that is cleaned and used again and again. To keep their bodies strong, they must exercise for about two hours a day. In their free time, they look out of the window at the Earth, take photos and make video calls to their families.",
+      "questions": [
+        "(Đọc) Một bạn 13 tuổi chưa từng học lập trình có tham gia câu lạc bộ lập trình được không? Câu lạc bộ họp khi nào, đăng ký thế nào?",
+        "(Đọc) Cuộc thi vẽ yêu cầu gì, nộp bài cho ai, trước ngày nào? Buổi nói chuyện C về chủ đề gì, ở đâu, lúc nào?",
+        "(Nghe) Vì sao các phi hành gia thấy khoảng 16 lần mặt trời mọc mỗi ngày? Họ ngủ, ăn uống, tập thể dục và thư giãn thế nào?"
+      ],
+      "listen_ans": [
+        "Được: câu lạc bộ dành cho học sinh 12–14 tuổi, không cần kinh nghiệm, chỉ cần sáng tạo và chăm chỉ; họp sáng thứ Bảy ở phòng máy tính; gửi email trước 30 tháng 3.",
+        "Vẽ một hành tinh tưởng tượng và các sinh vật sống trên đó, viết mô tả ngắn bằng tiếng Anh; nộp cho giáo viên tiếng Anh trước 15 tháng 4. Buổi C: cách bảo vệ thông tin cá nhân khi trò chuyện trên mạng xã hội, ở hội trường trường, 3 giờ chiều 10 tháng 4.",
+        "Trạm bay quanh Trái Đất khoảng 90 phút một vòng; ngủ trong túi ngủ gắn vào tường, ăn đồ ăn đóng gói đặc biệt, uống nước được lọc và dùng lại nhiều lần, tập thể dục khoảng 2 tiếng mỗi ngày; lúc rảnh ngắm Trái Đất qua cửa sổ, chụp ảnh, gọi video cho gia đình."
+      ],
+      "write": "Viết đoạn văn 80–100 từ về phương tiện giao tiếp yêu thích của bạn. Gợi ý: Đó là gì? Bạn dùng nó bao lâu một lần? Nó có lợi ích gì? Bạn nghĩ tương lai bạn có còn dùng nó không? Có thể bắt đầu: My favourite means of communication is…",
+      "speak": "Nói 45–60 giây về một thiết bị hoặc ứng dụng bạn dùng để học: nó là gì, bạn dùng bao lâu một lần, nó có lợi ích gì, dùng nó có gặp vấn đề gì không."
+    }
+  ]
+}

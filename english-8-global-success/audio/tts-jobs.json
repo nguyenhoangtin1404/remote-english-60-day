@@ -2105,11 +2105,21 @@
   "parts": [
    {
     "voice": "f",
+    "text": "Bat Trang Village.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
     "text": "Come to Bat Trang, an old pottery village about fifteen kilometres from the centre of Ha Noi. You can get there by bus, by motorbike, or even by boat along the Red River. Visitors can walk around the pottery market and watch the locals make bowls and vases. You can also make your own pot and take it home!",
     "pause": 600
    },
    {
-    "voice": "m",
+    "voice": "f",
+    "text": "Giethoorn Village.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
     "text": "Giethoorn is a quiet village in the Netherlands. The old part has no roads, so people travel by boat along its canals. Visitors love its old farmhouses, green gardens and small wooden bridges. You can rent a small boat and explore the village yourself.",
     "pause": 600
    }
@@ -2121,11 +2131,21 @@
   "parts": [
    {
     "voice": "f",
+    "text": "Bat Trang Village.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
     "text": "Come to Bat Trang, an old pottery village about fifteen kilometres from the centre of Ha Noi. You can get there by bus, by motorbike, or even by boat along the Red River. Visitors can walk around the pottery market and watch the locals make bowls and vases. You can also make your own pot and take it home!",
     "pause": 600
    },
    {
-    "voice": "m",
+    "voice": "f",
+    "text": "Giethoorn Village.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
     "text": "Giethoorn is a quiet village in the Netherlands. The old part has no roads, so people travel by boat along its canals. Visitors love its old farmhouses, green gardens and small wooden bridges. You can rent a small boat and explore the village yourself.",
     "pause": 600
    }
@@ -12391,6 +12411,4088 @@
    {
     "voice": "f",
     "text": "Hi, I'm Mai. Last summer I went to the beach with my family, and I was shocked by all the plastic rubbish on the sand. Plastic pollution is a serious problem in our seas. Every year, millions of tonnes of plastic go into the ocean. Some of it comes from people who throw bottles and bags on beaches. Some comes from rivers. Sea animals, like turtles, often think plastic bags are food, so they eat them and die. Plastic also breaks into tiny pieces, and fish eat them. Then we eat the fish! To help, we can use fewer single-use products and pick up rubbish when we visit the beach.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u10-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Amy, our video conference with the school in Singapore starts in ten minutes. Are you ready?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Not really. I've never joined a video conference before.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Don't worry. It's a piece of cake. Just sit in front of the laptop and click this blue button.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "OK. But I can only see the top of my head on the screen!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Let me adjust the webcam. Use this button to move it down. There, that's better.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Thanks. The text on the screen is too small, though.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Click here to zoom in.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Great. Is our Internet connection fast enough?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, the school has a high-speed connection. We'll be fine.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u10-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Amy, our video conference with the school in Singapore starts in ten minutes. Are you ready?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Not really. I've never joined a video conference before.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Don't worry. It's a piece of cake. Just sit in front of the laptop and click this blue button.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "OK. But I can only see the top of my head on the screen!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Let me adjust the webcam. Use this button to move it down. There, that's better.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Thanks. The text on the screen is too small, though.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Click here to zoom in.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Great. Is our Internet connection fast enough?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, the school has a high-speed connection. We'll be fine.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u10-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "video conference",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "make a video call",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "webcam",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "a high-speed Internet connection",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "zoom in",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "It's a piece of cake.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u10-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "video conference",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "video conference",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "make a video call",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "make a video call",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "webcam",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "webcam",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a high-speed Internet connection",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a high-speed Internet connection",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "zoom in",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "zoom in",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It's a piece of cake.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It's a piece of cake.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "video conference",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "make a video call",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "webcam",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a high-speed Internet connection",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "zoom in",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "It's a piece of cake.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u10-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi, I'm Mai. My family uses many ways to keep in touch. My grandma doesn't like typing, so she always sends voice messages. My dad uses a social network to talk to his old classmates. Every Sunday evening, we make a group call with my uncle in Japan and my aunt in Australia. Everyone can see and talk to each other in real time. My little brother loves adding funny emojis to his text messages. My uncle says that in the future, people will use holography to attend meetings as 3D images. He also says translation machines will help people overcome the language barrier.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u10-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi, I'm Mai. My family uses many ways to keep in touch. My grandma doesn't like typing, so she always sends voice messages. My dad uses a social network to talk to his old classmates. Every Sunday evening, we make a group call with my uncle in Japan and my aunt in Australia. Everyone can see and talk to each other in real time. My little brother loves adding funny emojis to his text messages. My uncle says that in the future, people will use holography to attend meetings as 3D images. He also says translation machines will help people overcome the language barrier.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u10-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "send a voice message",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "social network",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "emoji",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "group call",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "holography",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "the language barrier",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u10-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "send a voice message",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "send a voice message",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "social network",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "social network",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "emoji",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "emoji",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "group call",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "group call",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "holography",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "holography",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the language barrier",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the language barrier",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "send a voice message",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "social network",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "emoji",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "group call",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "holography",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "the language barrier",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u10-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Lucy, is this tablet yours? I found it in the computer room.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "No, it isn't mine. Mine is in my bag. I think it's Hoa's. She sat in front of me this morning.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "OK, I'll give it to her. By the way, when is our video conference with the club in Japan?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "It's on Thursday at 3 p.m. It'll last for one hour.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Where will we have it?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "In the meeting room on the second floor, opposite the library.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Do we need to prepare anything?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, we must send our slides to the teacher by Wednesday.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u10-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Lucy, is this tablet yours? I found it in the computer room.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "No, it isn't mine. Mine is in my bag. I think it's Hoa's. She sat in front of me this morning.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "OK, I'll give it to her. By the way, when is our video conference with the club in Japan?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "It's on Thursday at 3 p.m. It'll last for one hour.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Where will we have it?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "In the meeting room on the second floor, opposite the library.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Do we need to prepare anything?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, we must send our slides to the teacher by Wednesday.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u10-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "The meeting starts at 9 a.m. on Monday.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Robots will replace shop assistants in ten years.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "We talked on the phone for an hour.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Please be here by 8 o'clock.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "The library is opposite the lab.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "This tablet is mine, not yours.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u10-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "The meeting starts at 9 a.m. on Monday.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The meeting starts at 9 a.m. on Monday.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Robots will replace shop assistants in ten years.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Robots will replace shop assistants in ten years.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "We talked on the phone for an hour.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "We talked on the phone for an hour.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Please be here by 8 o'clock.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Please be here by 8 o'clock.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The library is opposite the lab.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The library is opposite the lab.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "This tablet is mine, not yours.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "This tablet is mine, not yours.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "The meeting starts at 9 a.m. on Monday.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Robots will replace shop assistants in ten years.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "We talked on the phone for an hour.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Please be here by 8 o'clock.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "The library is opposite the lab.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "This tablet is mine, not yours.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u10-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hello, everyone. Today I'd like to share my prediction about two ways of communication in the future. The first is automatic translation. In about ten years, social networks will translate comments and private messages into all languages instantly. Users will be able to talk to people from any country, so the language barrier will disappear. The second is the chatbot. In ten years, most online shops will use chatbots. A chatbot can reply to customers at any time of the day, in many languages. This will help sellers save time and sell more products to customers from other countries. Thank you for listening.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u10-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hello, everyone. Today I'd like to share my prediction about two ways of communication in the future. The first is automatic translation. In about ten years, social networks will translate comments and private messages into all languages instantly. Users will be able to talk to people from any country, so the language barrier will disappear. The second is the chatbot. In ten years, most online shops will use chatbots. A chatbot can reply to customers at any time of the day, in many languages. This will help sellers save time and sell more products to customers from other countries. Thank you for listening.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u10-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Sorry for interrupting, but I have a question.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Excuse me, can I say something?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Hold on. Can you repeat that, please?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Sorry to interrupt, but we're late.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "automatic translation",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "chatbot",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u10-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Sorry for interrupting, but I have a question.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sorry for interrupting, but I have a question.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Excuse me, can I say something?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Excuse me, can I say something?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Hold on. Can you repeat that, please?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Hold on. Can you repeat that, please?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sorry to interrupt, but we're late.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sorry to interrupt, but we're late.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "automatic translation",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "automatic translation",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "chatbot",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "chatbot",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Sorry for interrupting, but I have a question.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Excuse me, can I say something?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hold on. Can you repeat that, please?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Sorry to interrupt, but we're late.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "automatic translation",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "chatbot",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u10-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Our school magazine asked Duc, a member of the Technology Club, how people will communicate in the future.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Duc, how do you keep in contact with your friends now?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I usually text them or make video calls. I also see them in person at school.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "How will people communicate in 2050?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I think we'll use holographic calls. A small device will send a 3D image of you to your friend's room. You'll feel as if your friends are really sitting next to you.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Sounds amazing! What are the advantages?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Families who live far apart will feel closer. Doctors and teachers can also work with people in distant places.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Will there be any problems?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes. At first, the devices will be too expensive for many families. Also, bad people might take advantage of fake 3D images to trick others.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u10-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Our school magazine asked Duc, a member of the Technology Club, how people will communicate in the future.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Duc, how do you keep in contact with your friends now?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I usually text them or make video calls. I also see them in person at school.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "How will people communicate in 2050?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I think we'll use holographic calls. A small device will send a 3D image of you to your friend's room. You'll feel as if your friends are really sitting next to you.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Sounds amazing! What are the advantages?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Families who live far apart will feel closer. Doctors and teachers can also work with people in distant places.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Will there be any problems?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes. At first, the devices will be too expensive for many families. Also, bad people might take advantage of fake 3D images to trick others.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u10-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "keep in contact",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "in person",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "a 3D image",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "take advantage of",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "be too expensive for",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "feel as if",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u10-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "keep in contact",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "keep in contact",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "in person",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "in person",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a 3D image",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a 3D image",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "take advantage of",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "take advantage of",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be too expensive for",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be too expensive for",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "feel as if",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "feel as if",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "keep in contact",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "in person",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a 3D image",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "take advantage of",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be too expensive for",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "feel as if",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u10-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good morning, everyone. This is Nam from class 8B with some information about today's exhibition, Communication: Past, Present and Future. Please be in the Main Hall by 8:30 a.m. for the opening ceremony. Then, at 9:15, we'll visit the History section on the first floor. There you'll see many old telephones and letters from a hundred years ago. At 10 a.m., we'll go to the Modern Time section in the Tech Room. You can try the newest smartphones and smartwatches there. Finally, at 11:30, there will be an animated film about translation devices in the Cinema Room. Enjoy the exhibition!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u10-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good morning, everyone. This is Nam from class 8B with some information about today's exhibition, Communication: Past, Present and Future. Please be in the Main Hall by 8:30 a.m. for the opening ceremony. Then, at 9:15, we'll visit the History section on the first floor. There you'll see many old telephones and letters from a hundred years ago. At 10 a.m., we'll go to the Modern Time section in the Tech Room. You can try the newest smartphones and smartwatches there. Finally, at 11:30, there will be an animated film about translation devices in the Cinema Room. Enjoy the exhibition!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u10-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "exhibition",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "opening ceremony",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "main hall",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "smart devices",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "in real time",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "transmit live images",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u10-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "exhibition",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "exhibition",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "opening ceremony",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "opening ceremony",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "main hall",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "main hall",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "smart devices",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "smart devices",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "in real time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "in real time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "transmit live images",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "transmit live images",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "exhibition",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "opening ceremony",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "main hall",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "smart devices",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "in real time",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u10-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "transmit live images",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u11-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Emma, did you enjoy the online lesson this morning?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Not much. I prefer face-to-face classes. I like to interact with my classmates and my teacher.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "But we could still work together in breakout rooms.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That's true. But my Internet connection was slow, and my eyes got tired after two hours.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Then I've got great news for you. My cousin read that 3D contact lenses will be available soon. You can read texts on them without a computer screen.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Really? That's cool.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "And there's more. Some schools are testing robot teachers. They can mark our work and give us feedback.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Wow! But I still want a real teacher.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u11-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Emma, did you enjoy the online lesson this morning?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Not much. I prefer face-to-face classes. I like to interact with my classmates and my teacher.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "But we could still work together in breakout rooms.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That's true. But my Internet connection was slow, and my eyes got tired after two hours.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Then I've got great news for you. My cousin read that 3D contact lenses will be available soon. You can read texts on them without a computer screen.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Really? That's cool.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "And there's more. Some schools are testing robot teachers. They can mark our work and give us feedback.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Wow! But I still want a real teacher.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u11-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "face-to-face classes",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "interact with classmates",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "breakout rooms",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "3D contact lenses",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "robot teacher",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "mark our work and give feedback",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u11-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "face-to-face classes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "face-to-face classes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "interact with classmates",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "interact with classmates",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "breakout rooms",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "breakout rooms",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "3D contact lenses",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "3D contact lenses",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "robot teacher",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "robot teacher",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "mark our work and give feedback",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "mark our work and give feedback",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "face-to-face classes",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "interact with classmates",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "breakout rooms",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "3D contact lenses",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "robot teacher",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "mark our work and give feedback",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u11-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Welcome to our science podcast. Today, let's talk about inventions and discoveries. Inventors create things that did not exist before. For example, Thomas Edison invented a long-lasting light bulb in 1879. Scientists also discover things that already exist in nature. Marie Curie and Pierre Curie discovered radium after carrying out many experiments. Today, new technologies are changing our lives. Many phones have a fingerprint scanner or use face recognition to unlock. Some schools test eye-tracking glasses to see if students are following the lesson. And thanks to video conferencing, scientists in different countries can work together every day.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u11-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Welcome to our science podcast. Today, let's talk about inventions and discoveries. Inventors create things that did not exist before. For example, Thomas Edison invented a long-lasting light bulb in 1879. Scientists also discover things that already exist in nature. Marie Curie and Pierre Curie discovered radium after carrying out many experiments. Today, new technologies are changing our lives. Many phones have a fingerprint scanner or use face recognition to unlock. Some schools test eye-tracking glasses to see if students are following the lesson. And thanks to video conferencing, scientists in different countries can work together every day.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u11-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "invent",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "discover",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "carry out experiments",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "fingerprint scanner",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "face recognition",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "eye-tracking",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u11-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "invent",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "invent",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "discover",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "discover",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "carry out experiments",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "carry out experiments",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "fingerprint scanner",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "fingerprint scanner",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "face recognition",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "face recognition",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "eye-tracking",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "eye-tracking",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "invent",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "discover",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "carry out experiments",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "fingerprint scanner",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "face recognition",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "eye-tracking",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u11-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Duy, you missed the science club meeting yesterday. Do you want to know what happened?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, please!",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Well, Mr Long said that our school was going to open a new robotics lab next month.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Wow! What else did he say?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "He said that a company would give us five robots. And he said they were looking for students to join a robot competition.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Did anyone say anything about the science fair?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes. Linh said that her group was building a smart rubbish bin. She said it could sort plastic and paper by itself.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "That's amazing. I'll go to the next meeting!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u11-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Duy, you missed the science club meeting yesterday. Do you want to know what happened?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, please!",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Well, Mr Long said that our school was going to open a new robotics lab next month.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Wow! What else did he say?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "He said that a company would give us five robots. And he said they were looking for students to join a robot competition.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Did anyone say anything about the science fair?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes. Linh said that her group was building a smart rubbish bin. She said it could sort plastic and paper by itself.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "That's amazing. I'll go to the next meeting!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u11-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "She said that she loved science.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "He said he was using a new app.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "My uncle said robots would teach us.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Tom said they were going to build a lab.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Mai said she didn't have a laptop.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "The teacher said there were no classes the next day.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u11-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "She said that she loved science.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "She said that she loved science.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "He said he was using a new app.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "He said he was using a new app.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "My uncle said robots would teach us.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "My uncle said robots would teach us.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Tom said they were going to build a lab.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Tom said they were going to build a lab.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Mai said she didn't have a laptop.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Mai said she didn't have a laptop.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The teacher said there were no classes the next day.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The teacher said there were no classes the next day.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "She said that she loved science.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "He said he was using a new app.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My uncle said robots would teach us.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Tom said they were going to build a lab.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Mai said she didn't have a laptop.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "The teacher said there were no classes the next day.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u11-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Our school uses an online learning platform. My teacher posts videos and exercises there. It's quite convenient, and I can study at my own speed. But sometimes the Internet connection is weak.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We have online classes when the weather is bad. I don't like them much because my eyes get tired and I can't concentrate well. But they help me become more independent.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "We use video conferencing to discuss and share ideas. We work in breakout rooms. It saves time because we don't have to travel. However, some students in my class don't have computers at home.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u11-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Our school uses an online learning platform. My teacher posts videos and exercises there. It's quite convenient, and I can study at my own speed. But sometimes the Internet connection is weak.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We have online classes when the weather is bad. I don't like them much because my eyes get tired and I can't concentrate well. But they help me become more independent.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "We use video conferencing to discuss and share ideas. We work in breakout rooms. It saves time because we don't have to travel. However, some students in my class don't have computers at home.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u11-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Great news for us!",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Guess what? I won first prize.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Congratulations!",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "That's fantastic!",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Well done!",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "become more independent",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u11-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Great news for us!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Great news for us!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Guess what? I won first prize.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Guess what? I won first prize.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Congratulations!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Congratulations!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "That's fantastic!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "That's fantastic!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Well done!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Well done!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "become more independent",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "become more independent",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Great news for us!",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Guess what? I won first prize.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Congratulations!",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "That's fantastic!",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Well done!",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "become more independent",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u11-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "SMARTGATE. Say goodbye to calling the register!",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "SmartGate uses face recognition to identify students as they walk through the school gate. It checks attendance in just two seconds and sends the list to teachers immediately. Parents get a message when their child arrives at school. SmartGate can also be used in libraries, so students can borrow books without a library card. Save time and keep your school safe!",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "EYELEARN GLASSES. Learning made effortless!",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Are your students really following the lesson? EyeLearn glasses use eye-tracking technology to find out. When a student looks confused or stops paying attention, the glasses tell the teacher. They also show short notes and pictures in front of the student's eyes to explain difficult words. After each lesson, EyeLearn reports every student's results to the teacher. Visit our website for a free one-month trial.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u11-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "SMARTGATE. Say goodbye to calling the register!",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "SmartGate uses face recognition to identify students as they walk through the school gate. It checks attendance in just two seconds and sends the list to teachers immediately. Parents get a message when their child arrives at school. SmartGate can also be used in libraries, so students can borrow books without a library card. Save time and keep your school safe!",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "EYELEARN GLASSES. Learning made effortless!",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Are your students really following the lesson? EyeLearn glasses use eye-tracking technology to find out. When a student looks confused or stops paying attention, the glasses tell the teacher. They also show short notes and pictures in front of the student's eyes to explain difficult words. After each lesson, EyeLearn reports every student's results to the teacher. Visit our website for a free one-month trial.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u11-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "check attendance",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "identify students",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "save time",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "follow the lesson",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "report results to teachers",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "effortless",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u11-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "check attendance",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "check attendance",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "identify students",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "identify students",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "save time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "save time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "follow the lesson",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "follow the lesson",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "report results to teachers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "report results to teachers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "effortless",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "effortless",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "check attendance",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "identify students",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "save time",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "follow the lesson",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "report results to teachers",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "effortless",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u11-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Today I'm at Sunrise Primary School, where a robot called Ivy teaches English. Ms Hoa, what can Ivy do?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Ivy can speak twelve languages. She teaches vocabulary and pronunciation, and students can practise speaking with her in real time.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Do students like her?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, very much. She never gets tired when she repeats words, and she can even dance and sing.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "So will robots replace teachers?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I don't think so. Ivy can't teach students how to behave, and she can't have emotional connections with them. She also can't solve problems between students. Real teachers are still very important.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u11-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Today I'm at Sunrise Primary School, where a robot called Ivy teaches English. Ms Hoa, what can Ivy do?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Ivy can speak twelve languages. She teaches vocabulary and pronunciation, and students can practise speaking with her in real time.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Do students like her?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, very much. She never gets tired when she repeats words, and she can even dance and sing.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "So will robots replace teachers?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I don't think so. Ivy can't teach students how to behave, and she can't have emotional connections with them. She also can't solve problems between students. Real teachers are still very important.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u11-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "replace teachers",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "speak many languages",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "in real time",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "have emotional connections",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "never get tired",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "teach students how to behave",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u11-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "replace teachers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "replace teachers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "speak many languages",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "speak many languages",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "in real time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "in real time",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "have emotional connections",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "have emotional connections",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "never get tired",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "never get tired",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "teach students how to behave",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "teach students how to behave",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "replace teachers",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "speak many languages",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "in real time",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "have emotional connections",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "never get tired",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u11-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "teach students how to behave",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u12-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Lucy, what film did you watch last night?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Star Friends. It's a science fiction film.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What's it about?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "It's about three aliens from a planet called Zora. Their spaceship breaks down, so they have to land in a small village on Earth.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Are they dangerous creatures?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "No, they're friendly. A girl called Ana finds them and helps them repair their spaceship.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What happens next?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Their commander orders them to bring Earth's water back to Zora. But the aliens refuse, because they don't want to hurt their new friend.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Sounds exciting! It makes me think about the possibility of life on other planets.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u12-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Lucy, what film did you watch last night?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Star Friends. It's a science fiction film.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What's it about?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "It's about three aliens from a planet called Zora. Their spaceship breaks down, so they have to land in a small village on Earth.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Are they dangerous creatures?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "No, they're friendly. A girl called Ana finds them and helps them repair their spaceship.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What happens next?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Their commander orders them to bring Earth's water back to Zora. But the aliens refuse, because they don't want to hurt their new friend.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Sounds exciting! It makes me think about the possibility of life on other planets.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u12-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "science fiction",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "alien",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "creature",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "spaceship",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "commander",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "the possibility of life on other planets",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u12-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "science fiction",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "science fiction",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "alien",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "alien",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "creature",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "creature",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "spaceship",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "spaceship",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "commander",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "commander",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the possibility of life on other planets",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the possibility of life on other planets",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "science fiction",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "alien",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "creature",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "spaceship",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "commander",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "the possibility of life on other planets",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u12-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Tuan. Last weekend I visited the planetarium with my class. First, we learnt about our solar system. There are eight planets that go around the sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. The guide taught us a funny sentence to remember them: My Very Excellent Mother Just Served Us Noodles. Then we looked at the moon through a big telescope. I could see many craters on its surface. Our solar system is only a small part of the Milky Way galaxy. At the end, we watched a short film about a rocket going to Mars. It was amazing!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u12-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Tuan. Last weekend I visited the planetarium with my class. First, we learnt about our solar system. There are eight planets that go around the sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. The guide taught us a funny sentence to remember them: My Very Excellent Mother Just Served Us Noodles. Then we looked at the moon through a big telescope. I could see many craters on its surface. Our solar system is only a small part of the Milky Way galaxy. At the end, we watched a short film about a rocket going to Mars. It was amazing!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u12-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "solar system",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "galaxy",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "telescope",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "rocket",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "crater",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "UFO",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u12-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "solar system",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "solar system",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "galaxy",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "galaxy",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "telescope",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "telescope",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "rocket",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "rocket",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "crater",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "crater",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "UFO",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "UFO",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "solar system",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "galaxy",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "telescope",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "rocket",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "crater",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "UFO",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u12-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Mai, what did the reporter ask you at the space exhibition yesterday?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Oh, she asked me lots of questions! First, she asked me what my favourite planet was.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What did you say?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I said it was Saturn. Then she wanted to know why I liked it. I told her I loved its beautiful rings.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Did she ask anything else?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes. She asked if I wanted to travel into space one day. And she wondered whether I believed in aliens.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "And do you?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I'm not sure! Finally, she asked me which part of the exhibition I enjoyed most. I said the rocket model.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u12-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Mai, what did the reporter ask you at the space exhibition yesterday?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Oh, she asked me lots of questions! First, she asked me what my favourite planet was.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What did you say?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I said it was Saturn. Then she wanted to know why I liked it. I told her I loved its beautiful rings.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Did she ask anything else?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes. She asked if I wanted to travel into space one day. And she wondered whether I believed in aliens.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "And do you?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I'm not sure! Finally, she asked me which part of the exhibition I enjoyed most. I said the rocket model.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u12-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "She asked me what I was doing then.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "He asked if I liked science fiction.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I wondered whether aliens existed.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "They wanted to know when the rocket would leave.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "My brother asked me how many moons Mars had.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "The teacher asked where we could find the information.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u12-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "She asked me what I was doing then.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "She asked me what I was doing then.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "He asked if I liked science fiction.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "He asked if I liked science fiction.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I wondered whether aliens existed.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I wondered whether aliens existed.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "They wanted to know when the rocket would leave.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "They wanted to know when the rocket would leave.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "My brother asked me how many moons Mars had.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "My brother asked me how many moons Mars had.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The teacher asked where we could find the information.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The teacher asked where we could find the information.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "She asked me what I was doing then.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "He asked if I liked science fiction.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I wondered whether aliens existed.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "They wanted to know when the rocket would leave.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My brother asked me how many moons Mars had.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "The teacher asked where we could find the information.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u12-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Welcome to Space Corner. Today, let's meet three planets in our solar system. Mercury is the smallest planet and the closest to the sun. It has no moon, and a year there lasts only eighty-eight days. Venus is nearly as big as Earth, but it's the hottest planet because thick clouds keep the heat in. It has no moon either. Venus is often very bright in the early morning, so people call it the morning star. Jupiter is the largest and stormiest planet. Its Great Red Spot is a huge storm, bigger than Earth. Jupiter also has more than ninety moons.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u12-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Welcome to Space Corner. Today, let's meet three planets in our solar system. Mercury is the smallest planet and the closest to the sun. It has no moon, and a year there lasts only eighty-eight days. Venus is nearly as big as Earth, but it's the hottest planet because thick clouds keep the heat in. It has no moon either. Venus is often very bright in the early morning, so people call it the morning star. Jupiter is the largest and stormiest planet. Its Great Red Spot is a huge storm, bigger than Earth. Jupiter also has more than ninety moons.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u12-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'm not sure about it.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I doubt it.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Maybe, but I'm not certain.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "It's hard to say.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "the hottest planet",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "the morning star",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u12-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'm not sure about it.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'm not sure about it.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I doubt it.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I doubt it.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Maybe, but I'm not certain.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Maybe, but I'm not certain.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It's hard to say.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It's hard to say.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the hottest planet",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the hottest planet",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the morning star",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the morning star",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'm not sure about it.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I doubt it.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Maybe, but I'm not certain.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "It's hard to say.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "the hottest planet",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "the morning star",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u12-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Is there life on other planets? Scientists believe that a planet must meet three main conditions to support life.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "First, it needs liquid water. This means the temperature must not be too hot or too cold. Second, it needs an atmosphere with the right gases. The atmosphere protects living things from the sun's dangerous rays. Third, the planet must have enough gravity to hold its atmosphere. If a planet is too small, its gravity is too weak, and the air escapes into space.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Mars is the most promising planet in our solar system. Scientists have found traces of water there, and a day on Mars lasts about twenty-four and a half hours, almost the same as on Earth. However, humans cannot live there yet. Its atmosphere is very thin, the air has almost no oxygen, and the average temperature is about minus sixty degrees Celsius.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u12-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Is there life on other planets? Scientists believe that a planet must meet three main conditions to support life.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "First, it needs liquid water. This means the temperature must not be too hot or too cold. Second, it needs an atmosphere with the right gases. The atmosphere protects living things from the sun's dangerous rays. Third, the planet must have enough gravity to hold its atmosphere. If a planet is too small, its gravity is too weak, and the air escapes into space.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Mars is the most promising planet in our solar system. Scientists have found traces of water there, and a day on Mars lasts about twenty-four and a half hours, almost the same as on Earth. However, humans cannot live there yet. Its atmosphere is very thin, the air has almost no oxygen, and the average temperature is about minus sixty degrees Celsius.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u12-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "support life",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "liquid water",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "atmosphere",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "gravity",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "habitable",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "traces of water",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u12-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "support life",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "support life",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "liquid water",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "liquid water",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "atmosphere",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "atmosphere",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "gravity",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "gravity",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "habitable",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "habitable",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "traces of water",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "traces of water",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "support life",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "liquid water",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "atmosphere",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "gravity",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "habitable",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "traces of water",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u12-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hello, everyone. Today I'd like to tell you about an imaginary planet called Frost. It's in the Andromeda Galaxy, and it's twice the size of Earth. Frost is very cold all year round. The creatures living there are called Frostians. They have a small head, four eyes, three legs and two long arms. They have thick skin to protect them from the cold. Frostians are very friendly and peaceful. They only get angry when someone damages their ice forests. They eat special blue plants and drink water from under the ice. They travel on ice boards at very high speeds.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u12-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hello, everyone. Today I'd like to tell you about an imaginary planet called Frost. It's in the Andromeda Galaxy, and it's twice the size of Earth. Frost is very cold all year round. The creatures living there are called Frostians. They have a small head, four eyes, three legs and two long arms. They have thick skin to protect them from the cold. Frostians are very friendly and peaceful. They only get angry when someone damages their ice forests. They eat special blue plants and drink water from under the ice. They travel on ice boards at very high speeds.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u12-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "an imaginary planet",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "appearance",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "behaviour",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "lifestyle",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "thick skin",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "at very high speeds",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u12-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "an imaginary planet",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "an imaginary planet",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "appearance",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "appearance",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "behaviour",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "behaviour",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "lifestyle",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "lifestyle",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "thick skin",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "thick skin",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "at very high speeds",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "at very high speeds",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "an imaginary planet",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "appearance",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "behaviour",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "lifestyle",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "thick skin",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u12-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "at very high speeds",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/ur4-review_skills.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Duc. Today I'd like to tell you about life on the International Space Station. The station goes around the Earth about every ninety minutes, so astronauts see about sixteen sunrises every day! There is almost no gravity on the station, so everything floats. Astronauts sleep in sleeping bags fixed to the wall. Their food comes in special packets, and they drink water that is cleaned and used again and again. To keep their bodies strong, they must exercise for about two hours a day. In their free time, they look out of the window at the Earth, take photos and make video calls to their families.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/ur4-review_skills.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Duc. Today I'd like to tell you about life on the International Space Station. The station goes around the Earth about every ninety minutes, so astronauts see about sixteen sunrises every day! There is almost no gravity on the station, so everything floats. Astronauts sleep in sleeping bags fixed to the wall. Their food comes in special packets, and they drink water that is cleaned and used again and again. To keep their bodies strong, they must exercise for about two hours a day. In their free time, they look out of the window at the Earth, take photos and make video calls to their families.",
     "pause": 600
    }
   ]
