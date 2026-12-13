@@ -1,0 +1,281 @@
+{
+  "days": [
+    {
+      "section": "getting_started",
+      "type": "lesson",
+      "title": "Những khác biệt về lối sống",
+      "title_en": "Lifestyle differences",
+      "phrases": [
+        ["lifestyle", "lối sống"],
+        ["be in the habit of + V-ing", "có thói quen (làm gì)"],
+        ["street food", "đồ ăn đường phố"],
+        ["greet someone", "chào hỏi ai"],
+        ["eat out", "ăn ngoài"],
+        ["a leisurely breakfast", "bữa sáng thong thả"]
+      ],
+      "trans": [
+        "Bố tôi có thói quen đọc báo vào buổi sáng.",
+        "Nhiều du khách thích đồ ăn đường phố Việt Nam.",
+        "Học sinh chào thầy cô khi vào lớp."
+      ],
+      "trans_ans": [
+        "My dad is in the habit of reading the newspaper in the morning.",
+        "Many tourists love Vietnamese street food.",
+        "Students greet their teachers when they come into class."
+      ],
+      "write": "Viết 3–4 câu về thói quen hằng ngày của người dân nơi bạn sống (ăn sáng, tập thể dục, chào hỏi…).",
+      "speak": "Nói 30–45 giây: Nếu một bạn nước ngoài đến Việt Nam, bạn ấy sẽ thấy lối sống ở đây khác nước bạn ấy ở điểm nào?",
+      "transcript": "Phong: Lucy, you've lived in Da Nang for a year now. What surprises you most?\nLucy: The lifestyle here is so different! Many shops open very early and close very late.\nPhong: Really? What else?\nLucy: People here are in the habit of doing exercise in the park at five in the morning!\nPhong: That's true. My grandparents go every day.\nLucy: And so many people eat out. I love having banh mi from a street food stall for breakfast. In Australia, we usually have breakfast at home.\nPhong: What about greetings at school?\nLucy: Students here greet teachers by bowing slightly. In my country, we just say Good morning, Mr Smith.",
+      "questions": [
+        "Lucy ở Đà Nẵng bao lâu rồi? Điều gì về cửa hàng làm bạn ấy ngạc nhiên?",
+        "Người dân ở đây có thói quen gì vào buổi sáng?",
+        "Lucy thích ăn sáng món gì? Cách chào thầy cô ở hai nước khác nhau thế nào?"
+      ],
+      "listen_ans": [
+        "Một năm; nhiều cửa hàng mở cửa rất sớm và đóng cửa rất muộn.",
+        "Tập thể dục trong công viên lúc 5 giờ sáng.",
+        "Bánh mì ở quầy đồ ăn đường phố (ở Úc thường ăn sáng ở nhà); học sinh Việt Nam hơi cúi chào thầy cô, ở Úc chỉ nói Good morning, Mr Smith."
+      ]
+    },
+    {
+      "section": "closer_look_1",
+      "type": "lesson",
+      "title": "Lối sống khắp nơi trên thế giới",
+      "title_en": "Different lifestyles",
+      "phrases": [
+        ["native language", "tiếng mẹ đẻ"],
+        ["tribal dance", "điệu múa của bộ tộc"],
+        ["making crafts", "làm đồ thủ công"],
+        ["native art", "nghệ thuật bản địa"],
+        ["dogsled", "xe trượt tuyết do chó kéo"],
+        ["serve delicious food", "phục vụ đồ ăn ngon"]
+      ],
+      "trans": [
+        "Tiếng mẹ đẻ của cô ấy là tiếng Hàn.",
+        "Bà tôi thích làm đồ thủ công.",
+        "Nhà hàng đó phục vụ đồ ăn rất ngon."
+      ],
+      "trans_ans": [
+        "Her native language is Korean.",
+        "My grandmother likes making crafts.",
+        "That restaurant serves very delicious food."
+      ],
+      "pron": {
+        "sounds": ["/br/", "/pr/"],
+        "words": [["bread", 0], ["price", 1], ["brown", 0], ["pray", 1], ["bridge", 0], ["proud", 1], ["brother", 0], ["present", 1], ["brave", 0], ["practise", 1]],
+        "sentences": [
+          "My brave brother crossed the old brown bridge.",
+          "We practise for the school programme and feel proud."
+        ]
+      },
+      "write": "Viết 4 câu về một lối sống thú vị bạn biết (một dân tộc, một nước), dùng ít nhất 3 cụm hôm nay.",
+      "speak": "Nói 30–45 giây: Nếu trường bạn tổ chức hội chợ Lifestyles Around the World, lớp bạn sẽ chọn nước nào, giới thiệu những gì?",
+      "transcript": "Hi, I'm Ben. Last week, our school held a fair called Lifestyles Around the World. Each class chose a country. My class chose New Zealand, so we learnt a Maori tribal dance called the haka. The class next to us showed native art from Australia. They made colourful dot paintings. Another class showed a video about life in Alaska, where some people still use dogsleds in winter. My favourite stall was about Guatemala. Students were weaving and making crafts, and they served delicious tortillas. I also learnt that many people in Guatemala speak Spanish, but some speak their own native languages.",
+      "questions": [
+        "Lớp của Ben chọn nước nào và đã học gì?",
+        "Các lớp khác giới thiệu gì về Úc và Alaska?",
+        "Gian hàng Ben thích nhất là gì? Bạn ấy biết thêm điều gì về ngôn ngữ ở đó?"
+      ],
+      "listen_ans": [
+        "New Zealand; học điệu múa haka của người Maori.",
+        "Úc: nghệ thuật bản địa, tranh chấm nhiều màu; Alaska: một số người vẫn dùng xe chó kéo vào mùa đông.",
+        "Gian hàng Guatemala: dệt vải, làm đồ thủ công, mời bánh tortilla; nhiều người nói tiếng Tây Ban Nha nhưng một số người nói tiếng mẹ đẻ của họ."
+      ]
+    },
+    {
+      "section": "closer_look_2",
+      "type": "lesson",
+      "title": "Tương lai đơn và câu điều kiện loại 1",
+      "title_en": "Future simple and first conditional",
+      "phrases": [
+        ["I think it will rain.", "Mình nghĩ trời sẽ mưa."],
+        ["We won't be late.", "Chúng ta sẽ không bị muộn."],
+        ["Will you join us?", "Bạn sẽ tham gia cùng bọn mình chứ?"],
+        ["If it rains, we'll stay at home.", "Nếu trời mưa, chúng ta sẽ ở nhà."],
+        ["If you study hard, you'll pass.", "Nếu học chăm, bạn sẽ đỗ."],
+        ["You'll be late unless you hurry.", "Bạn sẽ muộn trừ khi bạn nhanh lên."]
+      ],
+      "grammar": {
+        "title": "Tương lai đơn và câu điều kiện loại 1",
+        "rules": [
+          "Tương lai đơn: will / won't + động từ nguyên mẫu, để dự đoán, quyết định ngay lúc nói, hứa hẹn: I think online learning will become popular.",
+          "Câu hỏi: Will + chủ ngữ + động từ? Will they visit the museum?",
+          "Câu điều kiện loại 1: If + hiện tại đơn, chủ ngữ + will / won't + động từ, nói về điều có thể xảy ra ở hiện tại hoặc tương lai.",
+          "unless = if … not: You will fail the test unless you study harder."
+        ],
+        "examples": [
+          "If you eat too much fast food, you'll put on weight.",
+          "We won't go to the beach unless it stops raining."
+        ]
+      },
+      "trans": [
+        "Mình nghĩ học trực tuyến sẽ ngày càng phổ biến.",
+        "Nếu trời mưa, chúng ta sẽ ở nhà.",
+        "Bạn sẽ trượt trừ khi bạn học chăm hơn."
+      ],
+      "trans_ans": [
+        "I think online learning will become more popular.",
+        "If it rains, we'll stay at home.",
+        "You will fail unless you study harder."
+      ],
+      "write": "Viết 4 câu về kế hoạch cuối tuần của bạn: 2 câu với will / won't và 2 câu điều kiện loại 1 (một câu dùng unless).",
+      "speak": "Nói 30–45 giây: Cuối tuần này bạn sẽ làm gì? Nếu trời mưa thì sao? Nếu bạn làm xong bài tập sớm thì sao?",
+      "transcript": "Thao: Huy, will you come to the Museum of Ethnology with us on Saturday?\nHuy: I'm not sure. If I finish my homework on Friday, I'll come.\nThao: Great. There will be a show about the lifestyles of ethnic groups, and we'll try weaving.\nHuy: How will we get there?\nThao: By bus. If we leave at eight, we'll arrive before the show starts.\nHuy: What if it rains?\nThao: Don't worry. Most of the show is indoors. But we won't see the stilt houses outside unless the weather is good.\nHuy: OK. I'll bring an umbrella just in case.",
+      "questions": [
+        "Huy sẽ đi bảo tàng với điều kiện gì?",
+        "Ở bảo tàng có gì? Các bạn đi bằng gì, nếu đi lúc 8 giờ thì sao?",
+        "Nếu trời mưa thì sao? Huy quyết định mang theo gì?"
+      ],
+      "listen_ans": [
+        "Nếu Huy làm xong bài tập vào thứ Sáu.",
+        "Buổi biểu diễn về lối sống các dân tộc, được thử dệt vải; đi xe buýt, đi lúc 8 giờ sẽ đến trước khi chương trình bắt đầu.",
+        "Phần lớn chương trình ở trong nhà, nhưng sẽ không xem được nhà sàn ngoài trời trừ khi thời tiết đẹp; Huy mang ô phòng khi trời mưa."
+      ]
+    },
+    {
+      "section": "communication",
+      "type": "lesson",
+      "title": "Thể hiện sự chắc chắn",
+      "title_en": "Expressing certainty",
+      "phrases": [
+        ["Sure.", "Chắc chắn rồi, được thôi."],
+        ["Certainly.", "Tất nhiên rồi."],
+        ["Of course.", "Dĩ nhiên."],
+        ["Definitely!", "Chắc chắn luôn!"],
+        ["I'm sure you'll love it.", "Mình chắc bạn sẽ thích."],
+        ["I'm certain about that.", "Mình chắc chắn về điều đó."]
+      ],
+      "trans": [
+        "Chắc chắn rồi, bạn sẽ thích món này.",
+        "Mình chắc rằng người Việt rất thích hải sản."
+      ],
+      "trans_ans": [
+        "Sure, you'll love this dish.",
+        "I'm sure that Vietnamese people love seafood."
+      ],
+      "write": "Viết một đoạn hội thoại 4–6 lượt: một người hỏi hoặc nhờ, người kia trả lời thể hiện sự chắc chắn (Sure / Certainly / Of course / I'm sure…).",
+      "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) thể hiện sự chắc chắn trong 2 tình huống: nhờ bạn giúp làm bài tập toán; nói rằng người Việt rất thích hải sản. Sau đó nói: bạn muốn thử món ăn nào trong bài nghe, vì sao?",
+      "transcript": "Yuki, 14, Japan: Sushi is popular all over the world, but in my family we only eat it on special days. My favourite is salmon sushi. Every day, we eat rice, fish and miso soup.\nDiego, 13, Mexico: Mexican food is colourful and spicy. Tacos are my favourite. My mum makes them every Friday. They are made with corn tortillas, meat, beans and fresh salsa.\nMin-ji, 14, Korea: Kimchi is at almost every Korean meal. It's made from cabbage, garlic and chilli. Every winter, my family makes kimchi together, and we share it with our neighbours.",
+      "questions": [
+        "Gia đình Yuki ăn sushi khi nào? Hằng ngày họ ăn gì?",
+        "Món ăn Mexico thế nào? Taco làm từ những gì?",
+        "Kim chi làm từ gì? Mỗi mùa đông gia đình Min-ji làm gì?"
+      ],
+      "listen_ans": [
+        "Chỉ vào những ngày đặc biệt; hằng ngày ăn cơm, cá và súp miso.",
+        "Nhiều màu sắc và cay; taco làm từ bánh ngô, thịt, đậu và nước sốt salsa tươi.",
+        "Từ cải thảo, tỏi và ớt; cả nhà cùng làm kim chi."
+      ]
+    },
+    {
+      "section": "skills_1",
+      "type": "lesson",
+      "title": "Đọc: một lối sống thú vị",
+      "title_en": "Reading about an interesting lifestyle",
+      "phrases": [
+        ["herd reindeer", "chăn tuần lộc"],
+        ["maintain their traditional lifestyle", "duy trì lối sống truyền thống"],
+        ["traditional clothes", "quần áo truyền thống"],
+        ["learn their native language", "học tiếng mẹ đẻ"],
+        ["for thousands of years", "trong hàng nghìn năm"],
+        ["take place", "diễn ra"]
+      ],
+      "trans": [
+        "Họ cố gắng duy trì lối sống truyền thống.",
+        "Trẻ em có thể học tiếng mẹ đẻ ở trường."
+      ],
+      "trans_ans": [
+        "They try to maintain their traditional lifestyle.",
+        "Children can learn their native language at school."
+      ],
+      "reading": "If you travel to the far north of Norway, Sweden or Finland, you may meet the Sami people. They have lived in this cold land for thousands of years.\nIn the past, many Sami families followed their reindeer across the snow. Today, only some of them still herd reindeer, but this work remains an important part of their culture. Reindeer give them meat, warm clothes and materials for making crafts.\nThe Sami work hard to maintain their traditional lifestyle. Children can learn Sami languages at school. Families wear colourful traditional clothes, called gakti, on special days. Many people still sing joik, a special kind of song about a person or a place.\nEvery February, thousands of visitors come to the Jokkmokk Winter Market in Sweden. It has taken place for more than four hundred years. There, you can buy Sami crafts and watch reindeer races.",
+      "transcript": "If you travel to the far north of Norway, Sweden or Finland, you may meet the Sami people. They have lived in this cold land for thousands of years.\nIn the past, many Sami families followed their reindeer across the snow. Today, only some of them still herd reindeer, but this work remains an important part of their culture. Reindeer give them meat, warm clothes and materials for making crafts.\nThe Sami work hard to maintain their traditional lifestyle. Children can learn Sami languages at school. Families wear colourful traditional clothes, called gakti, on special days. Many people still sing joik, a special kind of song about a person or a place.\nEvery February, thousands of visitors come to the Jokkmokk Winter Market in Sweden. It has taken place for more than four hundred years. There, you can buy Sami crafts and watch reindeer races.",
+      "questions": [
+        "Người Sami sống ở đâu, từ bao giờ?",
+        "Tuần lộc quan trọng với người Sami thế nào?",
+        "Người Sami duy trì lối sống truyền thống bằng những cách nào? Chợ mùa đông Jokkmokk có gì đặc biệt?"
+      ],
+      "listen_ans": [
+        "Ở vùng cực bắc Na Uy, Thuỵ Điển, Phần Lan; đã sống ở đó hàng nghìn năm.",
+        "Chăn tuần lộc vẫn là phần quan trọng của văn hoá; tuần lộc cho thịt, quần áo ấm và nguyên liệu làm đồ thủ công.",
+        "Trẻ em học tiếng Sami ở trường, mặc trang phục truyền thống gakti vào ngày đặc biệt, hát joik; chợ Jokkmokk họp mỗi tháng Hai, đã có hơn 400 năm, bán đồ thủ công Sami và có đua tuần lộc."
+      ],
+      "write": "Trả lời bằng 2–3 câu: Ở quê bạn, người dân giữ gìn lối sống truyền thống bằng những cách nào?",
+      "speak": "Nói 45–60 giây: người dân ở nơi bạn sống (hoặc một làng bạn biết) làm gì để duy trì lối sống truyền thống: múa hát dân gian, tổ chức lễ hội, làm đồ thủ công, nấu món ăn truyền thống…"
+    },
+    {
+      "section": "skills_2",
+      "type": "lesson",
+      "title": "Nghe và viết: công nghệ và học trực tuyến",
+      "title_en": "Technology and online learning",
+      "phrases": [
+        ["online learning", "học trực tuyến"],
+        ["convenient", "tiện lợi"],
+        ["difficult to concentrate", "khó tập trung"],
+        ["face-to-face interaction", "giao tiếp trực tiếp"],
+        ["harmful to our eyes", "có hại cho mắt"],
+        ["more freedom", "tự do hơn"]
+      ],
+      "trans": [
+        "Học trực tuyến rất tiện lợi.",
+        "Nhìn màn hình cả ngày có hại cho mắt."
+      ],
+      "trans_ans": [
+        "Online learning is very convenient.",
+        "Looking at a screen all day is harmful to our eyes."
+      ],
+      "write": "Viết đoạn văn về ưu điểm HOẶC nhược điểm của học trực tuyến (chọn một, xoá phần còn lại trong câu mở và câu kết). Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+      "write_frame": {
+        "open": "Online learning has some advantages / disadvantages. First,",
+        "close": "In short, online learning is / isn't a good choice for me."
+      },
+      "speak": "Nói 30 giây: Công nghệ hiện đại đã thay đổi cách bạn học, mua sắm hoặc giao tiếp thế nào?",
+      "transcript": "Max: Vy, how was your online class this morning?\nVy: Not great. My internet was slow, and I couldn't hear the teacher clearly.\nMax: Oh no. I actually like online classes. They're convenient. I don't have to travel, and I can study in comfortable clothes.\nVy: That's true, but I find it difficult to concentrate at home. My little brother is always noisy.\nMax: Technology has changed how we learn, how we shop and even how we make friends.\nVy: Yes, but I miss face-to-face interaction with my friends. And looking at a screen all day is harmful to our eyes.\nMax: Maybe the best idea is to mix both kinds of learning.",
+      "questions": [
+        "Sáng nay buổi học trực tuyến của Vy gặp vấn đề gì?",
+        "Vì sao Max thích học trực tuyến?",
+        "Vy thấy học trực tuyến có những nhược điểm gì? Max đề xuất gì?"
+      ],
+      "listen_ans": [
+        "Mạng chậm, không nghe rõ thầy cô.",
+        "Tiện lợi: không phải đi lại, có thể mặc đồ thoải mái khi học.",
+        "Khó tập trung ở nhà (em trai ồn), thiếu giao tiếp trực tiếp với bạn bè, nhìn màn hình cả ngày hại mắt; Max đề xuất kết hợp cả hai cách học."
+      ]
+    },
+    {
+      "section": "looking_back",
+      "type": "lookingback",
+      "title": "Ôn tập Unit 6",
+      "exercises": [
+        { "q": "A balanced diet and exercise are important for a healthy ___.", "options": ["lifestyle", "habit", "practice"], "ans": "lifestyle" },
+        { "q": "My dad is in the ___ of drinking tea after lunch.", "options": ["habit", "custom", "lifestyle"], "ans": "habit" },
+        { "q": "People in Alaska still use ___ to travel over snow.", "options": ["dogsleds", "tribal dances", "native art"], "ans": "dogsleds" },
+        { "q": "I think online learning ___ more popular in the future.", "options": ["becomes", "will become", "became"], "ans": "will become" },
+        { "q": "If it ___ tomorrow, we'll stay at home.", "options": ["rains", "will rain", "rained"], "ans": "rains" },
+        { "q": "Which word begins with the sound /pr/ ?", "options": ["bread", "price", "bridge"], "ans": "price" }
+      ]
+    },
+    {
+      "section": "project",
+      "type": "project",
+      "title": "Dự án: những lối sống thú vị trên thế giới",
+      "intro": "Làm theo nhóm: tìm hiểu một lối sống thú vị trên thế giới (ví dụ: dân du mục ở Mông Cổ, cư dân sống dưới lòng đất ở Coober Pedy – Úc, người Ê Đê ở Việt Nam), làm poster rồi thuyết trình.",
+      "steps": [
+        "Chọn một lối sống và tìm thông tin về: đời sống hằng ngày, cách nấu ăn, làm đồ thủ công, dân ca và điệu múa, lễ hội.",
+        "Tìm ảnh hoặc tự vẽ minh hoạ.",
+        "Làm poster, mỗi mục viết 1–2 câu tiếng Anh.",
+        "Thuyết trình 1–2 phút, ví dụ: These people live in… Every day, they… They are famous for…"
+      ],
+      "can_do": [
+        "use the words about lifestyles",
+        "say the sounds /br/ and /pr/ correctly in words and sentences",
+        "use the future simple and the first conditional",
+        "express certainty",
+        "read about an interesting lifestyle and ways to maintain a traditional lifestyle",
+        "talk about maintaining traditional lifestyles",
+        "listen about the impact of modern technology on lifestyles",
+        "write a paragraph about the advantages or disadvantages of online learning"
+      ]
+    }
+  ]
+}

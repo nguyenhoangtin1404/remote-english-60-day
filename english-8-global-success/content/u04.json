@@ -1,0 +1,282 @@
+{
+  "days": [
+    {
+      "section": "getting_started",
+      "type": "lesson",
+      "title": "Mình là người dân tộc Mường",
+      "title_en": "I'm from the Muong ethnic group",
+      "phrases": [
+        ["ethnic group", "dân tộc"],
+        ["ethnic minority", "dân tộc thiểu số"],
+        ["stilt house", "nhà sàn"],
+        ["terraced fields", "ruộng bậc thang"],
+        ["folk dance", "điệu múa dân gian"],
+        ["musical instrument", "nhạc cụ"]
+      ],
+      "trans": [
+        "Việt Nam có 54 dân tộc.",
+        "Gia đình tôi sống trong một ngôi nhà sàn.",
+        "Cồng chiêng là nhạc cụ quan trọng của người Mường."
+      ],
+      "trans_ans": [
+        "There are 54 ethnic groups in Viet Nam.",
+        "My family lives in a stilt house.",
+        "Gongs are an important musical instrument of the Muong people."
+      ],
+      "write": "Viết 3–4 câu giới thiệu một dân tộc ở Việt Nam mà bạn biết: họ sống ở đâu, nhà của họ thế nào, họ có điệu múa hay nhạc cụ gì.",
+      "speak": "Nói 30–45 giây: Bạn là người dân tộc nào? Bạn biết gì về một dân tộc thiểu số ở Việt Nam (nơi sống, nhà ở, văn hoá)?",
+      "transcript": "Sam: Hi, I'm Sam. Are you the new student?\nLien: Yes, I'm Lien. I'm from Hoa Binh, and I'm from the Muong ethnic group.\nSam: Is the Muong group very small?\nLien: No, it's one of the largest ethnic minorities in Viet Nam. There are more than one million Muong people.\nSam: Wow. What's your home like?\nLien: My family lives in a wooden stilt house near the forest. From our window, we can see terraced fields.\nSam: That sounds beautiful. What do you do for fun?\nLien: At festivals, we play gongs and do folk dances. Gongs are our most important musical instrument.\nSam: I'd love to see that one day!",
+      "questions": [
+        "Liên đến từ đâu và là người dân tộc nào?",
+        "Nhà của Liên thế nào, từ cửa sổ nhìn thấy gì?",
+        "Vào dịp lễ hội người Mường làm gì? Nhạc cụ quan trọng nhất của họ là gì?"
+      ],
+      "listen_ans": [
+        "Từ Hoà Bình, dân tộc Mường (một trong những dân tộc thiểu số đông nhất, hơn một triệu người).",
+        "Nhà sàn bằng gỗ gần rừng; nhìn thấy ruộng bậc thang.",
+        "Đánh cồng chiêng và múa dân gian; cồng chiêng là nhạc cụ quan trọng nhất."
+      ]
+    },
+    {
+      "section": "closer_look_1",
+      "type": "lesson",
+      "title": "Lối sống của các dân tộc",
+      "title_en": "The lifestyle of ethnic groups",
+      "phrases": [
+        ["communal house", "nhà rông, nhà sinh hoạt cộng đồng"],
+        ["raise livestock", "chăn nuôi gia súc, gia cầm"],
+        ["weave clothing", "dệt vải may quần áo"],
+        ["unique features", "những nét độc đáo"],
+        ["bamboo flute", "sáo trúc"],
+        ["wooden statue", "tượng gỗ"]
+      ],
+      "trans": [
+        "Nhà rông là nơi dân làng hội họp.",
+        "Phụ nữ trong làng dệt vải may quần áo.",
+        "Mỗi dân tộc có những nét độc đáo riêng."
+      ],
+      "trans_ans": [
+        "The communal house is where the villagers hold meetings.",
+        "The women in the village weave clothing.",
+        "Each ethnic group has its own unique features."
+      ],
+      "pron": {
+        "sounds": ["/k/", "/g/"],
+        "words": [["communal", 0], ["gong", 1], ["culture", 0], ["group", 1], ["kitchen", 0], ["garden", 1], ["folk", 0], ["goat", 1], ["cow", 0], ["tiger", 1]],
+        "sentences": [
+          "The group gathered in the garden to play the gongs.",
+          "We cook cakes in the kitchen for the folk festival."
+        ]
+      },
+      "write": "Viết 4 câu về đời sống của một dân tộc thiểu số (nhà rông, dệt vải, chăn nuôi, nhạc cụ…), dùng ít nhất 3 cụm hôm nay.",
+      "speak": "Nói 30–45 giây: kể về một chuyến đi (thật hoặc tưởng tượng) đến một bản làng dân tộc: bạn đã thấy những gì?",
+      "transcript": "Hi, I'm Bao. Last summer, my class visited a Bahnar village in Kon Tum. The first thing we saw was the communal house. It is very tall, with a roof shaped like an axe. The villagers hold meetings and festivals there. Inside, there were wooden statues and a set of gongs. An old man played the bamboo flute for us. The women in the village weave clothing with bright red and black patterns. Each family also raises livestock like pigs, chickens and cows. I learnt that every ethnic group has its own unique features. I want to go back there next year.",
+      "questions": [
+        "Lớp của Bảo đã đến đâu? Thứ đầu tiên các bạn thấy trông thế nào?",
+        "Bên trong nhà rông có gì? Một cụ ông đã làm gì?",
+        "Phụ nữ và các gia đình trong làng làm gì?"
+      ],
+      "listen_ans": [
+        "Một làng người Ba Na ở Kon Tum; nhà rông rất cao, mái hình lưỡi rìu, là nơi họp và tổ chức lễ hội.",
+        "Tượng gỗ và một bộ cồng chiêng; một cụ ông thổi sáo trúc cho các bạn nghe.",
+        "Phụ nữ dệt vải hoa văn đỏ đen; các gia đình nuôi lợn, gà, bò."
+      ]
+    },
+    {
+      "section": "closer_look_2",
+      "type": "lesson",
+      "title": "Câu hỏi Yes/No, Wh- và danh từ đếm được, không đếm được",
+      "title_en": "Questions; countable and uncountable nouns",
+      "phrases": [
+        ["How many ethnic groups are there?", "Có bao nhiêu dân tộc?"],
+        ["How much land do they have?", "Họ có bao nhiêu đất?"],
+        ["Which festival do you like?", "Bạn thích lễ hội nào?"],
+        ["a few crops", "một vài loại cây trồng"],
+        ["a little rice", "một ít gạo"],
+        ["not much land", "không nhiều đất"]
+      ],
+      "grammar": {
+        "title": "Câu hỏi và danh từ đếm được / không đếm được",
+        "rules": [
+          "Câu hỏi Yes/No: đưa be hoặc trợ động từ lên trước chủ ngữ: Are they harvesting rice? Did you attend the festival?",
+          "Câu hỏi Wh-: từ để hỏi + trợ động từ + chủ ngữ + động từ: Where do the Hmong live? Dùng Which khi chọn trong số lựa chọn có sẵn.",
+          "Danh từ đếm được: dùng a/an, many, a few, How many: a few houses, many groups.",
+          "Danh từ không đếm được: không dùng a/an, không thêm -s; dùng much, a little, How much: a little rice, not much land."
+        ],
+        "examples": [
+          "Did you visit the Ede's Harvest Festival last year?",
+          "How many people live in your village?",
+          "They only have a little land, so they grow a few crops."
+        ]
+      },
+      "trans": [
+        "Bạn có tham dự lễ hội năm ngoái không?",
+        "Ở Việt Nam có bao nhiêu dân tộc?",
+        "Họ chỉ có một ít đất nên họ trồng một vài loại cây."
+      ],
+      "trans_ans": [
+        "Did you attend the festival last year?",
+        "How many ethnic groups are there in Viet Nam?",
+        "They only have a little land, so they grow a few crops."
+      ],
+      "write": "Viết 4 câu hỏi (2 câu Yes/No, 2 câu Wh-) để phỏng vấn một bạn về quê của bạn ấy, rồi tự trả lời; dùng ít nhất một lần many / much / a few / a little.",
+      "speak": "Nói 30–45 giây: kể về quê bạn, trả lời các câu hỏi: How many people live there? How much land do they have? What do they grow?",
+      "transcript": "Lucy: Phong, did you enjoy your trip to Sa Pa?\nPhong: Yes, I did! We stayed with a Hmong family for three nights.\nLucy: How many people were there in the family?\nPhong: Seven. The grandparents, the parents and three children.\nLucy: What did they grow?\nPhong: Corn and a few vegetables. They don't have much land because the village is on a mountain.\nLucy: Which part of the trip did you like best?\nPhong: The market. Women sell beautiful clothing there, and I bought a little honey for my mum.\nLucy: Do they speak Vietnamese?\nPhong: Yes, most of them do, and they speak Hmong at home.",
+      "questions": [
+        "Phong đã ở đâu, với ai, bao lâu?",
+        "Gia đình đó có mấy người? Họ trồng gì, vì sao không có nhiều đất?",
+        "Phong thích phần nào nhất của chuyến đi? Bạn ấy đã mua gì?"
+      ],
+      "listen_ans": [
+        "Ở Sa Pa, với một gia đình người Mông, ba đêm.",
+        "Bảy người; trồng ngô và một vài loại rau; ít đất vì làng ở trên núi.",
+        "Phiên chợ (phụ nữ bán quần áo đẹp); mua một ít mật ong cho mẹ."
+      ]
+    },
+    {
+      "section": "communication",
+      "type": "lesson",
+      "title": "Nêu ý kiến",
+      "title_en": "Giving opinions",
+      "phrases": [
+        ["What do you think about life in the mountains?", "Bạn nghĩ sao về cuộc sống ở vùng núi?"],
+        ["In my opinion,", "Theo ý kiến của mình,"],
+        ["I think it's very interesting.", "Mình nghĩ điều đó rất thú vị."],
+        ["To my way of thinking,", "Theo cách nghĩ của mình,"],
+        ["I agree with you.", "Mình đồng ý với bạn."],
+        ["I don't think so.", "Mình không nghĩ vậy."]
+      ],
+      "trans": [
+        "Bạn nghĩ sao về cuộc sống ở vùng núi?",
+        "Theo mình, sống gần thiên nhiên rất tốt cho sức khoẻ."
+      ],
+      "trans_ans": [
+        "What do you think about life in the mountains?",
+        "In my opinion, living close to nature is very good for our health."
+      ],
+      "write": "Viết một đoạn hội thoại 4–6 lượt: hai bạn hỏi và nêu ý kiến về một chủ đề (chơi trò chơi dân gian, sống gần thiên nhiên); có một lần đồng ý và một lần không đồng ý.",
+      "speak": "Hỏi và nêu ý kiến (với bạn, người thân hoặc tự nói cả hai vai) về 2 chủ đề: chơi trò chơi dân gian; sống gần thiên nhiên. Sau đó kể 2 điều bạn nhớ về người Ê Đê trong bài nghe.",
+      "transcript": "Today we learn about the Ede, an ethnic group in the Central Highlands. There are nearly four hundred thousand Ede people, and most of them live in Dak Lak Province. Traditionally, they live in long stilt houses, and some houses are dozens of metres long. Several families from the mother's side live together in one long house. In Ede families, women play a very important role, and children usually take their mother's family name. Today, many Ede people grow coffee and pepper, raise livestock and weave clothing. Their gong music is part of the Space of Gong Culture, which UNESCO recognises.",
+      "questions": [
+        "Người Ê Đê sống ở đâu, có khoảng bao nhiêu người?",
+        "Nhà truyền thống của họ thế nào, ai sống chung trong một nhà?",
+        "Phụ nữ có vai trò gì? Ngày nay người Ê Đê làm những nghề gì?"
+      ],
+      "listen_ans": [
+        "Ở Tây Nguyên, phần lớn ở tỉnh Đắk Lắk; gần bốn trăm nghìn người.",
+        "Nhà sàn dài, có nhà dài hàng chục mét; nhiều gia đình bên họ mẹ sống chung.",
+        "Phụ nữ giữ vai trò rất quan trọng, con thường mang họ mẹ; trồng cà phê, hồ tiêu, chăn nuôi và dệt vải."
+      ]
+    },
+    {
+      "section": "skills_1",
+      "type": "lesson",
+      "title": "Đọc: nhà sàn",
+      "title_en": "Reading about stilt houses",
+      "phrases": [
+        ["be made of wood and bamboo", "được làm bằng gỗ và tre"],
+        ["stand on strong posts", "đứng trên những cây cột chắc chắn"],
+        ["climb the staircase", "leo cầu thang"],
+        ["sit around the open fire", "ngồi quanh bếp lửa"],
+        ["keep people safe from floods", "giữ an toàn cho con người khỏi lũ lụt"],
+        ["one big open space", "một không gian rộng, mở"]
+      ],
+      "trans": [
+        "Ngôi nhà được làm bằng gỗ và tre.",
+        "Cả gia đình ngồi quanh bếp lửa."
+      ],
+      "trans_ans": [
+        "The house is made of wood and bamboo.",
+        "The whole family sits around the open fire."
+      ],
+      "reading": "Last spring, my family spent a night in a Thai stilt house in Mai Chau. The house was made of wood and bamboo, and its roof was covered with palm leaves. It stood on about thirty strong posts, two metres above the ground. Our host told us that stilt houses keep people safe from floods and wild animals. They also stay cool in summer.\nWe climbed a wooden staircase to go inside. There were no walls between the rooms, just one big open space. In the middle, there was an open fire. In the evening, the whole family sat around it, cooked dinner and talked with us.\nUnder the house, the family kept firewood, farm tools and a few chickens. I slept on a mat on the bamboo floor, and I could hear the stream all night. It was the most peaceful night of my life!",
+      "transcript": "Last spring, my family spent a night in a Thai stilt house in Mai Chau. The house was made of wood and bamboo, and its roof was covered with palm leaves. It stood on about thirty strong posts, two metres above the ground. Our host told us that stilt houses keep people safe from floods and wild animals. They also stay cool in summer.\nWe climbed a wooden staircase to go inside. There were no walls between the rooms, just one big open space. In the middle, there was an open fire. In the evening, the whole family sat around it, cooked dinner and talked with us.\nUnder the house, the family kept firewood, farm tools and a few chickens. I slept on a mat on the bamboo floor, and I could hear the stream all night. It was the most peaceful night of my life!",
+      "questions": [
+        "Ngôi nhà sàn được làm bằng gì, đứng trên bao nhiêu cột, cao bao nhiêu?",
+        "Vì sao người ta làm nhà sàn?",
+        "Giữa nhà có gì, buổi tối gia đình làm gì? Dưới gầm nhà để những gì?"
+      ],
+      "listen_ans": [
+        "Bằng gỗ và tre, mái lợp lá cọ; khoảng 30 cột chắc chắn, cao hai mét so với mặt đất.",
+        "Để an toàn khỏi lũ lụt và thú dữ; nhà sàn cũng mát vào mùa hè.",
+        "Bếp lửa; cả nhà ngồi quanh nấu bữa tối và trò chuyện; dưới gầm để củi, nông cụ và vài con gà."
+      ],
+      "write": "Trả lời bằng 2–3 câu: Nhà bạn thuộc kiểu nhà gì (căn hộ, nhà phố, nhà sàn…)? Nhà làm bằng vật liệu gì?",
+      "speak": "Nói 45–60 giây về ngôi nhà bạn đang sống: What type of home do you live in? What is it made of? What is the most important part of your home? What do you do there?"
+    },
+    {
+      "section": "skills_2",
+      "type": "lesson",
+      "title": "Nghe và viết: trẻ em dân tộc thiểu số giúp gia đình",
+      "title_en": "The life of minority children",
+      "phrases": [
+        ["help their families", "giúp đỡ gia đình"],
+        ["look after younger brothers and sisters", "trông các em"],
+        ["collect firewood", "nhặt củi"],
+        ["catch fish", "bắt cá"],
+        ["learn folk songs", "học hát dân ca"],
+        ["go to a boarding school", "học ở trường nội trú"]
+      ],
+      "trans": [
+        "Tôi giúp bố mẹ trông em.",
+        "Ngày càng nhiều trẻ em được đi học."
+      ],
+      "trans_ans": [
+        "I help my parents look after my younger brother (or: sister).",
+        "More and more children go to school."
+      ],
+      "write": "Viết đoạn văn kể những việc bạn làm để giúp gia đình. Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+      "write_frame": {
+        "open": "I always try to help my family at home. Here are some things I do.",
+        "close": "I'm happy that I can help my family."
+      },
+      "speak": "Nói 30 giây: Bạn làm những việc gì để giúp gia đình? Bạn thích việc nào nhất?",
+      "transcript": "Host: Mr Kien, you teach at a boarding school in Lai Chau. How do minority children help their families?\nMr Kien: They start helping when they are about seven. Girls often cook, look after their younger brothers and sisters and learn to weave. Boys collect firewood, catch fish and take the buffaloes to the fields.\nHost: Do they still learn their traditions?\nMr Kien: Yes. In the evenings, their grandparents tell them old stories and teach them folk songs.\nHost: And what about school?\nMr Kien: More and more children go to school now. Our school had two hundred students five years ago. Now it has over five hundred!",
+      "questions": [
+        "Trẻ em dân tộc thiểu số bắt đầu giúp gia đình từ khoảng mấy tuổi? Con gái làm những việc gì?",
+        "Con trai làm những việc gì? Trẻ em học truyền thống bằng cách nào?",
+        "Số học sinh ở trường của thầy Kiên thay đổi thế nào?"
+      ],
+      "listen_ans": [
+        "Khoảng 7 tuổi; con gái nấu ăn, trông em và học dệt vải.",
+        "Nhặt củi, bắt cá, dắt trâu ra đồng; buổi tối ông bà kể chuyện cổ và dạy hát dân ca.",
+        "Tăng: 5 năm trước có 200 học sinh, nay hơn 500."
+      ]
+    },
+    {
+      "section": "looking_back",
+      "type": "lookingback",
+      "title": "Ôn tập Unit 4",
+      "exercises": [
+        { "q": "The ___ is where the villagers hold meetings and festivals.", "options": ["communal house", "stilt house", "terraced field"], "ans": "communal house" },
+        { "q": "Many families in the mountains ___ livestock like pigs and cows.", "options": ["raise", "weave", "overlook"], "ans": "raise" },
+        { "q": "There are 54 ___ groups in Viet Nam.", "options": ["ethnic", "minority", "folk"], "ans": "ethnic" },
+        { "q": "___ ethnic groups live in the Central Highlands?", "options": ["How many", "How much", "Which"], "ans": "How many" },
+        { "q": "There isn't ___ land for growing crops in the mountains.", "options": ["much", "many", "a few"], "ans": "much" },
+        { "q": "Which word begins with the sound /g/ ?", "options": ["culture", "gong", "kitchen"], "ans": "gong" }
+      ]
+    },
+    {
+      "section": "project",
+      "type": "project",
+      "title": "Dự án: poster về một dân tộc",
+      "intro": "Làm theo nhóm: chọn một dân tộc ở Việt Nam mà nhóm quan tâm nhất, tìm hiểu rồi làm poster giới thiệu trước lớp.",
+      "steps": [
+        "Chọn một dân tộc và tìm thông tin về: nơi sống (nhà ở, bản làng), kinh tế (nghề nghiệp), văn hoá truyền thống (lễ hội, trang phục, nhạc cụ, món ăn).",
+        "Tìm 2–3 bức ảnh hoặc tự vẽ minh hoạ.",
+        "Làm poster, mỗi mục viết 1–2 câu tiếng Anh.",
+        "Giới thiệu 1–2 phút, ví dụ: The … people live in… They grow… Their traditional culture includes…"
+      ],
+      "can_do": [
+        "use the words about the lifestyle of ethnic groups",
+        "say the sounds /k/ and /g/ correctly in words and sentences",
+        "recognise and use Yes/No and Wh-questions, and countable and uncountable nouns",
+        "give opinions",
+        "read about stilt houses",
+        "talk about the type of home I live in",
+        "listen about the life of minority children",
+        "write a paragraph about the things I do to help my family"
+      ]
+    }
+  ]
+}

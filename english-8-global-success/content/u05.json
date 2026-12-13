@@ -1,0 +1,282 @@
+{
+  "days": [
+    {
+      "section": "getting_started",
+      "type": "lesson",
+      "title": "Tết sắp đến rồi!",
+      "title_en": "Tet is coming!",
+      "phrases": [
+        ["ornamental tree", "cây cảnh"],
+        ["peach blossoms", "hoa đào"],
+        ["blooming flowers", "hoa đang nở"],
+        ["make offerings", "dâng lễ vật, cúng"],
+        ["chase away bad luck", "xua đuổi điều xui xẻo"],
+        ["pray for a lucky new year", "cầu một năm mới may mắn"]
+      ],
+      "trans": [
+        "Người miền Bắc thích hoa đào vào dịp Tết.",
+        "Chúng tôi dâng lễ vật lên tổ tiên.",
+        "Mọi người cầu một năm mới may mắn."
+      ],
+      "trans_ans": [
+        "People in the north love peach blossoms at Tet.",
+        "We make offerings to our ancestors.",
+        "People pray for a lucky new year."
+      ],
+      "write": "Viết 3–4 câu kể gia đình bạn chuẩn bị Tết thế nào: mua hoa hay cây cảnh gì, trang trí nhà ra sao, làm những việc gì.",
+      "speak": "Nói 30–45 giây: Trước Tết gia đình bạn thường làm gì? Bạn thích việc nào nhất?",
+      "transcript": "Hana: Khoa, why is the market so crowded today?\nKhoa: Tet is coming! Everyone is buying flowers and ornamental trees for their homes.\nHana: Those pink flowers are lovely. What are they?\nKhoa: They're peach blossoms. People in the north love them. In the south, people prefer yellow apricot blossoms.\nHana: And what are those little trees with orange fruits?\nKhoa: Kumquat trees. We put one in the living room for good luck.\nHana: What else do you do before Tet?\nKhoa: We clean the house and make offerings to our ancestors. We also hang red decorations to chase away bad luck. On New Year's Eve, we pray for a lucky new year.",
+      "questions": [
+        "Vì sao chợ hôm nay đông?",
+        "Người miền Bắc và miền Nam thích hoa gì vào dịp Tết? Cây quất để làm gì?",
+        "Trước Tết và đêm Giao thừa gia đình Khoa làm những gì?"
+      ],
+      "listen_ans": [
+        "Vì Tết sắp đến, mọi người mua hoa và cây cảnh về nhà.",
+        "Miền Bắc thích hoa đào, miền Nam thích hoa mai vàng; đặt cây quất trong phòng khách để lấy may.",
+        "Dọn nhà, dâng lễ vật lên tổ tiên, treo đồ trang trí màu đỏ để xua điều xui; đêm Giao thừa cầu một năm mới may mắn."
+      ]
+    },
+    {
+      "section": "closer_look_1",
+      "type": "lesson",
+      "title": "Phong tục và truyền thống",
+      "title_en": "Customs and traditions",
+      "phrases": [
+        ["family reunion", "buổi đoàn tụ gia đình"],
+        ["wedding ceremony", "lễ cưới"],
+        ["keep a tradition alive", "giữ gìn một truyền thống"],
+        ["break with tradition", "phá lệ, không theo truyền thống"],
+        ["practise a custom", "giữ, thực hành một phong tục"],
+        ["traditionally", "theo truyền thống"]
+      ],
+      "trans": [
+        "Theo truyền thống, chúng tôi đoàn tụ gia đình vào mùng Một Tết.",
+        "Năm nay gia đình bạn tôi phá lệ, đi du lịch dịp Tết.",
+        "Chúng ta nên giữ gìn các truyền thống."
+      ],
+      "trans_ans": [
+        "Traditionally, we have a family reunion on the first day of Tet.",
+        "This year my friend's family broke with tradition and went on holiday at Tet.",
+        "We should keep our traditions alive."
+      ],
+      "pron": {
+        "sounds": ["/n/", "/ŋ/"],
+        "words": [["win", 0], ["wing", 1], ["ran", 0], ["rang", 1], ["sun", 0], ["sung", 1], ["ten", 0], ["long", 1], ["clean", 0], ["spring", 1]],
+        "sentences": [
+          "We clean the kitchen and sing songs in spring.",
+          "Ten young men ran along the long river bank."
+        ]
+      },
+      "write": "Viết 4 câu về phong tục của gia đình bạn: một phong tục gia đình giữ gìn, và một lần gia đình bạn (hoặc người bạn biết) phá lệ.",
+      "speak": "Nói 30–45 giây: kể một phong tục gia đình bạn luôn giữ (vào dịp Tết, ngày giỗ, sinh nhật…) và vì sao nó quan trọng.",
+      "transcript": "Hi, I'm Hanh. My family practises many customs. Traditionally, we have a big family reunion on the first day of Tet. All my uncles, aunts and cousins come to my grandparents' house, and we wish them longevity. Last year, my oldest cousin had her wedding ceremony in our village. It followed the old customs: the groom's family brought gifts in red boxes. But some families now break with tradition. My friend's family went on holiday to Phu Quoc during Tet instead of staying at home. I think it's fine, but I hope we will keep our traditions alive, like making banh chung together.",
+      "questions": [
+        "Vào mùng Một Tết gia đình Hạnh làm gì?",
+        "Lễ cưới của chị họ Hạnh theo phong tục nào?",
+        "Gia đình bạn của Hạnh đã phá lệ thế nào? Hạnh mong điều gì?"
+      ],
+      "listen_ans": [
+        "Đoàn tụ lớn ở nhà ông bà, chúc ông bà sống lâu.",
+        "Theo phong tục cũ: nhà trai mang lễ vật trong những chiếc hộp đỏ.",
+        "Đi du lịch Phú Quốc dịp Tết thay vì ở nhà; Hạnh mong mọi người giữ gìn truyền thống, như cùng nhau gói bánh chưng."
+      ]
+    },
+    {
+      "section": "closer_look_2",
+      "type": "lesson",
+      "title": "Không dùng mạo từ (zero article)",
+      "title_en": "Zero article",
+      "phrases": [
+        ["have breakfast", "ăn sáng"],
+        ["on Sundays", "vào các ngày Chủ nhật"],
+        ["in October", "vào tháng Mười"],
+        ["go by air", "đi bằng máy bay"],
+        ["Hard work is important.", "Sự chăm chỉ là điều quan trọng."],
+        ["Children love lucky money.", "Trẻ em rất thích tiền lì xì."]
+      ],
+      "grammar": {
+        "title": "Zero article: khi nào không dùng a / an / the",
+        "rules": [
+          "Danh từ không đếm được hoặc danh từ trừu tượng khi nói chung: Hard work is important. Music makes me happy.",
+          "Danh từ đếm được số nhiều khi nói chung: Children love lucky money.",
+          "Tên phần lớn quốc gia, thành phố; bữa ăn, ngày, tháng, dịp lễ: in Japan, have lunch, on Monday, in May, at Tet.",
+          "Phương tiện đi lại sau by: by bus, by train, by air.",
+          "Nhưng dùng the khi danh từ đã xác định, và với một số tên nước: The food at that restaurant isn't good. the UK, the USA."
+        ],
+        "examples": [
+          "We have dinner together on Sundays.",
+          "My cousins went to Can Tho by air in October."
+        ]
+      },
+      "trans": [
+        "Chúng tôi ăn sáng ở nhà vào các ngày Chủ nhật.",
+        "Trẻ em rất thích tiền lì xì.",
+        "Năm ngoái chúng tôi đi Cần Thơ bằng máy bay."
+      ],
+      "trans_ans": [
+        "We have breakfast at home on Sundays.",
+        "Children love lucky money.",
+        "Last year we went to Can Tho by air."
+      ],
+      "write": "Viết 4 câu về một ngày lễ gia đình bạn tổ chức (Tết, Trung thu…), trong đó ít nhất 3 chỗ không dùng mạo từ (bữa ăn, thứ, tháng, by + phương tiện, danh từ chung).",
+      "speak": "Nói 30–45 giây về Tết Trung thu ở nhà bạn: khi nào, ăn gì, làm gì, đi đâu và đi bằng gì.",
+      "transcript": "Ben: Mai, what do children in Viet Nam do at Mid-Autumn?\nMai: We carry lanterns and watch lion dances. My grandma says Mid-Autumn is a festival for children.\nBen: When is it?\nMai: On the fifteenth day of the eighth lunar month, usually in September.\nBen: Do you eat special food?\nMai: Yes, mooncakes. Mooncakes are sweet, and people often give them as gifts.\nBen: In Korea, people celebrate Chuseok at the same time. My family travels to Busan by train to visit my grandparents.\nMai: That sounds lovely. Family is really important in Asian cultures.",
+      "questions": [
+        "Trẻ em Việt Nam làm gì vào dịp Trung thu?",
+        "Trung thu vào ngày nào? Người ta ăn và tặng nhau gì?",
+        "Ở Hàn Quốc người ta đón lễ gì cùng thời điểm? Gia đình Ben đi đâu, bằng gì?"
+      ],
+      "listen_ans": [
+        "Rước đèn và xem múa lân; Trung thu là tết của thiếu nhi.",
+        "Ngày 15 tháng 8 âm lịch, thường vào tháng Chín; ăn và tặng bánh trung thu.",
+        "Lễ Chuseok; gia đình Ben đi tàu hoả đến Busan thăm ông bà."
+      ]
+    },
+    {
+      "section": "communication",
+      "type": "lesson",
+      "title": "Đưa ra lời khuyên",
+      "title_en": "Giving advice",
+      "phrases": [
+        ["You should take off your shoes.", "Bạn nên cởi giày."],
+        ["You shouldn't point at people.", "Bạn không nên chỉ tay vào người khác."],
+        ["It's a good idea to bring a small gift.", "Mang theo một món quà nhỏ là ý hay."],
+        ["Perhaps you should wait for the host.", "Có lẽ bạn nên đợi chủ nhà."],
+        ["Don't stick your chopsticks in the rice.", "Đừng cắm đũa vào bát cơm."],
+        ["Thanks. I'll remember that.", "Cảm ơn, mình sẽ nhớ."]
+      ],
+      "trans": [
+        "Bạn nên cởi giày trước khi vào nhà.",
+        "Mang theo một món quà nhỏ là một ý hay."
+      ],
+      "trans_ans": [
+        "You should take off your shoes before you go into the house.",
+        "It's a good idea to bring a small gift."
+      ],
+      "write": "Viết một đoạn hội thoại 4–6 lượt: một người bạn nước ngoài sắp đến nhà bạn ăn Tết; bạn khuyên bạn ấy nên và không nên làm gì.",
+      "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai): khuyên một người bạn nước ngoài trong 2 tình huống: đi thăm chùa; đến ăn cơm ở một gia đình Việt Nam. Sau đó kể phong tục gia đình của một bạn trong bài nghe.",
+      "transcript": "Kenji, 14, Japan: In my family, we eat dinner together every evening. Before eating, we say itadakimasu, which means thank you for the food. We never start eating before everyone says it.\nSophie, 13, France: Every Sunday, my whole family has a long lunch at my grandma's house. It often lasts three hours, and we talk about everything!\nTuan, 14, Viet Nam: On the first morning of Tet, my family visits a pagoda to pray for good luck. Then we give lucky money to the younger children in the family.",
+      "questions": [
+        "Gia đình Kenji có phong tục gì trước bữa tối?",
+        "Gia đình Sophie làm gì vào mỗi Chủ nhật?",
+        "Sáng mùng Một Tết gia đình Tuấn làm gì?"
+      ],
+      "listen_ans": [
+        "Cả nhà ăn tối cùng nhau, nói itadakimasu (cảm ơn vì bữa ăn) trước khi ăn, không ai ăn trước khi mọi người nói xong.",
+        "Ăn bữa trưa dài ở nhà bà, thường kéo dài ba tiếng.",
+        "Đi chùa cầu may, rồi lì xì cho các em nhỏ trong gia đình."
+      ]
+    },
+    {
+      "section": "skills_1",
+      "type": "lesson",
+      "title": "Đọc: một lễ hội địa phương",
+      "title_en": "Reading about a local festival",
+      "phrases": [
+        ["hold a festival", "tổ chức lễ hội"],
+        ["a procession", "một đám rước"],
+        ["traditional costumes", "trang phục truyền thống"],
+        ["gather in the yard", "tụ họp ở sân"],
+        ["sing folk songs", "hát dân ca"],
+        ["bring people together", "gắn kết mọi người"]
+      ],
+      "trans": [
+        "Làng tôi tổ chức lễ hội vào mùng Sáu Tết.",
+        "Lễ hội gắn kết mọi người với nhau."
+      ],
+      "trans_ans": [
+        "My village holds a festival on the sixth day of Tet.",
+        "The festival brings people together."
+      ],
+      "reading": "I live in a village in Bac Ninh Province. Every year, on the sixth day of Tet, my village holds a festival at the communal house. It is the day everyone waits for.\nIn the morning, there is a procession. Young men carry a palanquin from the communal house to the river, and the elders walk behind them in traditional costumes. After that, people gather in the yard to watch wrestling matches. The winners receive red scarves and small prizes.\nIn the afternoon, the most beautiful part begins. Men and women in traditional clothes sing quan ho folk songs on boats on the village lake. Visitors stand on the banks and listen.\nFor me, the festival is not only fun. It brings people together, and it helps us keep our village's traditions alive.",
+      "transcript": "I live in a village in Bac Ninh Province. Every year, on the sixth day of Tet, my village holds a festival at the communal house. It is the day everyone waits for.\nIn the morning, there is a procession. Young men carry a palanquin from the communal house to the river, and the elders walk behind them in traditional costumes. After that, people gather in the yard to watch wrestling matches. The winners receive red scarves and small prizes.\nIn the afternoon, the most beautiful part begins. Men and women in traditional clothes sing quan ho folk songs on boats on the village lake. Visitors stand on the banks and listen.\nFor me, the festival is not only fun. It brings people together, and it helps us keep our village's traditions alive.",
+      "questions": [
+        "Lễ hội diễn ra khi nào, ở đâu?",
+        "Buổi sáng có những hoạt động gì? Người thắng nhận được gì?",
+        "Buổi chiều có gì? Vì sao lễ hội quan trọng với tác giả?"
+      ],
+      "listen_ans": [
+        "Mùng Sáu Tết, ở đình làng (một làng ở Bắc Ninh).",
+        "Đám rước kiệu từ đình ra sông, các cụ mặc trang phục truyền thống đi sau; xem đấu vật, người thắng nhận khăn đỏ và giải nhỏ.",
+        "Hát quan họ trên thuyền ở hồ làng; lễ hội gắn kết mọi người và giữ gìn truyền thống của làng."
+      ],
+      "write": "Trả lời bằng 2–3 câu: Quê bạn (hoặc nơi bạn sống) có lễ hội nào? Lễ hội diễn ra khi nào và có hoạt động gì?",
+      "speak": "Nói 45–60 giây về một sự kiện gia đình bạn thường tham gia (sinh nhật, đám cưới, ngày giỗ…): What family event is it? Where is it held? Who joins it? What do you do? Do you like it?"
+    },
+    {
+      "section": "skills_2",
+      "type": "lesson",
+      "title": "Nghe và viết email: lời khuyên khi đi lễ hội",
+      "title_en": "Advice for taking part in a festival",
+      "phrases": [
+        ["take place", "diễn ra"],
+        ["remember their ancestors", "tưởng nhớ tổ tiên"],
+        ["pray for good harvests", "cầu mùa màng bội thu"],
+        ["wear polite clothes", "mặc trang phục lịch sự"],
+        ["show respect to the elders", "tỏ lòng kính trọng người lớn tuổi"],
+        ["ask before taking photos", "hỏi trước khi chụp ảnh"]
+      ],
+      "trans": [
+        "Lễ hội diễn ra vào tháng Mười.",
+        "Bạn nên hỏi trước khi chụp ảnh người khác."
+      ],
+      "trans_ans": [
+        "The festival takes place in October.",
+        "You should ask before you take photos of people."
+      ],
+      "write": "Viết email khuyên một người bạn nước ngoài nên và không nên làm gì khi đi một lễ hội (lễ hội Katê trong bài nghe hoặc một lễ hội bạn biết). Cả email 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+      "write_frame": {
+        "open": "Hi Lucas,\n\nI'm so happy you're coming to the festival! Here is some advice for you.",
+        "close": "Have a great time!\n[Tên của bạn]"
+      },
+      "speak": "Nói 30 giây: khuyên một du khách 3 điều nên làm và 2 điều không nên làm khi đi lễ hội ở quê bạn.",
+      "transcript": "Welcome to Discover Viet Nam. Today we visit Ninh Thuan Province for the Kate Festival of the Cham people. It takes place in the seventh month of the Cham calendar, usually around October. People celebrate it to remember their gods and ancestors and to pray for good weather and good harvests. The festival begins with a procession to the old Cham towers. After the ceremony, there are traditional dances with Ginang drums and Saranai trumpets. If you visit, wear polite clothes and stay quiet during the ceremony. Don't climb on the towers, and always ask before you take photos of people.",
+      "questions": [
+        "Lễ hội Katê của người Chăm diễn ra ở đâu, vào khoảng thời gian nào?",
+        "Người ta tổ chức lễ hội để làm gì? Lễ hội có những hoạt động gì?",
+        "Du khách nên và không nên làm gì?"
+      ],
+      "listen_ans": [
+        "Ở Ninh Thuận, vào tháng Bảy lịch Chăm, thường khoảng tháng Mười.",
+        "Tưởng nhớ các vị thần và tổ tiên, cầu mưa thuận gió hoà, mùa màng bội thu; có đám rước lên các tháp Chăm cổ, sau nghi lễ là múa truyền thống với trống Ginăng và kèn Saranai.",
+        "Nên mặc trang phục lịch sự, giữ yên lặng trong lúc làm lễ, hỏi trước khi chụp ảnh người khác; không trèo lên tháp."
+      ]
+    },
+    {
+      "section": "looking_back",
+      "type": "lookingback",
+      "title": "Ôn tập Unit 5",
+      "exercises": [
+        { "q": "We have a family ___ on the first day of Tet.", "options": ["reunion", "ceremony", "offering"], "ans": "reunion" },
+        { "q": "Telling folk tales is a good way to keep our traditions ___.", "options": ["alive", "broken", "practised"], "ans": "alive" },
+        { "q": "This year we will break ___ tradition and go on holiday at Tet.", "options": ["with", "from", "of"], "ans": "with" },
+        { "q": "We usually have ___ dinner together on Sundays.", "options": ["a", "the", "Ø (không dùng mạo từ)"], "ans": "Ø (không dùng mạo từ)" },
+        { "q": "I don't like that restaurant. ___ food there isn't very good.", "options": ["A", "The", "Ø (không dùng mạo từ)"], "ans": "The" },
+        { "q": "Which word has the sound /ŋ/ ?", "options": ["win", "sun", "wing"], "ans": "wing" }
+      ]
+    },
+    {
+      "section": "project",
+      "type": "project",
+      "title": "Dự án: phong tục ở quê em",
+      "intro": "Làm theo nhóm: chọn một phong tục hoặc truyền thống ở quê bạn, tìm hiểu (có thể hỏi bố mẹ, ông bà) rồi báo cáo trước lớp.",
+      "steps": [
+        "Chọn một phong tục hoặc truyền thống ở quê bạn.",
+        "Tìm thông tin theo các câu hỏi: What is the custom / tradition? Who practises it? Where and when do people practise it? What do people do? Why do people practise it?",
+        "Chuẩn bị ảnh hoặc tranh minh hoạ.",
+        "Báo cáo 1–2 phút, ví dụ: In my home town, people… They do it every… because…"
+      ],
+      "can_do": [
+        "use the words about customs and traditions",
+        "say the sounds /n/ and /ŋ/ correctly in words and sentences",
+        "recognise and use the zero article",
+        "give advice",
+        "read about a local festival",
+        "talk about a normal family event that I take part in",
+        "listen about a festival",
+        "write an email to give advice on taking part in a festival"
+      ]
+    }
+  ]
+}

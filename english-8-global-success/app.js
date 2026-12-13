@@ -33,6 +33,8 @@
     skills_1: 'Skills 1', skills_2: 'Skills 2', looking_back: 'Looking Back', project: 'Project', review_language: 'Review – Language', review_skills: 'Review – Skills' };
   function sectionLabel(sec) { return SECTIONS[sec] || ''; }
   function isReviewUnit(id) { return /^R/.test(id); }
+  // Thứ tự Unit/Review theo lộ trình (Object.keys đưa khoá số "1"…"12" lên trước "R1" nên không dùng được).
+  function unitOrder() { var o = []; DAYS.forEach(function (d) { if (o.indexOf(d.unit) < 0) o.push(d.unit); }); return o; }
   function unitLabel(id) { var u = UNITS[id] || {}; return isReviewUnit(id) ? (u.name || id) : 'Unit ' + id + ' · ' + (u.name || ''); }
   function dayKicker(d) { return 'Ngày ' + d.day + ' · ' + (sectionLabel(d.section) || typeLabel(d.type)); }
   function sum(a) { return a.reduce(function (x, y) { return x + y; }, 0); }
@@ -279,7 +281,7 @@
     var c = doneCount(), nx = nextDay();
     var h = '<h1 class="page-title">Lộ trình theo sách</h1><div class="map-sum"><div class="bar" role="progressbar" aria-label="Số ngày đã hoàn thành" aria-valuemin="0" aria-valuemax="' + DAYS.length + '" aria-valuenow="' + c + '">' +
       '<i style="width:' + (c / DAYS.length * 100) + '%"></i></div><b class="num">' + c + '/' + DAYS.length + '</b></div>';
-    Object.keys(UNITS).forEach(function (wk) {
+    unitOrder().forEach(function (wk) {
       var ds = DAYS.filter(function (d) { return d.unit === wk; });
       var dn = ds.filter(function (d) { return S.days[d.day] && S.days[d.day].done; }).length;
       h += '<section class="week" aria-label="' + esc(unitLabel(wk)) + '"><div class="week-h"><b>' + esc(unitLabel(wk)) + '<small>' + esc((UNITS[wk] || {}).name_vi || '') + '</small></b><span class="num">' + dn + '/' + ds.length + '</span></div><div class="grid7 grid-unit">' +

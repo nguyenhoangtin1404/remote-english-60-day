@@ -1,5 +1,5 @@
 /* TỰ SINH từ content/ bằng scripts/build-data.js — đừng sửa tay. */
-window.UNITS = {"1":{"name":"Leisure time","name_vi":"Thời gian rảnh rỗi"},"2":{"name":"Life in the countryside","name_vi":"Cuộc sống ở nông thôn"},"3":{"name":"Teenagers","name_vi":"Tuổi thiếu niên"},"R1":{"name":"Review 1","name_vi":"Ôn tập Unit 1–3"}};
+window.UNITS = {"1":{"name":"Leisure time","name_vi":"Thời gian rảnh rỗi"},"2":{"name":"Life in the countryside","name_vi":"Cuộc sống ở nông thôn"},"3":{"name":"Teenagers","name_vi":"Tuổi thiếu niên"},"4":{"name":"Ethnic groups of Viet Nam","name_vi":"Các dân tộc Việt Nam"},"5":{"name":"Our customs and traditions","name_vi":"Phong tục và truyền thống"},"6":{"name":"Lifestyles","name_vi":"Lối sống"},"R1":{"name":"Review 1","name_vi":"Ôn tập Unit 1–3"},"R2":{"name":"Review 2","name_vi":"Ôn tập Unit 4–6"}};
 window.DAYS = [
  {
   "day": 1,
@@ -1598,5 +1598,1606 @@ window.DAYS = [
   ],
   "write": "Viết đoạn văn 80–100 từ về các hoạt động lúc rảnh của một người trong gia đình bạn: người đó thích làm gì, thường làm cùng ai, vì sao người đó thích những hoạt động ấy. Gợi ý câu mở: In his / her free time, my … likes …",
   "speak": "Nói 45–60 giây (hoặc phỏng vấn một người thân rồi kể lại): Vì sao nhiều người thích sống ở nông thôn? Vì sao có người không thích? Sống ở thành phố có những ưu điểm hoặc nhược điểm gì?"
+ },
+ {
+  "day": 27,
+  "unit": "4",
+  "section": "getting_started",
+  "type": "lesson",
+  "title": "Mình là người dân tộc Mường",
+  "title_en": "I'm from the Muong ethnic group",
+  "phrases": [
+   [
+    "ethnic group",
+    "dân tộc"
+   ],
+   [
+    "ethnic minority",
+    "dân tộc thiểu số"
+   ],
+   [
+    "stilt house",
+    "nhà sàn"
+   ],
+   [
+    "terraced fields",
+    "ruộng bậc thang"
+   ],
+   [
+    "folk dance",
+    "điệu múa dân gian"
+   ],
+   [
+    "musical instrument",
+    "nhạc cụ"
+   ]
+  ],
+  "trans": [
+   "Việt Nam có 54 dân tộc.",
+   "Gia đình tôi sống trong một ngôi nhà sàn.",
+   "Cồng chiêng là nhạc cụ quan trọng của người Mường."
+  ],
+  "trans_ans": [
+   "There are 54 ethnic groups in Viet Nam.",
+   "My family lives in a stilt house.",
+   "Gongs are an important musical instrument of the Muong people."
+  ],
+  "write": "Viết 3–4 câu giới thiệu một dân tộc ở Việt Nam mà bạn biết: họ sống ở đâu, nhà của họ thế nào, họ có điệu múa hay nhạc cụ gì.",
+  "speak": "Nói 30–45 giây: Bạn là người dân tộc nào? Bạn biết gì về một dân tộc thiểu số ở Việt Nam (nơi sống, nhà ở, văn hoá)?",
+  "transcript": "Sam: Hi, I'm Sam. Are you the new student?\nLien: Yes, I'm Lien. I'm from Hoa Binh, and I'm from the Muong ethnic group.\nSam: Is the Muong group very small?\nLien: No, it's one of the largest ethnic minorities in Viet Nam. There are more than one million Muong people.\nSam: Wow. What's your home like?\nLien: My family lives in a wooden stilt house near the forest. From our window, we can see terraced fields.\nSam: That sounds beautiful. What do you do for fun?\nLien: At festivals, we play gongs and do folk dances. Gongs are our most important musical instrument.\nSam: I'd love to see that one day!",
+  "questions": [
+   "Liên đến từ đâu và là người dân tộc nào?",
+   "Nhà của Liên thế nào, từ cửa sổ nhìn thấy gì?",
+   "Vào dịp lễ hội người Mường làm gì? Nhạc cụ quan trọng nhất của họ là gì?"
+  ],
+  "listen_ans": [
+   "Từ Hoà Bình, dân tộc Mường (một trong những dân tộc thiểu số đông nhất, hơn một triệu người).",
+   "Nhà sàn bằng gỗ gần rừng; nhìn thấy ruộng bậc thang.",
+   "Đánh cồng chiêng và múa dân gian; cồng chiêng là nhạc cụ quan trọng nhất."
+  ]
+ },
+ {
+  "day": 28,
+  "unit": "4",
+  "section": "closer_look_1",
+  "type": "lesson",
+  "title": "Lối sống của các dân tộc",
+  "title_en": "The lifestyle of ethnic groups",
+  "phrases": [
+   [
+    "communal house",
+    "nhà rông, nhà sinh hoạt cộng đồng"
+   ],
+   [
+    "raise livestock",
+    "chăn nuôi gia súc, gia cầm"
+   ],
+   [
+    "weave clothing",
+    "dệt vải may quần áo"
+   ],
+   [
+    "unique features",
+    "những nét độc đáo"
+   ],
+   [
+    "bamboo flute",
+    "sáo trúc"
+   ],
+   [
+    "wooden statue",
+    "tượng gỗ"
+   ]
+  ],
+  "trans": [
+   "Nhà rông là nơi dân làng hội họp.",
+   "Phụ nữ trong làng dệt vải may quần áo.",
+   "Mỗi dân tộc có những nét độc đáo riêng."
+  ],
+  "trans_ans": [
+   "The communal house is where the villagers hold meetings.",
+   "The women in the village weave clothing.",
+   "Each ethnic group has its own unique features."
+  ],
+  "pron": {
+   "sounds": [
+    "/k/",
+    "/g/"
+   ],
+   "words": [
+    [
+     "communal",
+     0
+    ],
+    [
+     "gong",
+     1
+    ],
+    [
+     "culture",
+     0
+    ],
+    [
+     "group",
+     1
+    ],
+    [
+     "kitchen",
+     0
+    ],
+    [
+     "garden",
+     1
+    ],
+    [
+     "folk",
+     0
+    ],
+    [
+     "goat",
+     1
+    ],
+    [
+     "cow",
+     0
+    ],
+    [
+     "tiger",
+     1
+    ]
+   ],
+   "sentences": [
+    "The group gathered in the garden to play the gongs.",
+    "We cook cakes in the kitchen for the folk festival."
+   ]
+  },
+  "write": "Viết 4 câu về đời sống của một dân tộc thiểu số (nhà rông, dệt vải, chăn nuôi, nhạc cụ…), dùng ít nhất 3 cụm hôm nay.",
+  "speak": "Nói 30–45 giây: kể về một chuyến đi (thật hoặc tưởng tượng) đến một bản làng dân tộc: bạn đã thấy những gì?",
+  "transcript": "Hi, I'm Bao. Last summer, my class visited a Bahnar village in Kon Tum. The first thing we saw was the communal house. It is very tall, with a roof shaped like an axe. The villagers hold meetings and festivals there. Inside, there were wooden statues and a set of gongs. An old man played the bamboo flute for us. The women in the village weave clothing with bright red and black patterns. Each family also raises livestock like pigs, chickens and cows. I learnt that every ethnic group has its own unique features. I want to go back there next year.",
+  "questions": [
+   "Lớp của Bảo đã đến đâu? Thứ đầu tiên các bạn thấy trông thế nào?",
+   "Bên trong nhà rông có gì? Một cụ ông đã làm gì?",
+   "Phụ nữ và các gia đình trong làng làm gì?"
+  ],
+  "listen_ans": [
+   "Một làng người Ba Na ở Kon Tum; nhà rông rất cao, mái hình lưỡi rìu, là nơi họp và tổ chức lễ hội.",
+   "Tượng gỗ và một bộ cồng chiêng; một cụ ông thổi sáo trúc cho các bạn nghe.",
+   "Phụ nữ dệt vải hoa văn đỏ đen; các gia đình nuôi lợn, gà, bò."
+  ]
+ },
+ {
+  "day": 29,
+  "unit": "4",
+  "section": "closer_look_2",
+  "type": "lesson",
+  "title": "Câu hỏi Yes/No, Wh- và danh từ đếm được, không đếm được",
+  "title_en": "Questions; countable and uncountable nouns",
+  "phrases": [
+   [
+    "How many ethnic groups are there?",
+    "Có bao nhiêu dân tộc?"
+   ],
+   [
+    "How much land do they have?",
+    "Họ có bao nhiêu đất?"
+   ],
+   [
+    "Which festival do you like?",
+    "Bạn thích lễ hội nào?"
+   ],
+   [
+    "a few crops",
+    "một vài loại cây trồng"
+   ],
+   [
+    "a little rice",
+    "một ít gạo"
+   ],
+   [
+    "not much land",
+    "không nhiều đất"
+   ]
+  ],
+  "grammar": {
+   "title": "Câu hỏi và danh từ đếm được / không đếm được",
+   "rules": [
+    "Câu hỏi Yes/No: đưa be hoặc trợ động từ lên trước chủ ngữ: Are they harvesting rice? Did you attend the festival?",
+    "Câu hỏi Wh-: từ để hỏi + trợ động từ + chủ ngữ + động từ: Where do the Hmong live? Dùng Which khi chọn trong số lựa chọn có sẵn.",
+    "Danh từ đếm được: dùng a/an, many, a few, How many: a few houses, many groups.",
+    "Danh từ không đếm được: không dùng a/an, không thêm -s; dùng much, a little, How much: a little rice, not much land."
+   ],
+   "examples": [
+    "Did you visit the Ede's Harvest Festival last year?",
+    "How many people live in your village?",
+    "They only have a little land, so they grow a few crops."
+   ]
+  },
+  "trans": [
+   "Bạn có tham dự lễ hội năm ngoái không?",
+   "Ở Việt Nam có bao nhiêu dân tộc?",
+   "Họ chỉ có một ít đất nên họ trồng một vài loại cây."
+  ],
+  "trans_ans": [
+   "Did you attend the festival last year?",
+   "How many ethnic groups are there in Viet Nam?",
+   "They only have a little land, so they grow a few crops."
+  ],
+  "write": "Viết 4 câu hỏi (2 câu Yes/No, 2 câu Wh-) để phỏng vấn một bạn về quê của bạn ấy, rồi tự trả lời; dùng ít nhất một lần many / much / a few / a little.",
+  "speak": "Nói 30–45 giây: kể về quê bạn, trả lời các câu hỏi: How many people live there? How much land do they have? What do they grow?",
+  "transcript": "Lucy: Phong, did you enjoy your trip to Sa Pa?\nPhong: Yes, I did! We stayed with a Hmong family for three nights.\nLucy: How many people were there in the family?\nPhong: Seven. The grandparents, the parents and three children.\nLucy: What did they grow?\nPhong: Corn and a few vegetables. They don't have much land because the village is on a mountain.\nLucy: Which part of the trip did you like best?\nPhong: The market. Women sell beautiful clothing there, and I bought a little honey for my mum.\nLucy: Do they speak Vietnamese?\nPhong: Yes, most of them do, and they speak Hmong at home.",
+  "questions": [
+   "Phong đã ở đâu, với ai, bao lâu?",
+   "Gia đình đó có mấy người? Họ trồng gì, vì sao không có nhiều đất?",
+   "Phong thích phần nào nhất của chuyến đi? Bạn ấy đã mua gì?"
+  ],
+  "listen_ans": [
+   "Ở Sa Pa, với một gia đình người Mông, ba đêm.",
+   "Bảy người; trồng ngô và một vài loại rau; ít đất vì làng ở trên núi.",
+   "Phiên chợ (phụ nữ bán quần áo đẹp); mua một ít mật ong cho mẹ."
+  ]
+ },
+ {
+  "day": 30,
+  "unit": "4",
+  "section": "communication",
+  "type": "lesson",
+  "title": "Nêu ý kiến",
+  "title_en": "Giving opinions",
+  "phrases": [
+   [
+    "What do you think about life in the mountains?",
+    "Bạn nghĩ sao về cuộc sống ở vùng núi?"
+   ],
+   [
+    "In my opinion,",
+    "Theo ý kiến của mình,"
+   ],
+   [
+    "I think it's very interesting.",
+    "Mình nghĩ điều đó rất thú vị."
+   ],
+   [
+    "To my way of thinking,",
+    "Theo cách nghĩ của mình,"
+   ],
+   [
+    "I agree with you.",
+    "Mình đồng ý với bạn."
+   ],
+   [
+    "I don't think so.",
+    "Mình không nghĩ vậy."
+   ]
+  ],
+  "trans": [
+   "Bạn nghĩ sao về cuộc sống ở vùng núi?",
+   "Theo mình, sống gần thiên nhiên rất tốt cho sức khoẻ."
+  ],
+  "trans_ans": [
+   "What do you think about life in the mountains?",
+   "In my opinion, living close to nature is very good for our health."
+  ],
+  "write": "Viết một đoạn hội thoại 4–6 lượt: hai bạn hỏi và nêu ý kiến về một chủ đề (chơi trò chơi dân gian, sống gần thiên nhiên); có một lần đồng ý và một lần không đồng ý.",
+  "speak": "Hỏi và nêu ý kiến (với bạn, người thân hoặc tự nói cả hai vai) về 2 chủ đề: chơi trò chơi dân gian; sống gần thiên nhiên. Sau đó kể 2 điều bạn nhớ về người Ê Đê trong bài nghe.",
+  "transcript": "Today we learn about the Ede, an ethnic group in the Central Highlands. There are nearly four hundred thousand Ede people, and most of them live in Dak Lak Province. Traditionally, they live in long stilt houses, and some houses are dozens of metres long. Several families from the mother's side live together in one long house. In Ede families, women play a very important role, and children usually take their mother's family name. Today, many Ede people grow coffee and pepper, raise livestock and weave clothing. Their gong music is part of the Space of Gong Culture, which UNESCO recognises.",
+  "questions": [
+   "Người Ê Đê sống ở đâu, có khoảng bao nhiêu người?",
+   "Nhà truyền thống của họ thế nào, ai sống chung trong một nhà?",
+   "Phụ nữ có vai trò gì? Ngày nay người Ê Đê làm những nghề gì?"
+  ],
+  "listen_ans": [
+   "Ở Tây Nguyên, phần lớn ở tỉnh Đắk Lắk; gần bốn trăm nghìn người.",
+   "Nhà sàn dài, có nhà dài hàng chục mét; nhiều gia đình bên họ mẹ sống chung.",
+   "Phụ nữ giữ vai trò rất quan trọng, con thường mang họ mẹ; trồng cà phê, hồ tiêu, chăn nuôi và dệt vải."
+  ]
+ },
+ {
+  "day": 31,
+  "unit": "4",
+  "section": "skills_1",
+  "type": "lesson",
+  "title": "Đọc: nhà sàn",
+  "title_en": "Reading about stilt houses",
+  "phrases": [
+   [
+    "be made of wood and bamboo",
+    "được làm bằng gỗ và tre"
+   ],
+   [
+    "stand on strong posts",
+    "đứng trên những cây cột chắc chắn"
+   ],
+   [
+    "climb the staircase",
+    "leo cầu thang"
+   ],
+   [
+    "sit around the open fire",
+    "ngồi quanh bếp lửa"
+   ],
+   [
+    "keep people safe from floods",
+    "giữ an toàn cho con người khỏi lũ lụt"
+   ],
+   [
+    "one big open space",
+    "một không gian rộng, mở"
+   ]
+  ],
+  "trans": [
+   "Ngôi nhà được làm bằng gỗ và tre.",
+   "Cả gia đình ngồi quanh bếp lửa."
+  ],
+  "trans_ans": [
+   "The house is made of wood and bamboo.",
+   "The whole family sits around the open fire."
+  ],
+  "reading": "Last spring, my family spent a night in a Thai stilt house in Mai Chau. The house was made of wood and bamboo, and its roof was covered with palm leaves. It stood on about thirty strong posts, two metres above the ground. Our host told us that stilt houses keep people safe from floods and wild animals. They also stay cool in summer.\nWe climbed a wooden staircase to go inside. There were no walls between the rooms, just one big open space. In the middle, there was an open fire. In the evening, the whole family sat around it, cooked dinner and talked with us.\nUnder the house, the family kept firewood, farm tools and a few chickens. I slept on a mat on the bamboo floor, and I could hear the stream all night. It was the most peaceful night of my life!",
+  "transcript": "Last spring, my family spent a night in a Thai stilt house in Mai Chau. The house was made of wood and bamboo, and its roof was covered with palm leaves. It stood on about thirty strong posts, two metres above the ground. Our host told us that stilt houses keep people safe from floods and wild animals. They also stay cool in summer.\nWe climbed a wooden staircase to go inside. There were no walls between the rooms, just one big open space. In the middle, there was an open fire. In the evening, the whole family sat around it, cooked dinner and talked with us.\nUnder the house, the family kept firewood, farm tools and a few chickens. I slept on a mat on the bamboo floor, and I could hear the stream all night. It was the most peaceful night of my life!",
+  "questions": [
+   "Ngôi nhà sàn được làm bằng gì, đứng trên bao nhiêu cột, cao bao nhiêu?",
+   "Vì sao người ta làm nhà sàn?",
+   "Giữa nhà có gì, buổi tối gia đình làm gì? Dưới gầm nhà để những gì?"
+  ],
+  "listen_ans": [
+   "Bằng gỗ và tre, mái lợp lá cọ; khoảng 30 cột chắc chắn, cao hai mét so với mặt đất.",
+   "Để an toàn khỏi lũ lụt và thú dữ; nhà sàn cũng mát vào mùa hè.",
+   "Bếp lửa; cả nhà ngồi quanh nấu bữa tối và trò chuyện; dưới gầm để củi, nông cụ và vài con gà."
+  ],
+  "write": "Trả lời bằng 2–3 câu: Nhà bạn thuộc kiểu nhà gì (căn hộ, nhà phố, nhà sàn…)? Nhà làm bằng vật liệu gì?",
+  "speak": "Nói 45–60 giây về ngôi nhà bạn đang sống: What type of home do you live in? What is it made of? What is the most important part of your home? What do you do there?"
+ },
+ {
+  "day": 32,
+  "unit": "4",
+  "section": "skills_2",
+  "type": "lesson",
+  "title": "Nghe và viết: trẻ em dân tộc thiểu số giúp gia đình",
+  "title_en": "The life of minority children",
+  "phrases": [
+   [
+    "help their families",
+    "giúp đỡ gia đình"
+   ],
+   [
+    "look after younger brothers and sisters",
+    "trông các em"
+   ],
+   [
+    "collect firewood",
+    "nhặt củi"
+   ],
+   [
+    "catch fish",
+    "bắt cá"
+   ],
+   [
+    "learn folk songs",
+    "học hát dân ca"
+   ],
+   [
+    "go to a boarding school",
+    "học ở trường nội trú"
+   ]
+  ],
+  "trans": [
+   "Tôi giúp bố mẹ trông em.",
+   "Ngày càng nhiều trẻ em được đi học."
+  ],
+  "trans_ans": [
+   "I help my parents look after my younger brother (or: sister).",
+   "More and more children go to school."
+  ],
+  "write": "Viết đoạn văn kể những việc bạn làm để giúp gia đình. Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+  "write_frame": {
+   "open": "I always try to help my family at home. Here are some things I do.",
+   "close": "I'm happy that I can help my family."
+  },
+  "speak": "Nói 30 giây: Bạn làm những việc gì để giúp gia đình? Bạn thích việc nào nhất?",
+  "transcript": "Host: Mr Kien, you teach at a boarding school in Lai Chau. How do minority children help their families?\nMr Kien: They start helping when they are about seven. Girls often cook, look after their younger brothers and sisters and learn to weave. Boys collect firewood, catch fish and take the buffaloes to the fields.\nHost: Do they still learn their traditions?\nMr Kien: Yes. In the evenings, their grandparents tell them old stories and teach them folk songs.\nHost: And what about school?\nMr Kien: More and more children go to school now. Our school had two hundred students five years ago. Now it has over five hundred!",
+  "questions": [
+   "Trẻ em dân tộc thiểu số bắt đầu giúp gia đình từ khoảng mấy tuổi? Con gái làm những việc gì?",
+   "Con trai làm những việc gì? Trẻ em học truyền thống bằng cách nào?",
+   "Số học sinh ở trường của thầy Kiên thay đổi thế nào?"
+  ],
+  "listen_ans": [
+   "Khoảng 7 tuổi; con gái nấu ăn, trông em và học dệt vải.",
+   "Nhặt củi, bắt cá, dắt trâu ra đồng; buổi tối ông bà kể chuyện cổ và dạy hát dân ca.",
+   "Tăng: 5 năm trước có 200 học sinh, nay hơn 500."
+  ]
+ },
+ {
+  "day": 33,
+  "unit": "4",
+  "section": "looking_back",
+  "type": "lookingback",
+  "title": "Ôn tập Unit 4",
+  "exercises": [
+   {
+    "q": "The ___ is where the villagers hold meetings and festivals.",
+    "options": [
+     "communal house",
+     "stilt house",
+     "terraced field"
+    ],
+    "ans": "communal house"
+   },
+   {
+    "q": "Many families in the mountains ___ livestock like pigs and cows.",
+    "options": [
+     "raise",
+     "weave",
+     "overlook"
+    ],
+    "ans": "raise"
+   },
+   {
+    "q": "There are 54 ___ groups in Viet Nam.",
+    "options": [
+     "ethnic",
+     "minority",
+     "folk"
+    ],
+    "ans": "ethnic"
+   },
+   {
+    "q": "___ ethnic groups live in the Central Highlands?",
+    "options": [
+     "How many",
+     "How much",
+     "Which"
+    ],
+    "ans": "How many"
+   },
+   {
+    "q": "There isn't ___ land for growing crops in the mountains.",
+    "options": [
+     "much",
+     "many",
+     "a few"
+    ],
+    "ans": "much"
+   },
+   {
+    "q": "Which word begins with the sound /g/ ?",
+    "options": [
+     "culture",
+     "gong",
+     "kitchen"
+    ],
+    "ans": "gong"
+   }
+  ]
+ },
+ {
+  "day": 34,
+  "unit": "4",
+  "section": "project",
+  "type": "project",
+  "title": "Dự án: poster về một dân tộc",
+  "intro": "Làm theo nhóm: chọn một dân tộc ở Việt Nam mà nhóm quan tâm nhất, tìm hiểu rồi làm poster giới thiệu trước lớp.",
+  "steps": [
+   "Chọn một dân tộc và tìm thông tin về: nơi sống (nhà ở, bản làng), kinh tế (nghề nghiệp), văn hoá truyền thống (lễ hội, trang phục, nhạc cụ, món ăn).",
+   "Tìm 2–3 bức ảnh hoặc tự vẽ minh hoạ.",
+   "Làm poster, mỗi mục viết 1–2 câu tiếng Anh.",
+   "Giới thiệu 1–2 phút, ví dụ: The … people live in… They grow… Their traditional culture includes…"
+  ],
+  "can_do": [
+   "use the words about the lifestyle of ethnic groups",
+   "say the sounds /k/ and /g/ correctly in words and sentences",
+   "recognise and use Yes/No and Wh-questions, and countable and uncountable nouns",
+   "give opinions",
+   "read about stilt houses",
+   "talk about the type of home I live in",
+   "listen about the life of minority children",
+   "write a paragraph about the things I do to help my family"
+  ]
+ },
+ {
+  "day": 35,
+  "unit": "5",
+  "section": "getting_started",
+  "type": "lesson",
+  "title": "Tết sắp đến rồi!",
+  "title_en": "Tet is coming!",
+  "phrases": [
+   [
+    "ornamental tree",
+    "cây cảnh"
+   ],
+   [
+    "peach blossoms",
+    "hoa đào"
+   ],
+   [
+    "blooming flowers",
+    "hoa đang nở"
+   ],
+   [
+    "make offerings",
+    "dâng lễ vật, cúng"
+   ],
+   [
+    "chase away bad luck",
+    "xua đuổi điều xui xẻo"
+   ],
+   [
+    "pray for a lucky new year",
+    "cầu một năm mới may mắn"
+   ]
+  ],
+  "trans": [
+   "Người miền Bắc thích hoa đào vào dịp Tết.",
+   "Chúng tôi dâng lễ vật lên tổ tiên.",
+   "Mọi người cầu một năm mới may mắn."
+  ],
+  "trans_ans": [
+   "People in the north love peach blossoms at Tet.",
+   "We make offerings to our ancestors.",
+   "People pray for a lucky new year."
+  ],
+  "write": "Viết 3–4 câu kể gia đình bạn chuẩn bị Tết thế nào: mua hoa hay cây cảnh gì, trang trí nhà ra sao, làm những việc gì.",
+  "speak": "Nói 30–45 giây: Trước Tết gia đình bạn thường làm gì? Bạn thích việc nào nhất?",
+  "transcript": "Hana: Khoa, why is the market so crowded today?\nKhoa: Tet is coming! Everyone is buying flowers and ornamental trees for their homes.\nHana: Those pink flowers are lovely. What are they?\nKhoa: They're peach blossoms. People in the north love them. In the south, people prefer yellow apricot blossoms.\nHana: And what are those little trees with orange fruits?\nKhoa: Kumquat trees. We put one in the living room for good luck.\nHana: What else do you do before Tet?\nKhoa: We clean the house and make offerings to our ancestors. We also hang red decorations to chase away bad luck. On New Year's Eve, we pray for a lucky new year.",
+  "questions": [
+   "Vì sao chợ hôm nay đông?",
+   "Người miền Bắc và miền Nam thích hoa gì vào dịp Tết? Cây quất để làm gì?",
+   "Trước Tết và đêm Giao thừa gia đình Khoa làm những gì?"
+  ],
+  "listen_ans": [
+   "Vì Tết sắp đến, mọi người mua hoa và cây cảnh về nhà.",
+   "Miền Bắc thích hoa đào, miền Nam thích hoa mai vàng; đặt cây quất trong phòng khách để lấy may.",
+   "Dọn nhà, dâng lễ vật lên tổ tiên, treo đồ trang trí màu đỏ để xua điều xui; đêm Giao thừa cầu một năm mới may mắn."
+  ]
+ },
+ {
+  "day": 36,
+  "unit": "5",
+  "section": "closer_look_1",
+  "type": "lesson",
+  "title": "Phong tục và truyền thống",
+  "title_en": "Customs and traditions",
+  "phrases": [
+   [
+    "family reunion",
+    "buổi đoàn tụ gia đình"
+   ],
+   [
+    "wedding ceremony",
+    "lễ cưới"
+   ],
+   [
+    "keep a tradition alive",
+    "giữ gìn một truyền thống"
+   ],
+   [
+    "break with tradition",
+    "phá lệ, không theo truyền thống"
+   ],
+   [
+    "practise a custom",
+    "giữ, thực hành một phong tục"
+   ],
+   [
+    "traditionally",
+    "theo truyền thống"
+   ]
+  ],
+  "trans": [
+   "Theo truyền thống, chúng tôi đoàn tụ gia đình vào mùng Một Tết.",
+   "Năm nay gia đình bạn tôi phá lệ, đi du lịch dịp Tết.",
+   "Chúng ta nên giữ gìn các truyền thống."
+  ],
+  "trans_ans": [
+   "Traditionally, we have a family reunion on the first day of Tet.",
+   "This year my friend's family broke with tradition and went on holiday at Tet.",
+   "We should keep our traditions alive."
+  ],
+  "pron": {
+   "sounds": [
+    "/n/",
+    "/ŋ/"
+   ],
+   "words": [
+    [
+     "win",
+     0
+    ],
+    [
+     "wing",
+     1
+    ],
+    [
+     "ran",
+     0
+    ],
+    [
+     "rang",
+     1
+    ],
+    [
+     "sun",
+     0
+    ],
+    [
+     "sung",
+     1
+    ],
+    [
+     "ten",
+     0
+    ],
+    [
+     "long",
+     1
+    ],
+    [
+     "clean",
+     0
+    ],
+    [
+     "spring",
+     1
+    ]
+   ],
+   "sentences": [
+    "We clean the kitchen and sing songs in spring.",
+    "Ten young men ran along the long river bank."
+   ]
+  },
+  "write": "Viết 4 câu về phong tục của gia đình bạn: một phong tục gia đình giữ gìn, và một lần gia đình bạn (hoặc người bạn biết) phá lệ.",
+  "speak": "Nói 30–45 giây: kể một phong tục gia đình bạn luôn giữ (vào dịp Tết, ngày giỗ, sinh nhật…) và vì sao nó quan trọng.",
+  "transcript": "Hi, I'm Hanh. My family practises many customs. Traditionally, we have a big family reunion on the first day of Tet. All my uncles, aunts and cousins come to my grandparents' house, and we wish them longevity. Last year, my oldest cousin had her wedding ceremony in our village. It followed the old customs: the groom's family brought gifts in red boxes. But some families now break with tradition. My friend's family went on holiday to Phu Quoc during Tet instead of staying at home. I think it's fine, but I hope we will keep our traditions alive, like making banh chung together.",
+  "questions": [
+   "Vào mùng Một Tết gia đình Hạnh làm gì?",
+   "Lễ cưới của chị họ Hạnh theo phong tục nào?",
+   "Gia đình bạn của Hạnh đã phá lệ thế nào? Hạnh mong điều gì?"
+  ],
+  "listen_ans": [
+   "Đoàn tụ lớn ở nhà ông bà, chúc ông bà sống lâu.",
+   "Theo phong tục cũ: nhà trai mang lễ vật trong những chiếc hộp đỏ.",
+   "Đi du lịch Phú Quốc dịp Tết thay vì ở nhà; Hạnh mong mọi người giữ gìn truyền thống, như cùng nhau gói bánh chưng."
+  ]
+ },
+ {
+  "day": 37,
+  "unit": "5",
+  "section": "closer_look_2",
+  "type": "lesson",
+  "title": "Không dùng mạo từ (zero article)",
+  "title_en": "Zero article",
+  "phrases": [
+   [
+    "have breakfast",
+    "ăn sáng"
+   ],
+   [
+    "on Sundays",
+    "vào các ngày Chủ nhật"
+   ],
+   [
+    "in October",
+    "vào tháng Mười"
+   ],
+   [
+    "go by air",
+    "đi bằng máy bay"
+   ],
+   [
+    "Hard work is important.",
+    "Sự chăm chỉ là điều quan trọng."
+   ],
+   [
+    "Children love lucky money.",
+    "Trẻ em rất thích tiền lì xì."
+   ]
+  ],
+  "grammar": {
+   "title": "Zero article: khi nào không dùng a / an / the",
+   "rules": [
+    "Danh từ không đếm được hoặc danh từ trừu tượng khi nói chung: Hard work is important. Music makes me happy.",
+    "Danh từ đếm được số nhiều khi nói chung: Children love lucky money.",
+    "Tên phần lớn quốc gia, thành phố; bữa ăn, ngày, tháng, dịp lễ: in Japan, have lunch, on Monday, in May, at Tet.",
+    "Phương tiện đi lại sau by: by bus, by train, by air.",
+    "Nhưng dùng the khi danh từ đã xác định, và với một số tên nước: The food at that restaurant isn't good. the UK, the USA."
+   ],
+   "examples": [
+    "We have dinner together on Sundays.",
+    "My cousins went to Can Tho by air in October."
+   ]
+  },
+  "trans": [
+   "Chúng tôi ăn sáng ở nhà vào các ngày Chủ nhật.",
+   "Trẻ em rất thích tiền lì xì.",
+   "Năm ngoái chúng tôi đi Cần Thơ bằng máy bay."
+  ],
+  "trans_ans": [
+   "We have breakfast at home on Sundays.",
+   "Children love lucky money.",
+   "Last year we went to Can Tho by air."
+  ],
+  "write": "Viết 4 câu về một ngày lễ gia đình bạn tổ chức (Tết, Trung thu…), trong đó ít nhất 3 chỗ không dùng mạo từ (bữa ăn, thứ, tháng, by + phương tiện, danh từ chung).",
+  "speak": "Nói 30–45 giây về Tết Trung thu ở nhà bạn: khi nào, ăn gì, làm gì, đi đâu và đi bằng gì.",
+  "transcript": "Ben: Mai, what do children in Viet Nam do at Mid-Autumn?\nMai: We carry lanterns and watch lion dances. My grandma says Mid-Autumn is a festival for children.\nBen: When is it?\nMai: On the fifteenth day of the eighth lunar month, usually in September.\nBen: Do you eat special food?\nMai: Yes, mooncakes. Mooncakes are sweet, and people often give them as gifts.\nBen: In Korea, people celebrate Chuseok at the same time. My family travels to Busan by train to visit my grandparents.\nMai: That sounds lovely. Family is really important in Asian cultures.",
+  "questions": [
+   "Trẻ em Việt Nam làm gì vào dịp Trung thu?",
+   "Trung thu vào ngày nào? Người ta ăn và tặng nhau gì?",
+   "Ở Hàn Quốc người ta đón lễ gì cùng thời điểm? Gia đình Ben đi đâu, bằng gì?"
+  ],
+  "listen_ans": [
+   "Rước đèn và xem múa lân; Trung thu là tết của thiếu nhi.",
+   "Ngày 15 tháng 8 âm lịch, thường vào tháng Chín; ăn và tặng bánh trung thu.",
+   "Lễ Chuseok; gia đình Ben đi tàu hoả đến Busan thăm ông bà."
+  ]
+ },
+ {
+  "day": 38,
+  "unit": "5",
+  "section": "communication",
+  "type": "lesson",
+  "title": "Đưa ra lời khuyên",
+  "title_en": "Giving advice",
+  "phrases": [
+   [
+    "You should take off your shoes.",
+    "Bạn nên cởi giày."
+   ],
+   [
+    "You shouldn't point at people.",
+    "Bạn không nên chỉ tay vào người khác."
+   ],
+   [
+    "It's a good idea to bring a small gift.",
+    "Mang theo một món quà nhỏ là ý hay."
+   ],
+   [
+    "Perhaps you should wait for the host.",
+    "Có lẽ bạn nên đợi chủ nhà."
+   ],
+   [
+    "Don't stick your chopsticks in the rice.",
+    "Đừng cắm đũa vào bát cơm."
+   ],
+   [
+    "Thanks. I'll remember that.",
+    "Cảm ơn, mình sẽ nhớ."
+   ]
+  ],
+  "trans": [
+   "Bạn nên cởi giày trước khi vào nhà.",
+   "Mang theo một món quà nhỏ là một ý hay."
+  ],
+  "trans_ans": [
+   "You should take off your shoes before you go into the house.",
+   "It's a good idea to bring a small gift."
+  ],
+  "write": "Viết một đoạn hội thoại 4–6 lượt: một người bạn nước ngoài sắp đến nhà bạn ăn Tết; bạn khuyên bạn ấy nên và không nên làm gì.",
+  "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai): khuyên một người bạn nước ngoài trong 2 tình huống: đi thăm chùa; đến ăn cơm ở một gia đình Việt Nam. Sau đó kể phong tục gia đình của một bạn trong bài nghe.",
+  "transcript": "Kenji, 14, Japan: In my family, we eat dinner together every evening. Before eating, we say itadakimasu, which means thank you for the food. We never start eating before everyone says it.\nSophie, 13, France: Every Sunday, my whole family has a long lunch at my grandma's house. It often lasts three hours, and we talk about everything!\nTuan, 14, Viet Nam: On the first morning of Tet, my family visits a pagoda to pray for good luck. Then we give lucky money to the younger children in the family.",
+  "questions": [
+   "Gia đình Kenji có phong tục gì trước bữa tối?",
+   "Gia đình Sophie làm gì vào mỗi Chủ nhật?",
+   "Sáng mùng Một Tết gia đình Tuấn làm gì?"
+  ],
+  "listen_ans": [
+   "Cả nhà ăn tối cùng nhau, nói itadakimasu (cảm ơn vì bữa ăn) trước khi ăn, không ai ăn trước khi mọi người nói xong.",
+   "Ăn bữa trưa dài ở nhà bà, thường kéo dài ba tiếng.",
+   "Đi chùa cầu may, rồi lì xì cho các em nhỏ trong gia đình."
+  ]
+ },
+ {
+  "day": 39,
+  "unit": "5",
+  "section": "skills_1",
+  "type": "lesson",
+  "title": "Đọc: một lễ hội địa phương",
+  "title_en": "Reading about a local festival",
+  "phrases": [
+   [
+    "hold a festival",
+    "tổ chức lễ hội"
+   ],
+   [
+    "a procession",
+    "một đám rước"
+   ],
+   [
+    "traditional costumes",
+    "trang phục truyền thống"
+   ],
+   [
+    "gather in the yard",
+    "tụ họp ở sân"
+   ],
+   [
+    "sing folk songs",
+    "hát dân ca"
+   ],
+   [
+    "bring people together",
+    "gắn kết mọi người"
+   ]
+  ],
+  "trans": [
+   "Làng tôi tổ chức lễ hội vào mùng Sáu Tết.",
+   "Lễ hội gắn kết mọi người với nhau."
+  ],
+  "trans_ans": [
+   "My village holds a festival on the sixth day of Tet.",
+   "The festival brings people together."
+  ],
+  "reading": "I live in a village in Bac Ninh Province. Every year, on the sixth day of Tet, my village holds a festival at the communal house. It is the day everyone waits for.\nIn the morning, there is a procession. Young men carry a palanquin from the communal house to the river, and the elders walk behind them in traditional costumes. After that, people gather in the yard to watch wrestling matches. The winners receive red scarves and small prizes.\nIn the afternoon, the most beautiful part begins. Men and women in traditional clothes sing quan ho folk songs on boats on the village lake. Visitors stand on the banks and listen.\nFor me, the festival is not only fun. It brings people together, and it helps us keep our village's traditions alive.",
+  "transcript": "I live in a village in Bac Ninh Province. Every year, on the sixth day of Tet, my village holds a festival at the communal house. It is the day everyone waits for.\nIn the morning, there is a procession. Young men carry a palanquin from the communal house to the river, and the elders walk behind them in traditional costumes. After that, people gather in the yard to watch wrestling matches. The winners receive red scarves and small prizes.\nIn the afternoon, the most beautiful part begins. Men and women in traditional clothes sing quan ho folk songs on boats on the village lake. Visitors stand on the banks and listen.\nFor me, the festival is not only fun. It brings people together, and it helps us keep our village's traditions alive.",
+  "questions": [
+   "Lễ hội diễn ra khi nào, ở đâu?",
+   "Buổi sáng có những hoạt động gì? Người thắng nhận được gì?",
+   "Buổi chiều có gì? Vì sao lễ hội quan trọng với tác giả?"
+  ],
+  "listen_ans": [
+   "Mùng Sáu Tết, ở đình làng (một làng ở Bắc Ninh).",
+   "Đám rước kiệu từ đình ra sông, các cụ mặc trang phục truyền thống đi sau; xem đấu vật, người thắng nhận khăn đỏ và giải nhỏ.",
+   "Hát quan họ trên thuyền ở hồ làng; lễ hội gắn kết mọi người và giữ gìn truyền thống của làng."
+  ],
+  "write": "Trả lời bằng 2–3 câu: Quê bạn (hoặc nơi bạn sống) có lễ hội nào? Lễ hội diễn ra khi nào và có hoạt động gì?",
+  "speak": "Nói 45–60 giây về một sự kiện gia đình bạn thường tham gia (sinh nhật, đám cưới, ngày giỗ…): What family event is it? Where is it held? Who joins it? What do you do? Do you like it?"
+ },
+ {
+  "day": 40,
+  "unit": "5",
+  "section": "skills_2",
+  "type": "lesson",
+  "title": "Nghe và viết email: lời khuyên khi đi lễ hội",
+  "title_en": "Advice for taking part in a festival",
+  "phrases": [
+   [
+    "take place",
+    "diễn ra"
+   ],
+   [
+    "remember their ancestors",
+    "tưởng nhớ tổ tiên"
+   ],
+   [
+    "pray for good harvests",
+    "cầu mùa màng bội thu"
+   ],
+   [
+    "wear polite clothes",
+    "mặc trang phục lịch sự"
+   ],
+   [
+    "show respect to the elders",
+    "tỏ lòng kính trọng người lớn tuổi"
+   ],
+   [
+    "ask before taking photos",
+    "hỏi trước khi chụp ảnh"
+   ]
+  ],
+  "trans": [
+   "Lễ hội diễn ra vào tháng Mười.",
+   "Bạn nên hỏi trước khi chụp ảnh người khác."
+  ],
+  "trans_ans": [
+   "The festival takes place in October.",
+   "You should ask before you take photos of people."
+  ],
+  "write": "Viết email khuyên một người bạn nước ngoài nên và không nên làm gì khi đi một lễ hội (lễ hội Katê trong bài nghe hoặc một lễ hội bạn biết). Cả email 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+  "write_frame": {
+   "open": "Hi Lucas,\n\nI'm so happy you're coming to the festival! Here is some advice for you.",
+   "close": "Have a great time!\n[Tên của bạn]"
+  },
+  "speak": "Nói 30 giây: khuyên một du khách 3 điều nên làm và 2 điều không nên làm khi đi lễ hội ở quê bạn.",
+  "transcript": "Welcome to Discover Viet Nam. Today we visit Ninh Thuan Province for the Kate Festival of the Cham people. It takes place in the seventh month of the Cham calendar, usually around October. People celebrate it to remember their gods and ancestors and to pray for good weather and good harvests. The festival begins with a procession to the old Cham towers. After the ceremony, there are traditional dances with Ginang drums and Saranai trumpets. If you visit, wear polite clothes and stay quiet during the ceremony. Don't climb on the towers, and always ask before you take photos of people.",
+  "questions": [
+   "Lễ hội Katê của người Chăm diễn ra ở đâu, vào khoảng thời gian nào?",
+   "Người ta tổ chức lễ hội để làm gì? Lễ hội có những hoạt động gì?",
+   "Du khách nên và không nên làm gì?"
+  ],
+  "listen_ans": [
+   "Ở Ninh Thuận, vào tháng Bảy lịch Chăm, thường khoảng tháng Mười.",
+   "Tưởng nhớ các vị thần và tổ tiên, cầu mưa thuận gió hoà, mùa màng bội thu; có đám rước lên các tháp Chăm cổ, sau nghi lễ là múa truyền thống với trống Ginăng và kèn Saranai.",
+   "Nên mặc trang phục lịch sự, giữ yên lặng trong lúc làm lễ, hỏi trước khi chụp ảnh người khác; không trèo lên tháp."
+  ]
+ },
+ {
+  "day": 41,
+  "unit": "5",
+  "section": "looking_back",
+  "type": "lookingback",
+  "title": "Ôn tập Unit 5",
+  "exercises": [
+   {
+    "q": "We have a family ___ on the first day of Tet.",
+    "options": [
+     "reunion",
+     "ceremony",
+     "offering"
+    ],
+    "ans": "reunion"
+   },
+   {
+    "q": "Telling folk tales is a good way to keep our traditions ___.",
+    "options": [
+     "alive",
+     "broken",
+     "practised"
+    ],
+    "ans": "alive"
+   },
+   {
+    "q": "This year we will break ___ tradition and go on holiday at Tet.",
+    "options": [
+     "with",
+     "from",
+     "of"
+    ],
+    "ans": "with"
+   },
+   {
+    "q": "We usually have ___ dinner together on Sundays.",
+    "options": [
+     "a",
+     "the",
+     "Ø (không dùng mạo từ)"
+    ],
+    "ans": "Ø (không dùng mạo từ)"
+   },
+   {
+    "q": "I don't like that restaurant. ___ food there isn't very good.",
+    "options": [
+     "A",
+     "The",
+     "Ø (không dùng mạo từ)"
+    ],
+    "ans": "The"
+   },
+   {
+    "q": "Which word has the sound /ŋ/ ?",
+    "options": [
+     "win",
+     "sun",
+     "wing"
+    ],
+    "ans": "wing"
+   }
+  ]
+ },
+ {
+  "day": 42,
+  "unit": "5",
+  "section": "project",
+  "type": "project",
+  "title": "Dự án: phong tục ở quê em",
+  "intro": "Làm theo nhóm: chọn một phong tục hoặc truyền thống ở quê bạn, tìm hiểu (có thể hỏi bố mẹ, ông bà) rồi báo cáo trước lớp.",
+  "steps": [
+   "Chọn một phong tục hoặc truyền thống ở quê bạn.",
+   "Tìm thông tin theo các câu hỏi: What is the custom / tradition? Who practises it? Where and when do people practise it? What do people do? Why do people practise it?",
+   "Chuẩn bị ảnh hoặc tranh minh hoạ.",
+   "Báo cáo 1–2 phút, ví dụ: In my home town, people… They do it every… because…"
+  ],
+  "can_do": [
+   "use the words about customs and traditions",
+   "say the sounds /n/ and /ŋ/ correctly in words and sentences",
+   "recognise and use the zero article",
+   "give advice",
+   "read about a local festival",
+   "talk about a normal family event that I take part in",
+   "listen about a festival",
+   "write an email to give advice on taking part in a festival"
+  ]
+ },
+ {
+  "day": 43,
+  "unit": "6",
+  "section": "getting_started",
+  "type": "lesson",
+  "title": "Những khác biệt về lối sống",
+  "title_en": "Lifestyle differences",
+  "phrases": [
+   [
+    "lifestyle",
+    "lối sống"
+   ],
+   [
+    "be in the habit of + V-ing",
+    "có thói quen (làm gì)"
+   ],
+   [
+    "street food",
+    "đồ ăn đường phố"
+   ],
+   [
+    "greet someone",
+    "chào hỏi ai"
+   ],
+   [
+    "eat out",
+    "ăn ngoài"
+   ],
+   [
+    "a leisurely breakfast",
+    "bữa sáng thong thả"
+   ]
+  ],
+  "trans": [
+   "Bố tôi có thói quen đọc báo vào buổi sáng.",
+   "Nhiều du khách thích đồ ăn đường phố Việt Nam.",
+   "Học sinh chào thầy cô khi vào lớp."
+  ],
+  "trans_ans": [
+   "My dad is in the habit of reading the newspaper in the morning.",
+   "Many tourists love Vietnamese street food.",
+   "Students greet their teachers when they come into class."
+  ],
+  "write": "Viết 3–4 câu về thói quen hằng ngày của người dân nơi bạn sống (ăn sáng, tập thể dục, chào hỏi…).",
+  "speak": "Nói 30–45 giây: Nếu một bạn nước ngoài đến Việt Nam, bạn ấy sẽ thấy lối sống ở đây khác nước bạn ấy ở điểm nào?",
+  "transcript": "Phong: Lucy, you've lived in Da Nang for a year now. What surprises you most?\nLucy: The lifestyle here is so different! Many shops open very early and close very late.\nPhong: Really? What else?\nLucy: People here are in the habit of doing exercise in the park at five in the morning!\nPhong: That's true. My grandparents go every day.\nLucy: And so many people eat out. I love having banh mi from a street food stall for breakfast. In Australia, we usually have breakfast at home.\nPhong: What about greetings at school?\nLucy: Students here greet teachers by bowing slightly. In my country, we just say Good morning, Mr Smith.",
+  "questions": [
+   "Lucy ở Đà Nẵng bao lâu rồi? Điều gì về cửa hàng làm bạn ấy ngạc nhiên?",
+   "Người dân ở đây có thói quen gì vào buổi sáng?",
+   "Lucy thích ăn sáng món gì? Cách chào thầy cô ở hai nước khác nhau thế nào?"
+  ],
+  "listen_ans": [
+   "Một năm; nhiều cửa hàng mở cửa rất sớm và đóng cửa rất muộn.",
+   "Tập thể dục trong công viên lúc 5 giờ sáng.",
+   "Bánh mì ở quầy đồ ăn đường phố (ở Úc thường ăn sáng ở nhà); học sinh Việt Nam hơi cúi chào thầy cô, ở Úc chỉ nói Good morning, Mr Smith."
+  ]
+ },
+ {
+  "day": 44,
+  "unit": "6",
+  "section": "closer_look_1",
+  "type": "lesson",
+  "title": "Lối sống khắp nơi trên thế giới",
+  "title_en": "Different lifestyles",
+  "phrases": [
+   [
+    "native language",
+    "tiếng mẹ đẻ"
+   ],
+   [
+    "tribal dance",
+    "điệu múa của bộ tộc"
+   ],
+   [
+    "making crafts",
+    "làm đồ thủ công"
+   ],
+   [
+    "native art",
+    "nghệ thuật bản địa"
+   ],
+   [
+    "dogsled",
+    "xe trượt tuyết do chó kéo"
+   ],
+   [
+    "serve delicious food",
+    "phục vụ đồ ăn ngon"
+   ]
+  ],
+  "trans": [
+   "Tiếng mẹ đẻ của cô ấy là tiếng Hàn.",
+   "Bà tôi thích làm đồ thủ công.",
+   "Nhà hàng đó phục vụ đồ ăn rất ngon."
+  ],
+  "trans_ans": [
+   "Her native language is Korean.",
+   "My grandmother likes making crafts.",
+   "That restaurant serves very delicious food."
+  ],
+  "pron": {
+   "sounds": [
+    "/br/",
+    "/pr/"
+   ],
+   "words": [
+    [
+     "bread",
+     0
+    ],
+    [
+     "price",
+     1
+    ],
+    [
+     "brown",
+     0
+    ],
+    [
+     "pray",
+     1
+    ],
+    [
+     "bridge",
+     0
+    ],
+    [
+     "proud",
+     1
+    ],
+    [
+     "brother",
+     0
+    ],
+    [
+     "present",
+     1
+    ],
+    [
+     "brave",
+     0
+    ],
+    [
+     "practise",
+     1
+    ]
+   ],
+   "sentences": [
+    "My brave brother crossed the old brown bridge.",
+    "We practise for the school programme and feel proud."
+   ]
+  },
+  "write": "Viết 4 câu về một lối sống thú vị bạn biết (một dân tộc, một nước), dùng ít nhất 3 cụm hôm nay.",
+  "speak": "Nói 30–45 giây: Nếu trường bạn tổ chức hội chợ Lifestyles Around the World, lớp bạn sẽ chọn nước nào, giới thiệu những gì?",
+  "transcript": "Hi, I'm Ben. Last week, our school held a fair called Lifestyles Around the World. Each class chose a country. My class chose New Zealand, so we learnt a Maori tribal dance called the haka. The class next to us showed native art from Australia. They made colourful dot paintings. Another class showed a video about life in Alaska, where some people still use dogsleds in winter. My favourite stall was about Guatemala. Students were weaving and making crafts, and they served delicious tortillas. I also learnt that many people in Guatemala speak Spanish, but some speak their own native languages.",
+  "questions": [
+   "Lớp của Ben chọn nước nào và đã học gì?",
+   "Các lớp khác giới thiệu gì về Úc và Alaska?",
+   "Gian hàng Ben thích nhất là gì? Bạn ấy biết thêm điều gì về ngôn ngữ ở đó?"
+  ],
+  "listen_ans": [
+   "New Zealand; học điệu múa haka của người Maori.",
+   "Úc: nghệ thuật bản địa, tranh chấm nhiều màu; Alaska: một số người vẫn dùng xe chó kéo vào mùa đông.",
+   "Gian hàng Guatemala: dệt vải, làm đồ thủ công, mời bánh tortilla; nhiều người nói tiếng Tây Ban Nha nhưng một số người nói tiếng mẹ đẻ của họ."
+  ]
+ },
+ {
+  "day": 45,
+  "unit": "6",
+  "section": "closer_look_2",
+  "type": "lesson",
+  "title": "Tương lai đơn và câu điều kiện loại 1",
+  "title_en": "Future simple and first conditional",
+  "phrases": [
+   [
+    "I think it will rain.",
+    "Mình nghĩ trời sẽ mưa."
+   ],
+   [
+    "We won't be late.",
+    "Chúng ta sẽ không bị muộn."
+   ],
+   [
+    "Will you join us?",
+    "Bạn sẽ tham gia cùng bọn mình chứ?"
+   ],
+   [
+    "If it rains, we'll stay at home.",
+    "Nếu trời mưa, chúng ta sẽ ở nhà."
+   ],
+   [
+    "If you study hard, you'll pass.",
+    "Nếu học chăm, bạn sẽ đỗ."
+   ],
+   [
+    "You'll be late unless you hurry.",
+    "Bạn sẽ muộn trừ khi bạn nhanh lên."
+   ]
+  ],
+  "grammar": {
+   "title": "Tương lai đơn và câu điều kiện loại 1",
+   "rules": [
+    "Tương lai đơn: will / won't + động từ nguyên mẫu, để dự đoán, quyết định ngay lúc nói, hứa hẹn: I think online learning will become popular.",
+    "Câu hỏi: Will + chủ ngữ + động từ? Will they visit the museum?",
+    "Câu điều kiện loại 1: If + hiện tại đơn, chủ ngữ + will / won't + động từ, nói về điều có thể xảy ra ở hiện tại hoặc tương lai.",
+    "unless = if … not: You will fail the test unless you study harder."
+   ],
+   "examples": [
+    "If you eat too much fast food, you'll put on weight.",
+    "We won't go to the beach unless it stops raining."
+   ]
+  },
+  "trans": [
+   "Mình nghĩ học trực tuyến sẽ ngày càng phổ biến.",
+   "Nếu trời mưa, chúng ta sẽ ở nhà.",
+   "Bạn sẽ trượt trừ khi bạn học chăm hơn."
+  ],
+  "trans_ans": [
+   "I think online learning will become more popular.",
+   "If it rains, we'll stay at home.",
+   "You will fail unless you study harder."
+  ],
+  "write": "Viết 4 câu về kế hoạch cuối tuần của bạn: 2 câu với will / won't và 2 câu điều kiện loại 1 (một câu dùng unless).",
+  "speak": "Nói 30–45 giây: Cuối tuần này bạn sẽ làm gì? Nếu trời mưa thì sao? Nếu bạn làm xong bài tập sớm thì sao?",
+  "transcript": "Thao: Huy, will you come to the Museum of Ethnology with us on Saturday?\nHuy: I'm not sure. If I finish my homework on Friday, I'll come.\nThao: Great. There will be a show about the lifestyles of ethnic groups, and we'll try weaving.\nHuy: How will we get there?\nThao: By bus. If we leave at eight, we'll arrive before the show starts.\nHuy: What if it rains?\nThao: Don't worry. Most of the show is indoors. But we won't see the stilt houses outside unless the weather is good.\nHuy: OK. I'll bring an umbrella just in case.",
+  "questions": [
+   "Huy sẽ đi bảo tàng với điều kiện gì?",
+   "Ở bảo tàng có gì? Các bạn đi bằng gì, nếu đi lúc 8 giờ thì sao?",
+   "Nếu trời mưa thì sao? Huy quyết định mang theo gì?"
+  ],
+  "listen_ans": [
+   "Nếu Huy làm xong bài tập vào thứ Sáu.",
+   "Buổi biểu diễn về lối sống các dân tộc, được thử dệt vải; đi xe buýt, đi lúc 8 giờ sẽ đến trước khi chương trình bắt đầu.",
+   "Phần lớn chương trình ở trong nhà, nhưng sẽ không xem được nhà sàn ngoài trời trừ khi thời tiết đẹp; Huy mang ô phòng khi trời mưa."
+  ]
+ },
+ {
+  "day": 46,
+  "unit": "6",
+  "section": "communication",
+  "type": "lesson",
+  "title": "Thể hiện sự chắc chắn",
+  "title_en": "Expressing certainty",
+  "phrases": [
+   [
+    "Sure.",
+    "Chắc chắn rồi, được thôi."
+   ],
+   [
+    "Certainly.",
+    "Tất nhiên rồi."
+   ],
+   [
+    "Of course.",
+    "Dĩ nhiên."
+   ],
+   [
+    "Definitely!",
+    "Chắc chắn luôn!"
+   ],
+   [
+    "I'm sure you'll love it.",
+    "Mình chắc bạn sẽ thích."
+   ],
+   [
+    "I'm certain about that.",
+    "Mình chắc chắn về điều đó."
+   ]
+  ],
+  "trans": [
+   "Chắc chắn rồi, bạn sẽ thích món này.",
+   "Mình chắc rằng người Việt rất thích hải sản."
+  ],
+  "trans_ans": [
+   "Sure, you'll love this dish.",
+   "I'm sure that Vietnamese people love seafood."
+  ],
+  "write": "Viết một đoạn hội thoại 4–6 lượt: một người hỏi hoặc nhờ, người kia trả lời thể hiện sự chắc chắn (Sure / Certainly / Of course / I'm sure…).",
+  "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) thể hiện sự chắc chắn trong 2 tình huống: nhờ bạn giúp làm bài tập toán; nói rằng người Việt rất thích hải sản. Sau đó nói: bạn muốn thử món ăn nào trong bài nghe, vì sao?",
+  "transcript": "Yuki, 14, Japan: Sushi is popular all over the world, but in my family we only eat it on special days. My favourite is salmon sushi. Every day, we eat rice, fish and miso soup.\nDiego, 13, Mexico: Mexican food is colourful and spicy. Tacos are my favourite. My mum makes them every Friday. They are made with corn tortillas, meat, beans and fresh salsa.\nMin-ji, 14, Korea: Kimchi is at almost every Korean meal. It's made from cabbage, garlic and chilli. Every winter, my family makes kimchi together, and we share it with our neighbours.",
+  "questions": [
+   "Gia đình Yuki ăn sushi khi nào? Hằng ngày họ ăn gì?",
+   "Món ăn Mexico thế nào? Taco làm từ những gì?",
+   "Kim chi làm từ gì? Mỗi mùa đông gia đình Min-ji làm gì?"
+  ],
+  "listen_ans": [
+   "Chỉ vào những ngày đặc biệt; hằng ngày ăn cơm, cá và súp miso.",
+   "Nhiều màu sắc và cay; taco làm từ bánh ngô, thịt, đậu và nước sốt salsa tươi.",
+   "Từ cải thảo, tỏi và ớt; cả nhà cùng làm kim chi."
+  ]
+ },
+ {
+  "day": 47,
+  "unit": "6",
+  "section": "skills_1",
+  "type": "lesson",
+  "title": "Đọc: một lối sống thú vị",
+  "title_en": "Reading about an interesting lifestyle",
+  "phrases": [
+   [
+    "herd reindeer",
+    "chăn tuần lộc"
+   ],
+   [
+    "maintain their traditional lifestyle",
+    "duy trì lối sống truyền thống"
+   ],
+   [
+    "traditional clothes",
+    "quần áo truyền thống"
+   ],
+   [
+    "learn their native language",
+    "học tiếng mẹ đẻ"
+   ],
+   [
+    "for thousands of years",
+    "trong hàng nghìn năm"
+   ],
+   [
+    "take place",
+    "diễn ra"
+   ]
+  ],
+  "trans": [
+   "Họ cố gắng duy trì lối sống truyền thống.",
+   "Trẻ em có thể học tiếng mẹ đẻ ở trường."
+  ],
+  "trans_ans": [
+   "They try to maintain their traditional lifestyle.",
+   "Children can learn their native language at school."
+  ],
+  "reading": "If you travel to the far north of Norway, Sweden or Finland, you may meet the Sami people. They have lived in this cold land for thousands of years.\nIn the past, many Sami families followed their reindeer across the snow. Today, only some of them still herd reindeer, but this work remains an important part of their culture. Reindeer give them meat, warm clothes and materials for making crafts.\nThe Sami work hard to maintain their traditional lifestyle. Children can learn Sami languages at school. Families wear colourful traditional clothes, called gakti, on special days. Many people still sing joik, a special kind of song about a person or a place.\nEvery February, thousands of visitors come to the Jokkmokk Winter Market in Sweden. It has taken place for more than four hundred years. There, you can buy Sami crafts and watch reindeer races.",
+  "transcript": "If you travel to the far north of Norway, Sweden or Finland, you may meet the Sami people. They have lived in this cold land for thousands of years.\nIn the past, many Sami families followed their reindeer across the snow. Today, only some of them still herd reindeer, but this work remains an important part of their culture. Reindeer give them meat, warm clothes and materials for making crafts.\nThe Sami work hard to maintain their traditional lifestyle. Children can learn Sami languages at school. Families wear colourful traditional clothes, called gakti, on special days. Many people still sing joik, a special kind of song about a person or a place.\nEvery February, thousands of visitors come to the Jokkmokk Winter Market in Sweden. It has taken place for more than four hundred years. There, you can buy Sami crafts and watch reindeer races.",
+  "questions": [
+   "Người Sami sống ở đâu, từ bao giờ?",
+   "Tuần lộc quan trọng với người Sami thế nào?",
+   "Người Sami duy trì lối sống truyền thống bằng những cách nào? Chợ mùa đông Jokkmokk có gì đặc biệt?"
+  ],
+  "listen_ans": [
+   "Ở vùng cực bắc Na Uy, Thuỵ Điển, Phần Lan; đã sống ở đó hàng nghìn năm.",
+   "Chăn tuần lộc vẫn là phần quan trọng của văn hoá; tuần lộc cho thịt, quần áo ấm và nguyên liệu làm đồ thủ công.",
+   "Trẻ em học tiếng Sami ở trường, mặc trang phục truyền thống gakti vào ngày đặc biệt, hát joik; chợ Jokkmokk họp mỗi tháng Hai, đã có hơn 400 năm, bán đồ thủ công Sami và có đua tuần lộc."
+  ],
+  "write": "Trả lời bằng 2–3 câu: Ở quê bạn, người dân giữ gìn lối sống truyền thống bằng những cách nào?",
+  "speak": "Nói 45–60 giây: người dân ở nơi bạn sống (hoặc một làng bạn biết) làm gì để duy trì lối sống truyền thống: múa hát dân gian, tổ chức lễ hội, làm đồ thủ công, nấu món ăn truyền thống…"
+ },
+ {
+  "day": 48,
+  "unit": "6",
+  "section": "skills_2",
+  "type": "lesson",
+  "title": "Nghe và viết: công nghệ và học trực tuyến",
+  "title_en": "Technology and online learning",
+  "phrases": [
+   [
+    "online learning",
+    "học trực tuyến"
+   ],
+   [
+    "convenient",
+    "tiện lợi"
+   ],
+   [
+    "difficult to concentrate",
+    "khó tập trung"
+   ],
+   [
+    "face-to-face interaction",
+    "giao tiếp trực tiếp"
+   ],
+   [
+    "harmful to our eyes",
+    "có hại cho mắt"
+   ],
+   [
+    "more freedom",
+    "tự do hơn"
+   ]
+  ],
+  "trans": [
+   "Học trực tuyến rất tiện lợi.",
+   "Nhìn màn hình cả ngày có hại cho mắt."
+  ],
+  "trans_ans": [
+   "Online learning is very convenient.",
+   "Looking at a screen all day is harmful to our eyes."
+  ],
+  "write": "Viết đoạn văn về ưu điểm HOẶC nhược điểm của học trực tuyến (chọn một, xoá phần còn lại trong câu mở và câu kết). Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+  "write_frame": {
+   "open": "Online learning has some advantages / disadvantages. First,",
+   "close": "In short, online learning is / isn't a good choice for me."
+  },
+  "speak": "Nói 30 giây: Công nghệ hiện đại đã thay đổi cách bạn học, mua sắm hoặc giao tiếp thế nào?",
+  "transcript": "Max: Vy, how was your online class this morning?\nVy: Not great. My internet was slow, and I couldn't hear the teacher clearly.\nMax: Oh no. I actually like online classes. They're convenient. I don't have to travel, and I can study in comfortable clothes.\nVy: That's true, but I find it difficult to concentrate at home. My little brother is always noisy.\nMax: Technology has changed how we learn, how we shop and even how we make friends.\nVy: Yes, but I miss face-to-face interaction with my friends. And looking at a screen all day is harmful to our eyes.\nMax: Maybe the best idea is to mix both kinds of learning.",
+  "questions": [
+   "Sáng nay buổi học trực tuyến của Vy gặp vấn đề gì?",
+   "Vì sao Max thích học trực tuyến?",
+   "Vy thấy học trực tuyến có những nhược điểm gì? Max đề xuất gì?"
+  ],
+  "listen_ans": [
+   "Mạng chậm, không nghe rõ thầy cô.",
+   "Tiện lợi: không phải đi lại, có thể mặc đồ thoải mái khi học.",
+   "Khó tập trung ở nhà (em trai ồn), thiếu giao tiếp trực tiếp với bạn bè, nhìn màn hình cả ngày hại mắt; Max đề xuất kết hợp cả hai cách học."
+  ]
+ },
+ {
+  "day": 49,
+  "unit": "6",
+  "section": "looking_back",
+  "type": "lookingback",
+  "title": "Ôn tập Unit 6",
+  "exercises": [
+   {
+    "q": "A balanced diet and exercise are important for a healthy ___.",
+    "options": [
+     "lifestyle",
+     "habit",
+     "practice"
+    ],
+    "ans": "lifestyle"
+   },
+   {
+    "q": "My dad is in the ___ of drinking tea after lunch.",
+    "options": [
+     "habit",
+     "custom",
+     "lifestyle"
+    ],
+    "ans": "habit"
+   },
+   {
+    "q": "People in Alaska still use ___ to travel over snow.",
+    "options": [
+     "dogsleds",
+     "tribal dances",
+     "native art"
+    ],
+    "ans": "dogsleds"
+   },
+   {
+    "q": "I think online learning ___ more popular in the future.",
+    "options": [
+     "becomes",
+     "will become",
+     "became"
+    ],
+    "ans": "will become"
+   },
+   {
+    "q": "If it ___ tomorrow, we'll stay at home.",
+    "options": [
+     "rains",
+     "will rain",
+     "rained"
+    ],
+    "ans": "rains"
+   },
+   {
+    "q": "Which word begins with the sound /pr/ ?",
+    "options": [
+     "bread",
+     "price",
+     "bridge"
+    ],
+    "ans": "price"
+   }
+  ]
+ },
+ {
+  "day": 50,
+  "unit": "6",
+  "section": "project",
+  "type": "project",
+  "title": "Dự án: những lối sống thú vị trên thế giới",
+  "intro": "Làm theo nhóm: tìm hiểu một lối sống thú vị trên thế giới (ví dụ: dân du mục ở Mông Cổ, cư dân sống dưới lòng đất ở Coober Pedy – Úc, người Ê Đê ở Việt Nam), làm poster rồi thuyết trình.",
+  "steps": [
+   "Chọn một lối sống và tìm thông tin về: đời sống hằng ngày, cách nấu ăn, làm đồ thủ công, dân ca và điệu múa, lễ hội.",
+   "Tìm ảnh hoặc tự vẽ minh hoạ.",
+   "Làm poster, mỗi mục viết 1–2 câu tiếng Anh.",
+   "Thuyết trình 1–2 phút, ví dụ: These people live in… Every day, they… They are famous for…"
+  ],
+  "can_do": [
+   "use the words about lifestyles",
+   "say the sounds /br/ and /pr/ correctly in words and sentences",
+   "use the future simple and the first conditional",
+   "express certainty",
+   "read about an interesting lifestyle and ways to maintain a traditional lifestyle",
+   "talk about maintaining traditional lifestyles",
+   "listen about the impact of modern technology on lifestyles",
+   "write a paragraph about the advantages or disadvantages of online learning"
+  ]
+ },
+ {
+  "day": 51,
+  "unit": "R2",
+  "section": "review_language",
+  "type": "review",
+  "title": "Ôn tập Unit 4–6: phát âm, từ vựng, ngữ pháp",
+  "exercises": [
+   {
+    "q": "Phát âm: chọn từ có âm đầu KHÁC các từ còn lại (/k/ hay /g/).",
+    "options": [
+     "cow",
+     "gong",
+     "cook"
+    ],
+    "ans": "gong"
+   },
+   {
+    "q": "Phát âm: chọn từ có âm cuối KHÁC các từ còn lại (/n/ hay /ŋ/).",
+    "options": [
+     "win",
+     "sun",
+     "long"
+    ],
+    "ans": "long"
+   },
+   {
+    "q": "Phát âm: chọn từ có âm đầu KHÁC các từ còn lại (/br/ hay /pr/).",
+    "options": [
+     "bring",
+     "price",
+     "bread"
+    ],
+    "ans": "price"
+   },
+   {
+    "q": "Women in the village ___ clothing with colourful patterns.",
+    "options": [
+     "weave",
+     "raise",
+     "chase"
+    ],
+    "ans": "weave"
+   },
+   {
+    "q": "People hang red decorations to chase ___ bad luck.",
+    "options": [
+     "away",
+     "off",
+     "out"
+    ],
+    "ans": "away"
+   },
+   {
+    "q": "Many tourists love Vietnamese ___ food like banh mi and pho.",
+    "options": [
+     "street",
+     "native",
+     "tribal"
+    ],
+    "ans": "street"
+   },
+   {
+    "q": "___ ethnic groups are there in Viet Nam?",
+    "options": [
+     "How many",
+     "How much",
+     "What"
+    ],
+    "ans": "How many"
+   },
+   {
+    "q": "Bat Trang Village is famous for ___ traditional craft of pottery making.",
+    "options": [
+     "a",
+     "the",
+     "Ø (không dùng mạo từ)"
+    ],
+    "ans": "the"
+   },
+   {
+    "q": "Don't worry. I'm sure you ___ the festival.",
+    "options": [
+     "love",
+     "will love",
+     "loved"
+    ],
+    "ans": "will love"
+   },
+   {
+    "q": "You will miss the bus ___ you leave now.",
+    "options": [
+     "if",
+     "unless",
+     "when"
+    ],
+    "ans": "unless"
+   }
+  ]
+ },
+ {
+  "day": 52,
+  "unit": "R2",
+  "section": "review_skills",
+  "type": "review",
+  "title": "Ôn tập Unit 4–6: đọc, nghe, viết, nói",
+  "reading": "ETHNIC CULTURE WEEK at Hoa Sen Park, 5 to 11 October\nCome and discover the lifestyles of Viet Nam's 54 ethnic groups!\nCraft Village, 5 to 11 October: Watch artists from the Thai and Muong groups weave clothing and make bamboo baskets. Visitors can join a free weaving class every afternoon at 3 p.m.\nFood Corner, 5 to 11 October: Taste five-colour sticky rice, grilled stream fish and other specialities from the mountains.\nGong Night, 7 and 10 October, 7 p.m.: Gong players from the Central Highlands perform around a big open fire.\nStilt House Tour, 8 and 9 October: Visit two real stilt houses and learn how families live in them. Tours start every hour from 9 a.m. to 4 p.m.\nFolk Games Day, 11 October: Children can try bamboo dancing, tug of war and other traditional games.\nTickets: 20,000 dong for adults, free for children under twelve.",
+  "transcript": "Host: Thao, you come from a village in Ha Giang. What is special about your village?\nThao: Our weekend market! Every Sunday, people from many ethnic groups come to buy and sell things.\nHost: What do they sell?\nThao: Home-grown vegetables, honey, chickens and beautiful handmade clothing. My mum sells the scarves she weaves.\nHost: Is the market only for shopping?\nThao: No. It's also a place to meet friends. Young people sing folk songs, and old men drink corn wine and talk.\nHost: Will the market change in the future?\nThao: Maybe, but I'm sure people will keep this tradition alive.",
+  "questions": [
+   "(Đọc) Một bạn muốn học dệt vải miễn phí: nên đến sự kiện nào, lúc mấy giờ?",
+   "(Đọc) Muốn xem biểu diễn cồng chiêng và tham quan nhà sàn thì đi những ngày nào? Trẻ em 10 tuổi có phải mua vé không?",
+   "(Nghe) Phiên chợ ở làng Thảo họp khi nào, bán những gì? Ngoài mua bán, chợ còn là nơi để làm gì?"
+  ],
+  "listen_ans": [
+   "Craft Village (làng nghề), lớp dệt miễn phí lúc 3 giờ chiều mỗi ngày từ 5 đến 11 tháng 10.",
+   "Cồng chiêng: tối 7 hoặc 10 tháng 10 lúc 7 giờ; nhà sàn: 8 hoặc 9 tháng 10; trẻ dưới 12 tuổi được miễn phí.",
+   "Chủ nhật hằng tuần; rau nhà trồng, mật ong, gà, quần áo thủ công (mẹ Thảo bán khăn tự dệt); còn là nơi gặp bạn bè: thanh niên hát dân ca, các cụ ông uống rượu ngô và trò chuyện."
+  ],
+  "write": "Chủ đề: Respect for the elders. Viết 5 câu hoàn chỉnh từ gợi ý (có thể thêm hoặc đổi dạng từ): 1. Vietnamese children / often / greet / elders / when / come home. 2. We / should / use / both hands / give / something / grandparents. 3. At Tet / children / wish / grandparents / longevity. 4. It / be / good idea / listen / carefully / when / elders / speak. 5. If / you / help / grandparents / housework / they / be / very happy.",
+  "speak": "Nói 45–60 giây: Vì sao nhiều người chuyển từ nông thôn lên thành phố? Chọn 2–3 lý do (tìm việc lương cao, dịch vụ tốt hơn, cơ hội học tập tốt hơn, nhiều món ăn và hình thức giải trí…) và giải thích lựa chọn của bạn."
  }
 ];

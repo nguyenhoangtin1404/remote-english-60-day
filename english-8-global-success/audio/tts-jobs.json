@@ -4260,5 +4260,4257 @@
     "pause": 600
    }
   ]
+ },
+ {
+  "out": "audio/listening/u4-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Sam. Are you the new student?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, I'm Lien. I'm from Hoa Binh, and I'm from the Muong ethnic group.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Is the Muong group very small?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "No, it's one of the largest ethnic minorities in Viet Nam. There are more than one million Muong people.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Wow. What's your home like?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "My family lives in a wooden stilt house near the forest. From our window, we can see terraced fields.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "That sounds beautiful. What do you do for fun?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "At festivals, we play gongs and do folk dances. Gongs are our most important musical instrument.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I'd love to see that one day!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u4-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Sam. Are you the new student?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, I'm Lien. I'm from Hoa Binh, and I'm from the Muong ethnic group.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Is the Muong group very small?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "No, it's one of the largest ethnic minorities in Viet Nam. There are more than one million Muong people.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Wow. What's your home like?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "My family lives in a wooden stilt house near the forest. From our window, we can see terraced fields.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "That sounds beautiful. What do you do for fun?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "At festivals, we play gongs and do folk dances. Gongs are our most important musical instrument.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I'd love to see that one day!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u4-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "ethnic group",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "ethnic minority",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "stilt house",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "terraced fields",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "folk dance",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "musical instrument",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u4-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "ethnic group",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "ethnic group",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "ethnic minority",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "ethnic minority",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "stilt house",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "stilt house",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "terraced fields",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "terraced fields",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "folk dance",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "folk dance",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "musical instrument",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "musical instrument",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "ethnic group",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "ethnic minority",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "stilt house",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "terraced fields",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "folk dance",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "musical instrument",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u4-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Bao. Last summer, my class visited a Bahnar village in Kon Tum. The first thing we saw was the communal house. It is very tall, with a roof shaped like an axe. The villagers hold meetings and festivals there. Inside, there were wooden statues and a set of gongs. An old man played the bamboo flute for us. The women in the village weave clothing with bright red and black patterns. Each family also raises livestock like pigs, chickens and cows. I learnt that every ethnic group has its own unique features. I want to go back there next year.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u4-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Bao. Last summer, my class visited a Bahnar village in Kon Tum. The first thing we saw was the communal house. It is very tall, with a roof shaped like an axe. The villagers hold meetings and festivals there. Inside, there were wooden statues and a set of gongs. An old man played the bamboo flute for us. The women in the village weave clothing with bright red and black patterns. Each family also raises livestock like pigs, chickens and cows. I learnt that every ethnic group has its own unique features. I want to go back there next year.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u4-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "communal house",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "raise livestock",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "weave clothing",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "unique features",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "bamboo flute",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "wooden statue",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u4-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "communal house",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "communal house",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "raise livestock",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "raise livestock",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "weave clothing",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "weave clothing",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "unique features",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "unique features",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "bamboo flute",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "bamboo flute",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "wooden statue",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "wooden statue",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "communal house",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "raise livestock",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "weave clothing",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "unique features",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "bamboo flute",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "wooden statue",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u4-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Phong, did you enjoy your trip to Sa Pa?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, I did! We stayed with a Hmong family for three nights.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "How many people were there in the family?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Seven. The grandparents, the parents and three children.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "What did they grow?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Corn and a few vegetables. They don't have much land because the village is on a mountain.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Which part of the trip did you like best?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "The market. Women sell beautiful clothing there, and I bought a little honey for my mum.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Do they speak Vietnamese?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, most of them do, and they speak Hmong at home.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u4-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Phong, did you enjoy your trip to Sa Pa?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, I did! We stayed with a Hmong family for three nights.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "How many people were there in the family?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Seven. The grandparents, the parents and three children.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "What did they grow?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Corn and a few vegetables. They don't have much land because the village is on a mountain.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Which part of the trip did you like best?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "The market. Women sell beautiful clothing there, and I bought a little honey for my mum.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Do they speak Vietnamese?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, most of them do, and they speak Hmong at home.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u4-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "How many ethnic groups are there?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "How much land do they have?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Which festival do you like?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "a few crops",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "a little rice",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "not much land",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u4-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "How many ethnic groups are there?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "How many ethnic groups are there?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "How much land do they have?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "How much land do they have?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Which festival do you like?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Which festival do you like?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a few crops",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a few crops",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a little rice",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a little rice",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "not much land",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "not much land",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "How many ethnic groups are there?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "How much land do they have?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Which festival do you like?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a few crops",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a little rice",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "not much land",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u4-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Today we learn about the Ede, an ethnic group in the Central Highlands. There are nearly four hundred thousand Ede people, and most of them live in Dak Lak Province. Traditionally, they live in long stilt houses, and some houses are dozens of metres long. Several families from the mother's side live together in one long house. In Ede families, women play a very important role, and children usually take their mother's family name. Today, many Ede people grow coffee and pepper, raise livestock and weave clothing. Their gong music is part of the Space of Gong Culture, which UNESCO recognises.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u4-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Today we learn about the Ede, an ethnic group in the Central Highlands. There are nearly four hundred thousand Ede people, and most of them live in Dak Lak Province. Traditionally, they live in long stilt houses, and some houses are dozens of metres long. Several families from the mother's side live together in one long house. In Ede families, women play a very important role, and children usually take their mother's family name. Today, many Ede people grow coffee and pepper, raise livestock and weave clothing. Their gong music is part of the Space of Gong Culture, which UNESCO recognises.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u4-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "What do you think about life in the mountains?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "In my opinion",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I think it's very interesting.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "To my way of thinking",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I agree with you.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I don't think so.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u4-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "What do you think about life in the mountains?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "What do you think about life in the mountains?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "In my opinion",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "In my opinion",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I think it's very interesting.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I think it's very interesting.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "To my way of thinking",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "To my way of thinking",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I agree with you.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I agree with you.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I don't think so.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I don't think so.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "What do you think about life in the mountains?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "In my opinion",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I think it's very interesting.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "To my way of thinking",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I agree with you.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I don't think so.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u4-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Last spring, my family spent a night in a Thai stilt house in Mai Chau. The house was made of wood and bamboo, and its roof was covered with palm leaves. It stood on about thirty strong posts, two metres above the ground. Our host told us that stilt houses keep people safe from floods and wild animals. They also stay cool in summer.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We climbed a wooden staircase to go inside. There were no walls between the rooms, just one big open space. In the middle, there was an open fire. In the evening, the whole family sat around it, cooked dinner and talked with us.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Under the house, the family kept firewood, farm tools and a few chickens. I slept on a mat on the bamboo floor, and I could hear the stream all night. It was the most peaceful night of my life!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u4-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Last spring, my family spent a night in a Thai stilt house in Mai Chau. The house was made of wood and bamboo, and its roof was covered with palm leaves. It stood on about thirty strong posts, two metres above the ground. Our host told us that stilt houses keep people safe from floods and wild animals. They also stay cool in summer.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We climbed a wooden staircase to go inside. There were no walls between the rooms, just one big open space. In the middle, there was an open fire. In the evening, the whole family sat around it, cooked dinner and talked with us.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Under the house, the family kept firewood, farm tools and a few chickens. I slept on a mat on the bamboo floor, and I could hear the stream all night. It was the most peaceful night of my life!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u4-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be made of wood and bamboo",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "stand on strong posts",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "climb the staircase",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "sit around the open fire",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "keep people safe from floods",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "one big open space",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u4-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be made of wood and bamboo",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be made of wood and bamboo",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "stand on strong posts",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "stand on strong posts",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "climb the staircase",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "climb the staircase",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "sit around the open fire",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "sit around the open fire",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "keep people safe from floods",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "keep people safe from floods",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "one big open space",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "one big open space",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be made of wood and bamboo",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "stand on strong posts",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "climb the staircase",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "sit around the open fire",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "keep people safe from floods",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "one big open space",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u4-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Mr Kien, you teach at a boarding school in Lai Chau. How do minority children help their families?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "They start helping when they are about seven. Girls often cook, look after their younger brothers and sisters and learn to weave. Boys collect firewood, catch fish and take the buffaloes to the fields.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Do they still learn their traditions?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes. In the evenings, their grandparents tell them old stories and teach them folk songs.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "And what about school?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "More and more children go to school now. Our school had two hundred students five years ago. Now it has over five hundred!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u4-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Mr Kien, you teach at a boarding school in Lai Chau. How do minority children help their families?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "They start helping when they are about seven. Girls often cook, look after their younger brothers and sisters and learn to weave. Boys collect firewood, catch fish and take the buffaloes to the fields.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Do they still learn their traditions?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes. In the evenings, their grandparents tell them old stories and teach them folk songs.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "And what about school?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "More and more children go to school now. Our school had two hundred students five years ago. Now it has over five hundred!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u4-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "help their families",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "look after younger brothers and sisters",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "collect firewood",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "catch fish",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "learn folk songs",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "go to a boarding school",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u4-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "help their families",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "help their families",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "look after younger brothers and sisters",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "look after younger brothers and sisters",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "collect firewood",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "collect firewood",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "catch fish",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "catch fish",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "learn folk songs",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "learn folk songs",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "go to a boarding school",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "go to a boarding school",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "help their families",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "look after younger brothers and sisters",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "collect firewood",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "catch fish",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "learn folk songs",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u4-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "go to a boarding school",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u5-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Khoa, why is the market so crowded today?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Tet is coming! Everyone is buying flowers and ornamental trees for their homes.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Those pink flowers are lovely. What are they?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "They're peach blossoms. People in the north love them. In the south, people prefer yellow apricot blossoms.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "And what are those little trees with orange fruits?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Kumquat trees. We put one in the living room for good luck.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "What else do you do before Tet?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "We clean the house and make offerings to our ancestors. We also hang red decorations to chase away bad luck. On New Year's Eve, we pray for a lucky new year.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u5-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Khoa, why is the market so crowded today?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Tet is coming! Everyone is buying flowers and ornamental trees for their homes.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Those pink flowers are lovely. What are they?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "They're peach blossoms. People in the north love them. In the south, people prefer yellow apricot blossoms.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "And what are those little trees with orange fruits?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Kumquat trees. We put one in the living room for good luck.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "What else do you do before Tet?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "We clean the house and make offerings to our ancestors. We also hang red decorations to chase away bad luck. On New Year's Eve, we pray for a lucky new year.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u5-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "ornamental tree",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "peach blossoms",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "blooming flowers",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "make offerings",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "chase away bad luck",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "pray for a lucky new year",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u5-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "ornamental tree",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "ornamental tree",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "peach blossoms",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "peach blossoms",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "blooming flowers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "blooming flowers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "make offerings",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "make offerings",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "chase away bad luck",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "chase away bad luck",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pray for a lucky new year",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pray for a lucky new year",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "ornamental tree",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "peach blossoms",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "blooming flowers",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "make offerings",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "chase away bad luck",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "pray for a lucky new year",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u5-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi, I'm Hanh. My family practises many customs. Traditionally, we have a big family reunion on the first day of Tet. All my uncles, aunts and cousins come to my grandparents' house, and we wish them longevity. Last year, my oldest cousin had her wedding ceremony in our village. It followed the old customs: the groom's family brought gifts in red boxes. But some families now break with tradition. My friend's family went on holiday to Phu Quoc during Tet instead of staying at home. I think it's fine, but I hope we will keep our traditions alive, like making banh chung together.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u5-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi, I'm Hanh. My family practises many customs. Traditionally, we have a big family reunion on the first day of Tet. All my uncles, aunts and cousins come to my grandparents' house, and we wish them longevity. Last year, my oldest cousin had her wedding ceremony in our village. It followed the old customs: the groom's family brought gifts in red boxes. But some families now break with tradition. My friend's family went on holiday to Phu Quoc during Tet instead of staying at home. I think it's fine, but I hope we will keep our traditions alive, like making banh chung together.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u5-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "family reunion",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "wedding ceremony",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "keep a tradition alive",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "break with tradition",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "practise a custom",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "traditionally",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u5-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "family reunion",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "family reunion",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "wedding ceremony",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "wedding ceremony",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "keep a tradition alive",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "keep a tradition alive",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "break with tradition",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "break with tradition",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "practise a custom",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "practise a custom",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "traditionally",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "traditionally",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "family reunion",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "wedding ceremony",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "keep a tradition alive",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "break with tradition",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "practise a custom",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "traditionally",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u5-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Mai, what do children in Viet Nam do at Mid-Autumn?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We carry lanterns and watch lion dances. My grandma says Mid-Autumn is a festival for children.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "When is it?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "On the fifteenth day of the eighth lunar month, usually in September.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Do you eat special food?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, mooncakes. Mooncakes are sweet, and people often give them as gifts.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "In Korea, people celebrate Chuseok at the same time. My family travels to Busan by train to visit my grandparents.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That sounds lovely. Family is really important in Asian cultures.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u5-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Mai, what do children in Viet Nam do at Mid-Autumn?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We carry lanterns and watch lion dances. My grandma says Mid-Autumn is a festival for children.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "When is it?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "On the fifteenth day of the eighth lunar month, usually in September.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Do you eat special food?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, mooncakes. Mooncakes are sweet, and people often give them as gifts.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "In Korea, people celebrate Chuseok at the same time. My family travels to Busan by train to visit my grandparents.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That sounds lovely. Family is really important in Asian cultures.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u5-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "have breakfast",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "on Sundays",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "in October",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "go by air",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Hard work is important.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Children love lucky money.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u5-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "have breakfast",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "have breakfast",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "on Sundays",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "on Sundays",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "in October",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "in October",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "go by air",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "go by air",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Hard work is important.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Hard work is important.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Children love lucky money.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Children love lucky money.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "have breakfast",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "on Sundays",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "in October",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "go by air",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hard work is important.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Children love lucky money.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u5-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Kenji, 14, Japan.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "In my family, we eat dinner together every evening. Before eating, we say itadakimasu, which means thank you for the food. We never start eating before everyone says it.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Sophie, 13, France.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Every Sunday, my whole family has a long lunch at my grandma's house. It often lasts three hours, and we talk about everything!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Tuan, 14, Viet Nam.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "On the first morning of Tet, my family visits a pagoda to pray for good luck. Then we give lucky money to the younger children in the family.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u5-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Kenji, 14, Japan.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "In my family, we eat dinner together every evening. Before eating, we say itadakimasu, which means thank you for the food. We never start eating before everyone says it.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Sophie, 13, France.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Every Sunday, my whole family has a long lunch at my grandma's house. It often lasts three hours, and we talk about everything!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Tuan, 14, Viet Nam.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "On the first morning of Tet, my family visits a pagoda to pray for good luck. Then we give lucky money to the younger children in the family.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u5-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "You should take off your shoes.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "You shouldn't point at people.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "It's a good idea to bring a small gift.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Perhaps you should wait for the host.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Don't stick your chopsticks in the rice.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Thanks. I'll remember that.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u5-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "You should take off your shoes.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "You should take off your shoes.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "You shouldn't point at people.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "You shouldn't point at people.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It's a good idea to bring a small gift.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It's a good idea to bring a small gift.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Perhaps you should wait for the host.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Perhaps you should wait for the host.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Don't stick your chopsticks in the rice.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Don't stick your chopsticks in the rice.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Thanks. I'll remember that.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Thanks. I'll remember that.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "You should take off your shoes.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "You shouldn't point at people.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "It's a good idea to bring a small gift.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Perhaps you should wait for the host.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Don't stick your chopsticks in the rice.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Thanks. I'll remember that.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u5-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I live in a village in Bac Ninh Province. Every year, on the sixth day of Tet, my village holds a festival at the communal house. It is the day everyone waits for.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "In the morning, there is a procession. Young men carry a palanquin from the communal house to the river, and the elders walk behind them in traditional costumes. After that, people gather in the yard to watch wrestling matches. The winners receive red scarves and small prizes.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "In the afternoon, the most beautiful part begins. Men and women in traditional clothes sing quan ho folk songs on boats on the village lake. Visitors stand on the banks and listen.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "For me, the festival is not only fun. It brings people together, and it helps us keep our village's traditions alive.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u5-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I live in a village in Bac Ninh Province. Every year, on the sixth day of Tet, my village holds a festival at the communal house. It is the day everyone waits for.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "In the morning, there is a procession. Young men carry a palanquin from the communal house to the river, and the elders walk behind them in traditional costumes. After that, people gather in the yard to watch wrestling matches. The winners receive red scarves and small prizes.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "In the afternoon, the most beautiful part begins. Men and women in traditional clothes sing quan ho folk songs on boats on the village lake. Visitors stand on the banks and listen.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "For me, the festival is not only fun. It brings people together, and it helps us keep our village's traditions alive.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u5-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "hold a festival",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "a procession",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "traditional costumes",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "gather in the yard",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "sing folk songs",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "bring people together",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u5-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "hold a festival",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "hold a festival",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a procession",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a procession",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "traditional costumes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "traditional costumes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "gather in the yard",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "gather in the yard",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "sing folk songs",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "sing folk songs",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "bring people together",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "bring people together",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "hold a festival",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a procession",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "traditional costumes",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "gather in the yard",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "sing folk songs",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "bring people together",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u5-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Welcome to Discover Viet Nam. Today we visit Ninh Thuan Province for the Kate Festival of the Cham people. It takes place in the seventh month of the Cham calendar, usually around October. People celebrate it to remember their gods and ancestors and to pray for good weather and good harvests. The festival begins with a procession to the old Cham towers. After the ceremony, there are traditional dances with Ginang drums and Saranai trumpets. If you visit, wear polite clothes and stay quiet during the ceremony. Don't climb on the towers, and always ask before you take photos of people.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u5-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Welcome to Discover Viet Nam. Today we visit Ninh Thuan Province for the Kate Festival of the Cham people. It takes place in the seventh month of the Cham calendar, usually around October. People celebrate it to remember their gods and ancestors and to pray for good weather and good harvests. The festival begins with a procession to the old Cham towers. After the ceremony, there are traditional dances with Ginang drums and Saranai trumpets. If you visit, wear polite clothes and stay quiet during the ceremony. Don't climb on the towers, and always ask before you take photos of people.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u5-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "take place",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "remember their ancestors",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "pray for good harvests",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "wear polite clothes",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "show respect to the elders",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "ask before taking photos",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u5-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "take place",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "take place",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "remember their ancestors",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "remember their ancestors",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pray for good harvests",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pray for good harvests",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "wear polite clothes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "wear polite clothes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "show respect to the elders",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "show respect to the elders",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "ask before taking photos",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "ask before taking photos",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "take place",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "remember their ancestors",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "pray for good harvests",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "wear polite clothes",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "show respect to the elders",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u5-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "ask before taking photos",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u6-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Lucy, you've lived in Da Nang for a year now. What surprises you most?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The lifestyle here is so different! Many shops open very early and close very late.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Really? What else?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "People here are in the habit of doing exercise in the park at five in the morning!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "That's true. My grandparents go every day.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "And so many people eat out. I love having banh mi from a street food stall for breakfast. In Australia, we usually have breakfast at home.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What about greetings at school?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Students here greet teachers by bowing slightly. In my country, we just say Good morning, Mr Smith.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u6-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Lucy, you've lived in Da Nang for a year now. What surprises you most?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The lifestyle here is so different! Many shops open very early and close very late.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Really? What else?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "People here are in the habit of doing exercise in the park at five in the morning!",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "That's true. My grandparents go every day.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "And so many people eat out. I love having banh mi from a street food stall for breakfast. In Australia, we usually have breakfast at home.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What about greetings at school?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Students here greet teachers by bowing slightly. In my country, we just say Good morning, Mr Smith.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u6-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "lifestyle",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "be in the habit of",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "street food",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "greet someone",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "eat out",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "a leisurely breakfast",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u6-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "lifestyle",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "lifestyle",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be in the habit of",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be in the habit of",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "street food",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "street food",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "greet someone",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "greet someone",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "eat out",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "eat out",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a leisurely breakfast",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a leisurely breakfast",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "lifestyle",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be in the habit of",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "street food",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "greet someone",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "eat out",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a leisurely breakfast",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u6-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Ben. Last week, our school held a fair called Lifestyles Around the World. Each class chose a country. My class chose New Zealand, so we learnt a Maori tribal dance called the haka. The class next to us showed native art from Australia. They made colourful dot paintings. Another class showed a video about life in Alaska, where some people still use dogsleds in winter. My favourite stall was about Guatemala. Students were weaving and making crafts, and they served delicious tortillas. I also learnt that many people in Guatemala speak Spanish, but some speak their own native languages.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u6-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Ben. Last week, our school held a fair called Lifestyles Around the World. Each class chose a country. My class chose New Zealand, so we learnt a Maori tribal dance called the haka. The class next to us showed native art from Australia. They made colourful dot paintings. Another class showed a video about life in Alaska, where some people still use dogsleds in winter. My favourite stall was about Guatemala. Students were weaving and making crafts, and they served delicious tortillas. I also learnt that many people in Guatemala speak Spanish, but some speak their own native languages.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u6-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "native language",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "tribal dance",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "making crafts",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "native art",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "dogsled",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "serve delicious food",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u6-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "native language",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "native language",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "tribal dance",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "tribal dance",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "making crafts",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "making crafts",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "native art",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "native art",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "dogsled",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "dogsled",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "serve delicious food",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "serve delicious food",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "native language",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "tribal dance",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "making crafts",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "native art",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "dogsled",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "serve delicious food",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u6-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Huy, will you come to the Museum of Ethnology with us on Saturday?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I'm not sure. If I finish my homework on Friday, I'll come.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Great. There will be a show about the lifestyles of ethnic groups, and we'll try weaving.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "How will we get there?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "By bus. If we leave at eight, we'll arrive before the show starts.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What if it rains?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Don't worry. Most of the show is indoors. But we won't see the stilt houses outside unless the weather is good.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "OK. I'll bring an umbrella just in case.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u6-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Huy, will you come to the Museum of Ethnology with us on Saturday?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I'm not sure. If I finish my homework on Friday, I'll come.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Great. There will be a show about the lifestyles of ethnic groups, and we'll try weaving.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "How will we get there?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "By bus. If we leave at eight, we'll arrive before the show starts.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What if it rains?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Don't worry. Most of the show is indoors. But we won't see the stilt houses outside unless the weather is good.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "OK. I'll bring an umbrella just in case.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u6-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I think it will rain.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "We won't be late.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Will you join us?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "If it rains, we'll stay at home.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "If you study hard, you'll pass.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "You'll be late unless you hurry.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u6-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I think it will rain.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I think it will rain.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "We won't be late.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "We won't be late.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Will you join us?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Will you join us?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "If it rains, we'll stay at home.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "If it rains, we'll stay at home.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "If you study hard, you'll pass.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "If you study hard, you'll pass.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "You'll be late unless you hurry.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "You'll be late unless you hurry.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I think it will rain.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "We won't be late.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Will you join us?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "If it rains, we'll stay at home.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "If you study hard, you'll pass.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "You'll be late unless you hurry.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u6-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Yuki, 14, Japan.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Sushi is popular all over the world, but in my family we only eat it on special days. My favourite is salmon sushi. Every day, we eat rice, fish and miso soup.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Diego, 13, Mexico.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Mexican food is colourful and spicy. Tacos are my favourite. My mum makes them every Friday. They are made with corn tortillas, meat, beans and fresh salsa.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Min-ji, 14, Korea.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Kimchi is at almost every Korean meal. It's made from cabbage, garlic and chilli. Every winter, my family makes kimchi together, and we share it with our neighbours.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u6-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Yuki, 14, Japan.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Sushi is popular all over the world, but in my family we only eat it on special days. My favourite is salmon sushi. Every day, we eat rice, fish and miso soup.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Diego, 13, Mexico.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Mexican food is colourful and spicy. Tacos are my favourite. My mum makes them every Friday. They are made with corn tortillas, meat, beans and fresh salsa.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Min-ji, 14, Korea.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Kimchi is at almost every Korean meal. It's made from cabbage, garlic and chilli. Every winter, my family makes kimchi together, and we share it with our neighbours.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u6-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Sure.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Certainly.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Of course.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Definitely!",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I'm sure you'll love it.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I'm certain about that.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u6-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Sure.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sure.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Certainly.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Certainly.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Of course.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Of course.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Definitely!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Definitely!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'm sure you'll love it.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'm sure you'll love it.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'm certain about that.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'm certain about that.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Sure.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Certainly.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Of course.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Definitely!",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'm sure you'll love it.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'm certain about that.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u6-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "If you travel to the far north of Norway, Sweden or Finland, you may meet the Sami people. They have lived in this cold land for thousands of years.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "In the past, many Sami families followed their reindeer across the snow. Today, only some of them still herd reindeer, but this work remains an important part of their culture. Reindeer give them meat, warm clothes and materials for making crafts.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The Sami work hard to maintain their traditional lifestyle. Children can learn Sami languages at school. Families wear colourful traditional clothes, called gakti, on special days. Many people still sing joik, a special kind of song about a person or a place.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Every February, thousands of visitors come to the Jokkmokk Winter Market in Sweden. It has taken place for more than four hundred years. There, you can buy Sami crafts and watch reindeer races.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u6-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "If you travel to the far north of Norway, Sweden or Finland, you may meet the Sami people. They have lived in this cold land for thousands of years.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "In the past, many Sami families followed their reindeer across the snow. Today, only some of them still herd reindeer, but this work remains an important part of their culture. Reindeer give them meat, warm clothes and materials for making crafts.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The Sami work hard to maintain their traditional lifestyle. Children can learn Sami languages at school. Families wear colourful traditional clothes, called gakti, on special days. Many people still sing joik, a special kind of song about a person or a place.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Every February, thousands of visitors come to the Jokkmokk Winter Market in Sweden. It has taken place for more than four hundred years. There, you can buy Sami crafts and watch reindeer races.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u6-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "herd reindeer",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "maintain their traditional lifestyle",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "traditional clothes",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "learn their native language",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "for thousands of years",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "take place",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u6-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "herd reindeer",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "herd reindeer",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "maintain their traditional lifestyle",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "maintain their traditional lifestyle",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "traditional clothes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "traditional clothes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "learn their native language",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "learn their native language",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "for thousands of years",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "for thousands of years",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "take place",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "take place",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "herd reindeer",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "maintain their traditional lifestyle",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "traditional clothes",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "learn their native language",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "for thousands of years",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "take place",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u6-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Vy, how was your online class this morning?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Not great. My internet was slow, and I couldn't hear the teacher clearly.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Oh no. I actually like online classes. They're convenient. I don't have to travel, and I can study in comfortable clothes.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That's true, but I find it difficult to concentrate at home. My little brother is always noisy.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Technology has changed how we learn, how we shop and even how we make friends.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, but I miss face-to-face interaction with my friends. And looking at a screen all day is harmful to our eyes.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Maybe the best idea is to mix both kinds of learning.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u6-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Vy, how was your online class this morning?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Not great. My internet was slow, and I couldn't hear the teacher clearly.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Oh no. I actually like online classes. They're convenient. I don't have to travel, and I can study in comfortable clothes.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "That's true, but I find it difficult to concentrate at home. My little brother is always noisy.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Technology has changed how we learn, how we shop and even how we make friends.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, but I miss face-to-face interaction with my friends. And looking at a screen all day is harmful to our eyes.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Maybe the best idea is to mix both kinds of learning.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u6-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "online learning",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "convenient",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "difficult to concentrate",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "face-to-face interaction",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "harmful to our eyes",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "more freedom",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u6-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "online learning",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "online learning",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "convenient",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "convenient",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "difficult to concentrate",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "difficult to concentrate",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "face-to-face interaction",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "face-to-face interaction",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "harmful to our eyes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "harmful to our eyes",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "more freedom",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "more freedom",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "online learning",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "convenient",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "difficult to concentrate",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "face-to-face interaction",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "harmful to our eyes",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u6-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "more freedom",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/ur2-review_skills.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Thao, you come from a village in Ha Giang. What is special about your village?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Our weekend market! Every Sunday, people from many ethnic groups come to buy and sell things.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What do they sell?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Home-grown vegetables, honey, chickens and beautiful handmade clothing. My mum sells the scarves she weaves.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Is the market only for shopping?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "No. It's also a place to meet friends. Young people sing folk songs, and old men drink corn wine and talk.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Will the market change in the future?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Maybe, but I'm sure people will keep this tradition alive.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/ur2-review_skills.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Thao, you come from a village in Ha Giang. What is special about your village?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Our weekend market! Every Sunday, people from many ethnic groups come to buy and sell things.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What do they sell?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Home-grown vegetables, honey, chickens and beautiful handmade clothing. My mum sells the scarves she weaves.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Is the market only for shopping?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "No. It's also a place to meet friends. Young people sing folk songs, and old men drink corn wine and talk.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Will the market change in the future?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Maybe, but I'm sure people will keep this tradition alive.",
+    "pause": 600
+   }
+  ]
  }
 ]

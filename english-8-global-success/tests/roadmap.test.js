@@ -54,3 +54,13 @@ test('từ chối file tiến độ của app IT; file của app lớp 8 nhập 
     assert.ok(await page.evaluate(() => window.__e8.state().days['2'].done));
   } finally { await browser.close(); }
 });
+
+test('lộ trình giữ đúng thứ tự sách: Review 1 ngay sau Unit 3', async () => {
+  const { page, browser } = await openApp({ data: 'real', hash: '#/map' });
+  try {
+    const heads = await page.$$eval('.week-h b', (b) => b.map((x) => x.textContent));
+    assert.ok(heads[3].startsWith('Review 1'), JSON.stringify(heads));
+    const cells = await page.$$eval('.cell', (c) => c.map((x) => parseInt(x.textContent, 10)));
+    assert.deepStrictEqual(cells, cells.slice().sort((a, b) => a - b));
+  } finally { await browser.close(); }
+});

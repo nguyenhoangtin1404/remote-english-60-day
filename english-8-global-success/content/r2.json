@@ -1,0 +1,40 @@
+{
+  "days": [
+    {
+      "section": "review_language",
+      "type": "review",
+      "title": "Ôn tập Unit 4–6: phát âm, từ vựng, ngữ pháp",
+      "exercises": [
+        { "q": "Phát âm: chọn từ có âm đầu KHÁC các từ còn lại (/k/ hay /g/).", "options": ["cow", "gong", "cook"], "ans": "gong" },
+        { "q": "Phát âm: chọn từ có âm cuối KHÁC các từ còn lại (/n/ hay /ŋ/).", "options": ["win", "sun", "long"], "ans": "long" },
+        { "q": "Phát âm: chọn từ có âm đầu KHÁC các từ còn lại (/br/ hay /pr/).", "options": ["bring", "price", "bread"], "ans": "price" },
+        { "q": "Women in the village ___ clothing with colourful patterns.", "options": ["weave", "raise", "chase"], "ans": "weave" },
+        { "q": "People hang red decorations to chase ___ bad luck.", "options": ["away", "off", "out"], "ans": "away" },
+        { "q": "Many tourists love Vietnamese ___ food like banh mi and pho.", "options": ["street", "native", "tribal"], "ans": "street" },
+        { "q": "___ ethnic groups are there in Viet Nam?", "options": ["How many", "How much", "What"], "ans": "How many" },
+        { "q": "Bat Trang Village is famous for ___ traditional craft of pottery making.", "options": ["a", "the", "Ø (không dùng mạo từ)"], "ans": "the" },
+        { "q": "Don't worry. I'm sure you ___ the festival.", "options": ["love", "will love", "loved"], "ans": "will love" },
+        { "q": "You will miss the bus ___ you leave now.", "options": ["if", "unless", "when"], "ans": "unless" }
+      ]
+    },
+    {
+      "section": "review_skills",
+      "type": "review",
+      "title": "Ôn tập Unit 4–6: đọc, nghe, viết, nói",
+      "reading": "ETHNIC CULTURE WEEK at Hoa Sen Park, 5 to 11 October\nCome and discover the lifestyles of Viet Nam's 54 ethnic groups!\nCraft Village, 5 to 11 October: Watch artists from the Thai and Muong groups weave clothing and make bamboo baskets. Visitors can join a free weaving class every afternoon at 3 p.m.\nFood Corner, 5 to 11 October: Taste five-colour sticky rice, grilled stream fish and other specialities from the mountains.\nGong Night, 7 and 10 October, 7 p.m.: Gong players from the Central Highlands perform around a big open fire.\nStilt House Tour, 8 and 9 October: Visit two real stilt houses and learn how families live in them. Tours start every hour from 9 a.m. to 4 p.m.\nFolk Games Day, 11 October: Children can try bamboo dancing, tug of war and other traditional games.\nTickets: 20,000 dong for adults, free for children under twelve.",
+      "transcript": "Host: Thao, you come from a village in Ha Giang. What is special about your village?\nThao: Our weekend market! Every Sunday, people from many ethnic groups come to buy and sell things.\nHost: What do they sell?\nThao: Home-grown vegetables, honey, chickens and beautiful handmade clothing. My mum sells the scarves she weaves.\nHost: Is the market only for shopping?\nThao: No. It's also a place to meet friends. Young people sing folk songs, and old men drink corn wine and talk.\nHost: Will the market change in the future?\nThao: Maybe, but I'm sure people will keep this tradition alive.",
+      "questions": [
+        "(Đọc) Một bạn muốn học dệt vải miễn phí: nên đến sự kiện nào, lúc mấy giờ?",
+        "(Đọc) Muốn xem biểu diễn cồng chiêng và tham quan nhà sàn thì đi những ngày nào? Trẻ em 10 tuổi có phải mua vé không?",
+        "(Nghe) Phiên chợ ở làng Thảo họp khi nào, bán những gì? Ngoài mua bán, chợ còn là nơi để làm gì?"
+      ],
+      "listen_ans": [
+        "Craft Village (làng nghề), lớp dệt miễn phí lúc 3 giờ chiều mỗi ngày từ 5 đến 11 tháng 10.",
+        "Cồng chiêng: tối 7 hoặc 10 tháng 10 lúc 7 giờ; nhà sàn: 8 hoặc 9 tháng 10; trẻ dưới 12 tuổi được miễn phí.",
+        "Chủ nhật hằng tuần; rau nhà trồng, mật ong, gà, quần áo thủ công (mẹ Thảo bán khăn tự dệt); còn là nơi gặp bạn bè: thanh niên hát dân ca, các cụ ông uống rượu ngô và trò chuyện."
+      ],
+      "write": "Chủ đề: Respect for the elders. Viết 5 câu hoàn chỉnh từ gợi ý (có thể thêm hoặc đổi dạng từ): 1. Vietnamese children / often / greet / elders / when / come home. 2. We / should / use / both hands / give / something / grandparents. 3. At Tet / children / wish / grandparents / longevity. 4. It / be / good idea / listen / carefully / when / elders / speak. 5. If / you / help / grandparents / housework / they / be / very happy.",
+      "speak": "Nói 45–60 giây: Vì sao nhiều người chuyển từ nông thôn lên thành phố? Chọn 2–3 lý do (tìm việc lương cao, dịch vụ tốt hơn, cơ hội học tập tốt hơn, nhiều món ăn và hình thức giải trí…) và giải thích lựa chọn của bạn."
+    }
+  ]
+}

@@ -4,8 +4,8 @@ const fs = require('fs'), path = require('path');
 const { audioBase } = require('./build-data');
 
 // Giới tính giọng theo tên nhân vật hay gặp trong sách; tên lạ thì chọn giọng khác người vừa nói.
-const MALE = ['nam', 'huy', 'leo', 'arjun', 'duc', 'tom', 'mark', 'minh', 'phong', 'eric', 'alex', 'sam', 'nick', 'khang', 'quan', 'tuan', 'long', 'kien', 'hung', 'peter', 'khoa', 'duy', 'ben', 'bao', 'dad', 'father', 'grandpa', 'mr'];
-const FEMALE = ['emma', 'anna', 'mia', 'hoa', 'linh', 'trang', 'mai', 'lan', 'ann', 'sakura', 'vy', 'mi', 'nga', 'ha', 'thu', 'lucy', 'amy', 'hana', 'thao', 'nga', 'hanh', 'mum', 'mother', 'grandma', 'mrs', 'ms'];
+const MALE = ['nam', 'huy', 'leo', 'arjun', 'duc', 'tom', 'mark', 'minh', 'phong', 'eric', 'alex', 'sam', 'nick', 'khang', 'quan', 'tuan', 'long', 'kien', 'hung', 'peter', 'kenji', 'diego', 'max', 'khoa', 'duy', 'ben', 'bao', 'dad', 'father', 'grandpa', 'mr'];
+const FEMALE = ['emma', 'anna', 'mia', 'hoa', 'linh', 'trang', 'mai', 'lan', 'ann', 'sakura', 'vy', 'mi', 'nga', 'ha', 'thu', 'lucy', 'amy', 'hana', 'lien', 'sophie', 'yuki', 'min-ji', 'thao', 'nga', 'hanh', 'mum', 'mother', 'grandma', 'mrs', 'ms'];
 function genderOf(name) {
   const n = String(name || '').toLowerCase().split(/[\s,]/)[0];
   return MALE.includes(n) ? 'm' : FEMALE.includes(n) ? 'f' : null;
