@@ -1,0 +1,40 @@
+{
+  "days": [
+    {
+      "section": "review_language",
+      "type": "review",
+      "title": "Ôn tập Unit 7–9: phát âm, từ vựng, ngữ pháp",
+      "exercises": [
+        { "q": "Phát âm: chọn từ có âm đầu KHÁC các từ còn lại (/bl/ hay /kl/).", "options": ["blue", "clean", "blanket"], "ans": "clean" },
+        { "q": "Phát âm: chọn từ có âm đầu KHÁC các từ còn lại (/sp/ hay /st/).", "options": ["store", "spend", "student"], "ans": "spend" },
+        { "q": "Trọng âm: chọn từ có trọng âm KHÁC các từ còn lại.", "options": ["poisonous", "typical", "arrival"], "ans": "arrival" },
+        { "q": "We should recycle ___ products like plastic bottles instead of throwing them away.", "options": ["single-use", "home-grown", "endangered"], "ans": "single-use" },
+        { "q": "Shopping centres attract a lot of ___ during the sales season.", "options": ["customers", "victims", "habitats"], "ans": "customers" },
+        { "q": "One ___ of shopping online is that you can't touch the products.", "options": ["disadvantage", "advantage", "destruction"], "ans": "disadvantage" },
+        { "q": "I'll wait here ___ the teacher comes back.", "options": ["until", "while", "before"], "ans": "until" },
+        { "q": "Hurry up! The big sale ___ at 9 a.m. tomorrow.", "options": ["starts", "started", "was starting"], "ans": "starts" },
+        { "q": "While I ___ my room, I found my old photos.", "options": ["was cleaning", "cleaned", "clean"], "ans": "was cleaning" },
+        { "q": "We were having dinner when the storm ___.", "options": ["came", "was coming", "comes"], "ans": "came" }
+      ]
+    },
+    {
+      "section": "review_skills",
+      "type": "review",
+      "title": "Ôn tập Unit 7–9: đọc, nghe, viết, nói",
+      "reading": "TSUNAMI: WHAT SHOULD YOU DO?\nA tsunami is a series of huge waves. It usually happens after a strong earthquake under the sea. The waves can travel very fast and destroy towns along the coast. Tsunamis are not common, but people who live near the sea should know what to do.\nBefore a tsunami, there may be some natural warnings. The ground may shake, or the sea may suddenly move far away from the beach. If you notice these signs, do not wait for an official warning.\nDuring a tsunami, move to high ground or to the top floor of a strong building as soon as you can. Never go to the beach to watch the waves.\nAfter the first wave, stay where you are. More waves may come, and the later ones can be bigger. Only go home when the local authorities say it is safe.",
+      "transcript": "Hi, I'm Mai. Last summer I went to the beach with my family, and I was shocked by all the plastic rubbish on the sand. Plastic pollution is a serious problem in our seas. Every year, millions of tonnes of plastic go into the ocean. Some of it comes from people who throw bottles and bags on beaches. Some comes from rivers. Sea animals, like turtles, often think plastic bags are food, so they eat them and die. Plastic also breaks into tiny pieces, and fish eat them. Then we eat the fish! To help, we can use fewer single-use products and pick up rubbish when we visit the beach.",
+      "questions": [
+        "(Đọc) Sóng thần thường xảy ra sau hiện tượng gì? Có những dấu hiệu cảnh báo tự nhiên nào?",
+        "(Đọc) Trong khi có sóng thần nên làm gì, không nên làm gì? Sau đợt sóng đầu tiên thì sao?",
+        "(Nghe) Rác nhựa đi vào biển từ đâu? Nó gây hại cho động vật biển và con người thế nào? Mai đề xuất gì?"
+      ],
+      "listen_ans": [
+        "Sau một trận động đất mạnh dưới biển; mặt đất rung lắc hoặc nước biển đột ngột rút xa khỏi bờ.",
+        "Di chuyển ngay lên chỗ cao hoặc tầng trên cùng của một toà nhà kiên cố; không bao giờ ra bãi biển xem sóng; sau đợt sóng đầu vẫn ở yên chỗ vì có thể còn sóng lớn hơn, chỉ về nhà khi chính quyền báo an toàn.",
+        "Từ người vứt chai, túi trên bãi biển và từ các dòng sông; rùa tưởng túi nhựa là thức ăn nên ăn phải và chết, nhựa vỡ thành mảnh nhỏ, cá ăn rồi con người ăn cá; dùng ít sản phẩm dùng một lần, nhặt rác khi đi biển."
+      ],
+      "write": "Viết đoạn văn 80–100 từ về nơi gia đình bạn thường mua sắm và lý do bạn chọn nơi đó (sự tiện lợi, giá cả, độ tươi của thực phẩm…). Có thể bắt đầu: My family usually shops at…",
+      "speak": "Nói 45–60 giây: Nơi bạn sống có gặp thiên tai nào không (bão, lũ, sạt lở, hạn hán, động đất…)? Nó có thể gây ra những thiệt hại gì?"
+    }
+  ]
+}

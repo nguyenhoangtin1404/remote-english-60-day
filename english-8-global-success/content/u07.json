@@ -1,0 +1,282 @@
+{
+  "days": [
+    {
+      "section": "getting_started",
+      "type": "lesson",
+      "title": "Ở câu lạc bộ Sống xanh",
+      "title_en": "At the Green Club",
+      "phrases": [
+        ["environmental protection", "bảo vệ môi trường"],
+        ["pollution", "sự ô nhiễm"],
+        ["habitat loss", "sự mất môi trường sống"],
+        ["reduce our carbon footprint", "giảm lượng khí CO2 chúng ta thải ra"],
+        ["single-use products", "sản phẩm dùng một lần"],
+        ["the 3Rs: reduce, reuse, recycle", "3R: giảm, tái sử dụng, tái chế"]
+      ],
+      "trans": [
+        "Ô nhiễm là một vấn đề nghiêm trọng ở thành phố của tôi.",
+        "Chúng ta nên tránh dùng sản phẩm dùng một lần.",
+        "Đi xe đạp giúp giảm lượng khí CO2 chúng ta thải ra."
+      ],
+      "trans_ans": [
+        "Pollution is a serious problem in my city.",
+        "We should avoid using single-use products.",
+        "Cycling helps reduce our carbon footprint."
+      ],
+      "write": "Viết 3–4 câu: Nơi bạn sống đang gặp vấn đề môi trường gì? Gia đình bạn có thể làm gì để bảo vệ môi trường?",
+      "speak": "Nói 30–45 giây: Kể 3 việc bạn có thể làm ở nhà và ở trường để giảm rác thải và tiết kiệm năng lượng.",
+      "transcript": "Club leader: Good afternoon, everyone. Today our topic is environmental protection. What environmental problems do we have in our town?\nKhoa: Air pollution, I think. There's too much traffic.\nHanh: And habitat loss. People cut down the trees near the river to build new houses.\nClub leader: Right. So how can we help?\nKhoa: We can reduce our carbon footprint. For example, we can cycle to school and turn off the lights when we leave a room.\nHanh: We should also follow the 3Rs: reduce, reuse and recycle. And we should stop using single-use products like plastic straws.\nClub leader: Great ideas. Let's make a plan for our class.",
+      "questions": [
+        "Hai bạn nêu những vấn đề môi trường nào ở thị trấn?",
+        "Khoa đề xuất cách nào để giảm lượng khí CO2 thải ra?",
+        "Hanh đề xuất thêm những gì?"
+      ],
+      "listen_ans": [
+        "Ô nhiễm không khí (quá nhiều xe cộ) và mất môi trường sống (người ta chặt cây gần sông để xây nhà).",
+        "Đạp xe đến trường và tắt đèn khi ra khỏi phòng.",
+        "Làm theo 3R (giảm, tái sử dụng, tái chế) và ngừng dùng sản phẩm dùng một lần như ống hút nhựa."
+      ]
+    },
+    {
+      "section": "closer_look_1",
+      "type": "lesson",
+      "title": "Từ vựng bảo vệ môi trường",
+      "title_en": "Protecting the environment",
+      "phrases": [
+        ["habitat", "môi trường sống"],
+        ["ecosystem", "hệ sinh thái"],
+        ["endangered species", "loài có nguy cơ tuyệt chủng"],
+        ["carbon dioxide", "khí CO2"],
+        ["cutting down trees", "việc chặt cây"],
+        ["picking up rubbish", "việc nhặt rác"]
+      ],
+      "trans": [
+        "Rừng là môi trường sống của nhiều loài động vật.",
+        "Cây hấp thụ khí CO2 và thải ra khí ô-xy.",
+        "Việc chặt cây phá huỷ hệ sinh thái."
+      ],
+      "trans_ans": [
+        "Forests are the habitat of many animals.",
+        "Trees absorb carbon dioxide and release oxygen.",
+        "Cutting down trees destroys the ecosystem."
+      ],
+      "pron": {
+        "sounds": ["/bl/", "/kl/"],
+        "words": [["blue", 0], ["clean", 1], ["blow", 0], ["class", 1], ["blanket", 0], ["clear", 1], ["block", 0], ["climate", 1], ["problem", 0], ["include", 1]],
+        "sentences": [
+          "A blue blanket blew off the block of flats.",
+          "Our class cleans the clear stream every week."
+        ]
+      },
+      "write": "Viết 4 câu về một hệ sinh thái gần nơi bạn sống (cánh rừng, dòng sông, cái ao…), dùng ít nhất 3 từ hôm nay.",
+      "speak": "Nói 30–45 giây: Kể tên một loài có nguy cơ tuyệt chủng bạn biết. Nó sống ở đâu, vì sao nó gặp nguy hiểm?",
+      "transcript": "Hi, I'm Duy. Last Sunday, my class went to a small mangrove forest near the sea. Our teacher said it is a special ecosystem. The trees protect the coast from storms, and they absorb a lot of carbon dioxide. The forest is also the habitat of many birds, crabs and fish. Some of the birds there are endangered species. Sadly, people are cutting down trees to build fish farms, and visitors leave plastic bags everywhere. So we spent the morning picking up rubbish. We collected twelve bags of it! Before we left, we planted thirty young trees.",
+      "questions": [
+        "Lớp của Duy đi đâu? Rừng ngập mặn giúp ích gì?",
+        "Những loài nào sống ở đó? Rừng đang gặp những vấn đề gì?",
+        "Cả lớp đã làm gì vào buổi sáng và trước khi về?"
+      ],
+      "listen_ans": [
+        "Đến một khu rừng ngập mặn nhỏ gần biển; cây bảo vệ bờ biển khỏi bão và hấp thụ nhiều khí CO2.",
+        "Nhiều loài chim (có loài sắp tuyệt chủng), cua và cá; người ta chặt cây để làm trại nuôi cá, du khách vứt túi nhựa khắp nơi.",
+        "Nhặt rác (được 12 túi); trước khi về trồng 30 cây non."
+      ]
+    },
+    {
+      "section": "closer_look_2",
+      "type": "lesson",
+      "title": "Câu phức với mệnh đề trạng ngữ chỉ thời gian",
+      "title_en": "Complex sentences with adverb clauses of time",
+      "phrases": [
+        ["When it rains, the river gets dirty.", "Khi trời mưa, dòng sông bị bẩn."],
+        ["While we were walking, we saw a fire.", "Trong khi đang đi bộ, chúng tôi thấy một đám cháy."],
+        ["Turn off the lights before you leave.", "Hãy tắt đèn trước khi ra về."],
+        ["After the storm, we cleaned the beach.", "Sau cơn bão, chúng tôi dọn bãi biển."],
+        ["Wait until the rain stops.", "Hãy đợi đến khi tạnh mưa."],
+        ["As soon as I get home, I'll call you.", "Ngay khi về đến nhà, mình sẽ gọi cho bạn."]
+      ],
+      "grammar": {
+        "title": "Câu phức với mệnh đề trạng ngữ chỉ thời gian",
+        "rules": [
+          "Câu phức gồm một mệnh đề độc lập và ít nhất một mệnh đề phụ thuộc: The roads were slippery (độc lập) when it rained (phụ thuộc).",
+          "Mệnh đề trạng ngữ chỉ thời gian cho biết khi nào việc gì xảy ra, bắt đầu bằng: when, while, before, after, until / till, as soon as.",
+          "Mệnh đề thời gian có thể đứng trước (có dấu phẩy) hoặc sau mệnh đề chính: As soon as they arrive, we'll have lunch. = We'll have lunch as soon as they arrive.",
+          "Nói về tương lai: mệnh đề thời gian dùng hiện tại đơn, không dùng will: I'll call you when I get home (không nói when I will get home)."
+        ],
+        "examples": [
+          "We picked up all the rubbish before we left the beach.",
+          "Don't go out to play until you finish your homework."
+        ]
+      },
+      "trans": [
+        "Chúng tôi dọn sạch khu cắm trại trước khi rời đi.",
+        "Ngay khi thấy khói, chúng tôi gọi cho đội kiểm lâm.",
+        "Bạn có thể ở lại đến khi tạnh mưa."
+      ],
+      "trans_ans": [
+        "We cleaned up the campsite before we left.",
+        "As soon as we saw the smoke, we called the forest rangers.",
+        "You can stay until the rain stops."
+      ],
+      "write": "Viết 4 câu phức về những việc bảo vệ môi trường bạn làm hằng ngày, dùng 4 từ khác nhau: when, before, after, until, as soon as, while.",
+      "speak": "Nói 30–45 giây: Kể lại một ngày bạn tham gia dọn vệ sinh hoặc trồng cây, dùng ít nhất 3 mệnh đề thời gian (When… / After… / Before…).",
+      "transcript": "Bao: Hi Nga. What did you do last weekend?\nNga: My family went camping in the forest. When we arrived, we saw rubbish everywhere.\nBao: Oh no. What did you do?\nNga: Before we put up our tent, we picked up all the plastic bottles. While my dad was building a campfire, my brother found an injured bird.\nBao: Really? What happened to it?\nNga: As soon as we saw it, we called the forest rangers. We waited until they came and took it to a rescue centre.\nBao: Good job! Did you leave the campsite clean?\nNga: Of course. After we put out the fire, we took all our rubbish home.",
+      "questions": [
+        "Khi đến khu rừng, gia đình Nga thấy gì? Họ làm gì trước khi dựng lều?",
+        "Trong khi bố Nga đốt lửa trại thì chuyện gì xảy ra? Họ làm gì ngay sau đó?",
+        "Trước khi rời khu cắm trại, gia đình Nga làm gì?"
+      ],
+      "listen_ans": [
+        "Rác khắp nơi; nhặt hết chai nhựa trước khi dựng lều.",
+        "Em trai Nga tìm thấy một con chim bị thương; họ gọi ngay cho kiểm lâm và đợi đến khi kiểm lâm tới đưa chim về trung tâm cứu hộ.",
+        "Dập lửa trại rồi mang hết rác về nhà."
+      ]
+    },
+    {
+      "section": "communication",
+      "type": "lesson",
+      "title": "Hỏi lại để làm rõ ý",
+      "title_en": "Asking for clarification",
+      "phrases": [
+        ["What does 'ecosystem' mean?", "'Ecosystem' nghĩa là gì?"],
+        ["What do you mean by 'carbon footprint'?", "Ý bạn 'carbon footprint' là gì?"],
+        ["Sorry, could you explain that again?", "Xin lỗi, bạn giải thích lại được không?"],
+        ["Oh, I get it now.", "À, giờ mình hiểu rồi."],
+        ["Earth Day", "Ngày Trái Đất"],
+        ["more than 190 countries", "hơn 190 quốc gia"]
+      ],
+      "trans": [
+        "'Habitat loss' nghĩa là gì vậy?",
+        "À, giờ mình hiểu rồi. Cảm ơn bạn."
+      ],
+      "trans_ans": [
+        "What does 'habitat loss' mean?",
+        "Oh, I get it now. Thank you."
+      ],
+      "write": "Viết một đoạn hội thoại 4–6 lượt: một bạn hỏi nghĩa của một từ về môi trường (What does … mean? / What do you mean by …?), bạn kia giải thích, kết thúc bằng Oh, I get it now.",
+      "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai): hỏi lại nghĩa của 2 cụm từ 'single-use products' và 'endangered species'. Sau đó nói: vào Ngày Trái Đất năm nay bạn sẽ làm gì?",
+      "transcript": "Hello, everyone. This is your school radio. Every year on the twenty-second of April, people in more than one hundred and ninety countries celebrate Earth Day. On this day, people do many things to protect our planet. Some people plant trees in their neighbourhood. Trees give us fresh air and homes for animals. Other people pick up litter in parks and on beaches, so the places become cleaner. Many families turn off the lights and the TV for one hour to save electricity. Next Friday, our school will celebrate Earth Day too. Each class will plant five trees in the schoolyard. See you there!",
+      "questions": [
+        "Ngày Trái Đất là ngày nào? Bao nhiêu quốc gia tham gia?",
+        "Mọi người làm những việc gì vào ngày này? Mỗi việc có ích gì?",
+        "Trường sẽ tổ chức hoạt động gì, khi nào?"
+      ],
+      "listen_ans": [
+        "Ngày 22 tháng 4; hơn 190 quốc gia.",
+        "Trồng cây (cho không khí trong lành, nơi ở cho động vật), nhặt rác ở công viên, bãi biển (nơi đó sạch hơn), tắt đèn và TV một giờ (tiết kiệm điện).",
+        "Thứ Sáu tới; mỗi lớp trồng 5 cây ở sân trường."
+      ]
+    },
+    {
+      "section": "skills_1",
+      "type": "lesson",
+      "title": "Đọc: một vườn quốc gia ở Việt Nam",
+      "title_en": "Reading about a national park",
+      "phrases": [
+        ["national park", "vườn quốc gia"],
+        ["the protection of wildlife", "việc bảo vệ động vật hoang dã"],
+        ["cover about 72,000 hectares", "rộng khoảng 72.000 héc-ta"],
+        ["be home to", "là nơi sinh sống của"],
+        ["a rescue centre", "trung tâm cứu hộ"],
+        ["play a key role in", "đóng vai trò quan trọng trong"]
+      ],
+      "trans": [
+        "Vườn quốc gia này là nơi sinh sống của nhiều loài chim.",
+        "Các vườn quốc gia đóng vai trò quan trọng trong việc bảo vệ động vật hoang dã."
+      ],
+      "trans_ans": [
+        "This national park is home to many kinds of birds.",
+        "National parks play a key role in the protection of wildlife."
+      ],
+      "reading": "A national park is a large area of land where plants and animals are protected. Viet Nam has more than thirty national parks, and Cat Tien is one of the most famous.\nCat Tien National Park is about 150 kilometres north of Ho Chi Minh City. It covers about 72,000 hectares of forests, grasslands and wetlands. The park is home to more than 300 kinds of birds and many endangered species, such as gaurs and Siamese crocodiles.\nThe park also has a rescue centre. Workers there look after bears and monkeys that were kept illegally. When the animals are healthy, some of them return to the forest.\nVisitors can walk through the forest, watch birds or visit Crocodile Lake. Cat Tien shows that national parks play a key role in the protection of wildlife.",
+      "transcript": "A national park is a large area of land where plants and animals are protected. Viet Nam has more than thirty national parks, and Cat Tien is one of the most famous.\nCat Tien National Park is about 150 kilometres north of Ho Chi Minh City. It covers about 72,000 hectares of forests, grasslands and wetlands. The park is home to more than 300 kinds of birds and many endangered species, such as gaurs and Siamese crocodiles.\nThe park also has a rescue centre. Workers there look after bears and monkeys that were kept illegally. When the animals are healthy, some of them return to the forest.\nVisitors can walk through the forest, watch birds or visit Crocodile Lake. Cat Tien shows that national parks play a key role in the protection of wildlife.",
+      "questions": [
+        "Vườn quốc gia Cát Tiên ở đâu, rộng bao nhiêu?",
+        "Những loài nào sống ở đó?",
+        "Trung tâm cứu hộ làm gì? Du khách có thể làm gì ở Cát Tiên?"
+      ],
+      "listen_ans": [
+        "Cách TP Hồ Chí Minh khoảng 150 km về phía bắc; rộng khoảng 72.000 héc-ta rừng, đồng cỏ và đất ngập nước.",
+        "Hơn 300 loài chim và nhiều loài có nguy cơ tuyệt chủng như bò tót, cá sấu Xiêm.",
+        "Chăm sóc gấu và khỉ bị nuôi nhốt trái phép, khi khoẻ một số được thả về rừng; du khách đi bộ xuyên rừng, ngắm chim, thăm Bàu Sấu."
+      ],
+      "write": "Trả lời bằng 2–3 câu: Vì sao chúng ta cần các vườn quốc gia?",
+      "speak": "Nói 45–60 giây về một vườn quốc gia khác bạn biết (ví dụ Cúc Phương, Ba Bể, Bạch Mã): nằm ở đâu, mở năm nào, rộng bao nhiêu, có những loài động vật, thực vật quý nào."
+    },
+    {
+      "section": "skills_2",
+      "type": "lesson",
+      "title": "Nghe và viết: ô nhiễm nguồn nước, viết thông báo",
+      "title_en": "Water pollution and writing a notice",
+      "phrases": [
+        ["water pollution", "ô nhiễm nguồn nước"],
+        ["unsafe for drinking", "không an toàn để uống"],
+        ["toxic substances", "chất độc hại"],
+        ["dump waste into rivers", "đổ chất thải xuống sông"],
+        ["have a harmful effect on", "có tác động có hại đến"],
+        ["attend a talk", "tham dự một buổi nói chuyện"]
+      ],
+      "trans": [
+        "Nước bị ô nhiễm không an toàn để uống.",
+        "Các nhà máy không nên đổ chất thải xuống sông."
+      ],
+      "trans_ans": [
+        "Polluted water is unsafe for drinking.",
+        "Factories shouldn't dump waste into rivers."
+      ],
+      "write": "Viết thông báo của câu lạc bộ Sống xanh mời học sinh tham dự buổi nói chuyện về cách giữ sạch dòng sông. Dùng các thông tin: thời gian 8 – 10 giờ sáng, 20 tháng 3; địa điểm: thư viện trường; người nói chuyện: một nhà khoa học môi trường. Thông báo có đủ các phần như sách: tên đơn vị, NOTICE, ngày, tiêu đề, nội dung (thời gian, địa điểm, chủ đề), thông tin liên hệ, chữ ký.",
+      "write_frame": {
+        "open": "Green Life Club\nNOTICE\n10 March\nTALK: KEEP OUR RIVER CLEAN\nThe Green Life Club invites all students to",
+        "close": "For more information, please contact the club leader in class 8A.\nClub leader\nTran Minh Anh",
+        "target": "55–75 từ (cả thông báo; sách không quy định số từ)"
+      },
+      "speak": "Nói 30 giây: Kể 3 hoạt động gây ô nhiễm nguồn nước ở nơi bạn sống và cách hạn chế.",
+      "transcript": "Good morning, everyone. Today I'd like to talk about water pollution. Water pollution happens when harmful things get into rivers, lakes and seas. Polluted water is unsafe for drinking and cooking. There are many causes. Factories sometimes dump waste with toxic substances into rivers. Farmers use chemicals on their fields, and when it rains, these chemicals flow into the water. People also throw plastic bags and bottles into lakes. Water pollution has a harmful effect on our life. Fish die, and people who drink dirty water can get sick. To help, we should never throw rubbish into rivers and should use less plastic.",
+      "questions": [
+        "Ô nhiễm nguồn nước xảy ra khi nào? Nước bị ô nhiễm không an toàn cho việc gì?",
+        "Bài nói nêu những nguyên nhân nào?",
+        "Ô nhiễm nước gây hậu quả gì? Chúng ta nên làm gì?"
+      ],
+      "listen_ans": [
+        "Khi những thứ có hại đi vào sông, hồ, biển; không an toàn để uống và nấu ăn.",
+        "Nhà máy đổ chất thải có chất độc xuống sông; hoá chất trên đồng ruộng trôi xuống nước khi mưa; người ta vứt túi, chai nhựa xuống hồ.",
+        "Cá chết, người uống nước bẩn bị ốm; không vứt rác xuống sông và dùng ít nhựa hơn."
+      ]
+    },
+    {
+      "section": "looking_back",
+      "type": "lookingback",
+      "title": "Ôn tập Unit 7",
+      "exercises": [
+        { "q": "We should avoid ___ products like plastic straws and bags.", "options": ["single-use", "home-made", "endangered"], "ans": "single-use" },
+        { "q": "Walking or cycling is a good way to reduce your carbon ___.", "options": ["footprint", "dioxide", "habitat"], "ans": "footprint" },
+        { "q": "Cutting down forests destroys the ___ of many animals.", "options": ["habitats", "pollution", "litter"], "ans": "habitats" },
+        { "q": "I'll call you as soon as I ___ at the station.", "options": ["arrive", "will arrive", "arrived"], "ans": "arrive" },
+        { "q": "You can't go out to play ___ you finish your homework.", "options": ["until", "while", "as soon as"], "ans": "until" },
+        { "q": "Which word begins with the sound /kl/ ?", "options": ["blue", "climate", "black"], "ans": "climate" }
+      ]
+    },
+    {
+      "section": "project",
+      "type": "project",
+      "title": "Dự án: một vấn đề ô nhiễm nghiêm trọng ở nơi em sống",
+      "intro": "Làm theo nhóm: chọn một vấn đề ô nhiễm nghiêm trọng ở nơi bạn sống (ô nhiễm tiếng ồn, không khí, nguồn nước…), đề xuất giải pháp, làm poster rồi thuyết trình.",
+      "steps": [
+        "Chọn vấn đề ô nhiễm và ghi lại: nó xảy ra ở đâu, nguyên nhân, ảnh hưởng đến con người và động vật.",
+        "Đề xuất 3–4 giải pháp cụ thể, mỗi giải pháp viết 1 câu tiếng Anh (We should… / People shouldn't…).",
+        "Làm poster, dùng tranh ảnh để minh hoạ.",
+        "Thuyết trình 1–2 phút, ví dụ: The most serious problem in our area is… It is caused by… To solve it, we should…"
+      ],
+      "can_do": [
+        "use the words related to environmental protection",
+        "say the sounds /bl/ and /kl/ correctly in words and sentences",
+        "use complex sentences with adverb clauses of time",
+        "ask for clarification",
+        "read about a national park in Viet Nam",
+        "talk about a national park",
+        "listen about water pollution",
+        "write a notice"
+      ]
+    }
+  ]
+}

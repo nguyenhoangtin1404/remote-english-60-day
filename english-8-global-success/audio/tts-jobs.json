@@ -8512,5 +8512,3887 @@
     "pause": 600
    }
   ]
+ },
+ {
+  "out": "audio/listening/u7-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good afternoon, everyone. Today our topic is environmental protection. What environmental problems do we have in our town?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Air pollution, I think. There's too much traffic.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "And habitat loss. People cut down the trees near the river to build new houses.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Right. So how can we help?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "We can reduce our carbon footprint. For example, we can cycle to school and turn off the lights when we leave a room.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We should also follow the 3Rs: reduce, reuse and recycle. And we should stop using single-use products like plastic straws.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Great ideas. Let's make a plan for our class.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u7-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good afternoon, everyone. Today our topic is environmental protection. What environmental problems do we have in our town?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Air pollution, I think. There's too much traffic.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "And habitat loss. People cut down the trees near the river to build new houses.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Right. So how can we help?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "We can reduce our carbon footprint. For example, we can cycle to school and turn off the lights when we leave a room.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "We should also follow the 3Rs: reduce, reuse and recycle. And we should stop using single-use products like plastic straws.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Great ideas. Let's make a plan for our class.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u7-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "environmental protection",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "pollution",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "habitat loss",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "reduce our carbon footprint",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "single-use products",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "the 3Rs: reduce, reuse, recycle",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u7-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "environmental protection",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "environmental protection",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pollution",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pollution",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "habitat loss",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "habitat loss",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "reduce our carbon footprint",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "reduce our carbon footprint",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "single-use products",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "single-use products",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the 3Rs: reduce, reuse, recycle",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the 3Rs: reduce, reuse, recycle",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "environmental protection",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "pollution",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "habitat loss",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "reduce our carbon footprint",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "single-use products",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "the 3Rs: reduce, reuse, recycle",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u7-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Duy. Last Sunday, my class went to a small mangrove forest near the sea. Our teacher said it is a special ecosystem. The trees protect the coast from storms, and they absorb a lot of carbon dioxide. The forest is also the habitat of many birds, crabs and fish. Some of the birds there are endangered species. Sadly, people are cutting down trees to build fish farms, and visitors leave plastic bags everywhere. So we spent the morning picking up rubbish. We collected twelve bags of it! Before we left, we planted thirty young trees.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u7-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi, I'm Duy. Last Sunday, my class went to a small mangrove forest near the sea. Our teacher said it is a special ecosystem. The trees protect the coast from storms, and they absorb a lot of carbon dioxide. The forest is also the habitat of many birds, crabs and fish. Some of the birds there are endangered species. Sadly, people are cutting down trees to build fish farms, and visitors leave plastic bags everywhere. So we spent the morning picking up rubbish. We collected twelve bags of it! Before we left, we planted thirty young trees.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u7-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "habitat",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "ecosystem",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "endangered species",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "carbon dioxide",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "cutting down trees",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "picking up rubbish",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u7-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "habitat",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "habitat",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "ecosystem",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "ecosystem",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "endangered species",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "endangered species",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "carbon dioxide",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "carbon dioxide",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "cutting down trees",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "cutting down trees",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "picking up rubbish",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "picking up rubbish",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "habitat",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "ecosystem",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "endangered species",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "carbon dioxide",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "cutting down trees",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "picking up rubbish",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u7-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi Nga. What did you do last weekend?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "My family went camping in the forest. When we arrived, we saw rubbish everywhere.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Oh no. What did you do?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Before we put up our tent, we picked up all the plastic bottles. While my dad was building a campfire, my brother found an injured bird.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Really? What happened to it?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "As soon as we saw it, we called the forest rangers. We waited until they came and took it to a rescue centre.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Good job! Did you leave the campsite clean?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Of course. After we put out the fire, we took all our rubbish home.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u7-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Hi Nga. What did you do last weekend?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "My family went camping in the forest. When we arrived, we saw rubbish everywhere.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Oh no. What did you do?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Before we put up our tent, we picked up all the plastic bottles. While my dad was building a campfire, my brother found an injured bird.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Really? What happened to it?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "As soon as we saw it, we called the forest rangers. We waited until they came and took it to a rescue centre.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Good job! Did you leave the campsite clean?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Of course. After we put out the fire, we took all our rubbish home.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u7-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "When it rains, the river gets dirty.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "While we were walking, we saw a fire.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Turn off the lights before you leave.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "After the storm, we cleaned the beach.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Wait until the rain stops.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "As soon as I get home, I'll call you.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u7-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "When it rains, the river gets dirty.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "When it rains, the river gets dirty.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "While we were walking, we saw a fire.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "While we were walking, we saw a fire.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Turn off the lights before you leave.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Turn off the lights before you leave.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "After the storm, we cleaned the beach.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "After the storm, we cleaned the beach.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Wait until the rain stops.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Wait until the rain stops.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "As soon as I get home, I'll call you.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "As soon as I get home, I'll call you.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "When it rains, the river gets dirty.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "While we were walking, we saw a fire.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Turn off the lights before you leave.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "After the storm, we cleaned the beach.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Wait until the rain stops.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "As soon as I get home, I'll call you.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u7-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hello, everyone. This is your school radio. Every year on the twenty-second of April, people in more than one hundred and ninety countries celebrate Earth Day. On this day, people do many things to protect our planet. Some people plant trees in their neighbourhood. Trees give us fresh air and homes for animals. Other people pick up litter in parks and on beaches, so the places become cleaner. Many families turn off the lights and the TV for one hour to save electricity. Next Friday, our school will celebrate Earth Day too. Each class will plant five trees in the schoolyard. See you there!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u7-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hello, everyone. This is your school radio. Every year on the twenty-second of April, people in more than one hundred and ninety countries celebrate Earth Day. On this day, people do many things to protect our planet. Some people plant trees in their neighbourhood. Trees give us fresh air and homes for animals. Other people pick up litter in parks and on beaches, so the places become cleaner. Many families turn off the lights and the TV for one hour to save electricity. Next Friday, our school will celebrate Earth Day too. Each class will plant five trees in the schoolyard. See you there!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u7-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "What does 'ecosystem' mean?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "What do you mean by 'carbon footprint'?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Sorry, could you explain that again?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Oh, I get it now.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Earth Day",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "more than 190 countries",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u7-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "What does 'ecosystem' mean?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "What does 'ecosystem' mean?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "What do you mean by 'carbon footprint'?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "What do you mean by 'carbon footprint'?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sorry, could you explain that again?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Sorry, could you explain that again?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Oh, I get it now.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Oh, I get it now.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Earth Day",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Earth Day",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "more than 190 countries",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "more than 190 countries",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "What does 'ecosystem' mean?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "What do you mean by 'carbon footprint'?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Sorry, could you explain that again?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Oh, I get it now.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Earth Day",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "more than 190 countries",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u7-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "A national park is a large area of land where plants and animals are protected. Viet Nam has more than thirty national parks, and Cat Tien is one of the most famous.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Cat Tien National Park is about 150 kilometres north of Ho Chi Minh City. It covers about 72,000 hectares of forests, grasslands and wetlands. The park is home to more than 300 kinds of birds and many endangered species, such as gaurs and Siamese crocodiles.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The park also has a rescue centre. Workers there look after bears and monkeys that were kept illegally. When the animals are healthy, some of them return to the forest.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Visitors can walk through the forest, watch birds or visit Crocodile Lake. Cat Tien shows that national parks play a key role in the protection of wildlife.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u7-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "A national park is a large area of land where plants and animals are protected. Viet Nam has more than thirty national parks, and Cat Tien is one of the most famous.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Cat Tien National Park is about 150 kilometres north of Ho Chi Minh City. It covers about 72,000 hectares of forests, grasslands and wetlands. The park is home to more than 300 kinds of birds and many endangered species, such as gaurs and Siamese crocodiles.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The park also has a rescue centre. Workers there look after bears and monkeys that were kept illegally. When the animals are healthy, some of them return to the forest.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Visitors can walk through the forest, watch birds or visit Crocodile Lake. Cat Tien shows that national parks play a key role in the protection of wildlife.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u7-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "national park",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "the protection of wildlife",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "cover about 72,000 hectares",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "be home to",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "a rescue centre",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "play a key role in",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u7-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "national park",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "national park",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the protection of wildlife",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the protection of wildlife",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "cover about 72,000 hectares",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "cover about 72,000 hectares",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be home to",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be home to",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a rescue centre",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a rescue centre",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "play a key role in",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "play a key role in",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "national park",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "the protection of wildlife",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "cover about 72,000 hectares",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be home to",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a rescue centre",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "play a key role in",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u7-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good morning, everyone. Today I'd like to talk about water pollution. Water pollution happens when harmful things get into rivers, lakes and seas. Polluted water is unsafe for drinking and cooking. There are many causes. Factories sometimes dump waste with toxic substances into rivers. Farmers use chemicals on their fields, and when it rains, these chemicals flow into the water. People also throw plastic bags and bottles into lakes. Water pollution has a harmful effect on our life. Fish die, and people who drink dirty water can get sick. To help, we should never throw rubbish into rivers and should use less plastic.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u7-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good morning, everyone. Today I'd like to talk about water pollution. Water pollution happens when harmful things get into rivers, lakes and seas. Polluted water is unsafe for drinking and cooking. There are many causes. Factories sometimes dump waste with toxic substances into rivers. Farmers use chemicals on their fields, and when it rains, these chemicals flow into the water. People also throw plastic bags and bottles into lakes. Water pollution has a harmful effect on our life. Fish die, and people who drink dirty water can get sick. To help, we should never throw rubbish into rivers and should use less plastic.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u7-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "water pollution",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "unsafe for drinking",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "toxic substances",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "dump waste into rivers",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "have a harmful effect on",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "attend a talk",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u7-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "water pollution",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "water pollution",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "unsafe for drinking",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "unsafe for drinking",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "toxic substances",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "toxic substances",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "dump waste into rivers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "dump waste into rivers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "have a harmful effect on",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "have a harmful effect on",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "attend a talk",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "attend a talk",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "water pollution",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "unsafe for drinking",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "toxic substances",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "dump waste into rivers",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "have a harmful effect on",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u7-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "attend a talk",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u8-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Peter, how was your weekend in Can Tho?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Amazing! We visited Cai Rang Floating Market early on Sunday morning.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "What did you like most about it?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Everything happened on boats! People sold fruit and vegetables from their boats, and they hung their products on long poles so buyers could see them.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Were the products fresh?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, most of the fruit was home-grown, and we had some home-made rice noodles for breakfast. There were no price tags, so my mum had to bargain.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Do you have markets like that in England?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Not on boats! We usually shop at a supermarket or a convenience store.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u8-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Peter, how was your weekend in Can Tho?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Amazing! We visited Cai Rang Floating Market early on Sunday morning.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "What did you like most about it?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Everything happened on boats! People sold fruit and vegetables from their boats, and they hung their products on long poles so buyers could see them.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Were the products fresh?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, most of the fruit was home-grown, and we had some home-made rice noodles for breakfast. There were no price tags, so my mum had to bargain.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Do you have markets like that in England?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Not on boats! We usually shop at a supermarket or a convenience store.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u8-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "open-air market",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "home-grown",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "home-made",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "bargain",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "price tag",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "convenience store",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u8-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "open-air market",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "open-air market",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "home-grown",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "home-grown",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "home-made",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "home-made",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "bargain",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "bargain",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "price tag",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "price tag",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "convenience store",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "convenience store",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "open-air market",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "home-grown",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "home-made",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "bargain",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "price tag",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "convenience store",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u8-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My name is Hana, and my older sister Thao is a real shopaholic. Every weekend she goes to the shopping centre. She says she's only browsing, but she always comes home with new clothes. Her favourite place is a small speciality shop that sells only bags and shoes. Last week, she found a bag on sale at forty per cent off and bought it immediately. I'm different. I prefer the discount shop near our school. It offers a wide range of products at low prices, from pens and notebooks to snacks. I always check the price tag before I buy anything.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u8-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My name is Hana, and my older sister Thao is a real shopaholic. Every weekend she goes to the shopping centre. She says she's only browsing, but she always comes home with new clothes. Her favourite place is a small speciality shop that sells only bags and shoes. Last week, she found a bag on sale at forty per cent off and bought it immediately. I'm different. I prefer the discount shop near our school. It offers a wide range of products at low prices, from pens and notebooks to snacks. I always check the price tag before I buy anything.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u8-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "shopaholic",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "browsing",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "speciality shop",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "discount shop",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "on sale",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "a wide range of products",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u8-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "shopaholic",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "shopaholic",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "browsing",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "browsing",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "speciality shop",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "speciality shop",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "discount shop",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "discount shop",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "on sale",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "on sale",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a wide range of products",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "a wide range of products",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "shopaholic",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "browsing",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "speciality shop",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "discount shop",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "on sale",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "a wide range of products",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u8-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good morning, everyone. Welcome to Green Valley Shopping Centre. Please listen to our schedule for this weekend. The centre opens at 8:30 a.m. and closes at 10 p.m. Our summer sale starts tomorrow and ends next Sunday, so don't miss it! Most clothes shops are offering forty per cent off. At eleven o'clock, there is a cooking show on the ground floor. Children usually love our magic show, and it begins at three p.m. on the second floor. The free shuttle bus leaves every fifteen minutes from the main gate. We hope you enjoy your shopping. Thank you.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u8-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good morning, everyone. Welcome to Green Valley Shopping Centre. Please listen to our schedule for this weekend. The centre opens at 8:30 a.m. and closes at 10 p.m. Our summer sale starts tomorrow and ends next Sunday, so don't miss it! Most clothes shops are offering forty per cent off. At eleven o'clock, there is a cooking show on the ground floor. Children usually love our magic show, and it begins at three p.m. on the second floor. The free shuttle bus leaves every fifteen minutes from the main gate. We hope you enjoy your shopping. Thank you.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u8-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My mum always shops at the market.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I rarely buy things online.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "We never bargain at a supermarket.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "The sale starts next Monday.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "The shop opens at 9 a.m. tomorrow.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "The bus leaves at 4:30.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u8-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My mum always shops at the market.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "My mum always shops at the market.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I rarely buy things online.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I rarely buy things online.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "We never bargain at a supermarket.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "We never bargain at a supermarket.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The sale starts next Monday.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The sale starts next Monday.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The shop opens at 9 a.m. tomorrow.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The shop opens at 9 a.m. tomorrow.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The bus leaves at 4:30.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "The bus leaves at 4:30.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My mum always shops at the market.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I rarely buy things online.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "We never bargain at a supermarket.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "The sale starts next Monday.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "The shop opens at 9 a.m. tomorrow.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "The bus leaves at 4:30.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u8-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My favourite shopping place is the open-air market near my grandma's house. Everything is fresh, and the sellers are friendly. I love bargaining with them to get a lower price.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I like the discount shop on my street. Everything there costs only twenty or thirty thousand dong. I often buy school things and small gifts there. It saves me a lot of money.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I usually go to the convenience store at the end of my road. It's open twenty-four hours a day, so I can buy snacks and drinks any time. It's also very close, so it saves me time.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u8-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "My favourite shopping place is the open-air market near my grandma's house. Everything is fresh, and the sellers are friendly. I love bargaining with them to get a lower price.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I like the discount shop on my street. Everything there costs only twenty or thirty thousand dong. I often buy school things and small gifts there. It saves me a lot of money.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "I usually go to the convenience store at the end of my road. It's open twenty-four hours a day, so I can buy snacks and drinks any time. It's also very close, so it saves me time.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u8-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'm calling to make a complaint about my order.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I'd like to complain about this phone.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "It doesn't work properly.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I'm really sorry about that.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Could I get a refund, please?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "We'll send you a new one.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u8-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'm calling to make a complaint about my order.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'm calling to make a complaint about my order.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'd like to complain about this phone.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'd like to complain about this phone.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It doesn't work properly.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "It doesn't work properly.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'm really sorry about that.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'm really sorry about that.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Could I get a refund, please?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Could I get a refund, please?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "We'll send you a new one.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "We'll send you a new one.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'm calling to make a complaint about my order.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'd like to complain about this phone.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "It doesn't work properly.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'm really sorry about that.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Could I get a refund, please?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "We'll send you a new one.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u8-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Why do so many people go to shopping centres, even when they can buy almost anything online? There are several reasons.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "First, shopping centres offer a wide range of products in one place. Unlike online shopping, customers can touch and try the products before they pay. They can also compare prices in different shops.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Second, a shopping centre is a place to have fun. Teenagers often hang out with friends there, eat at the food court or watch a film. At the weekend, many centres have free live performances, such as music shows or dance contests.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Finally, some people go there just to relax or exercise. Older people like walking around the clean, cool halls in the morning. With air conditioning in summer and heating in winter, shopping centres are comfortable year-round.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u8-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Why do so many people go to shopping centres, even when they can buy almost anything online? There are several reasons.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "First, shopping centres offer a wide range of products in one place. Unlike online shopping, customers can touch and try the products before they pay. They can also compare prices in different shops.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Second, a shopping centre is a place to have fun. Teenagers often hang out with friends there, eat at the food court or watch a film. At the weekend, many centres have free live performances, such as music shows or dance contests.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Finally, some people go there just to relax or exercise. Older people like walking around the clean, cool halls in the morning. With air conditioning in summer and heating in winter, shopping centres are comfortable year-round.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u8-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "attract a lot of customers",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "hang out with friends",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "touch and try the products",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "live performances",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "air conditioning",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "year-round",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u8-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "attract a lot of customers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "attract a lot of customers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "hang out with friends",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "hang out with friends",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "touch and try the products",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "touch and try the products",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "live performances",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "live performances",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "air conditioning",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "air conditioning",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "year-round",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "year-round",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "attract a lot of customers",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "hang out with friends",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "touch and try the products",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "live performances",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "air conditioning",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "year-round",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u8-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Today, more and more people are shopping online. To shop online, you need Internet access and a smartphone or a laptop. You can buy a product or a service, such as a cinema ticket, by visiting a website or using an app. There are two ways to pay: you can pay by credit card, or you can pay on delivery. Online shopping is convenient because you can shop at any time, and it saves you time and money. However, it has some problems. Sometimes the product looks different from the photo. If you return it, you may still have to pay for delivery. And online shopping can make you a shopaholic!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u8-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Today, more and more people are shopping online. To shop online, you need Internet access and a smartphone or a laptop. You can buy a product or a service, such as a cinema ticket, by visiting a website or using an app. There are two ways to pay: you can pay by credit card, or you can pay on delivery. Online shopping is convenient because you can shop at any time, and it saves you time and money. However, it has some problems. Sometimes the product looks different from the photo. If you return it, you may still have to pay for delivery. And online shopping can make you a shopaholic!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u8-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "online shopping",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Internet access",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "pay by credit card",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "pay on delivery",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "return a product",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "save time and money",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u8-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "online shopping",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "online shopping",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Internet access",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Internet access",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pay by credit card",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pay by credit card",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pay on delivery",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "pay on delivery",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "return a product",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "return a product",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "save time and money",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "save time and money",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "online shopping",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Internet access",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "pay by credit card",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "pay on delivery",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "return a product",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u8-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "save time and money",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u9-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Thu, you look worried. Is everything OK?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Not really. My aunt phoned this morning. There was a big storm in her village in Quang Binh last night.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Oh no. Is she all right?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, she and her family are safe. They stayed in the school building because it's strong and high.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "That's good. Did the storm cause any damage?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes. It knocked down a lot of trees and damaged the roof of their house. Heavy rain also caused a flood in the rice fields.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I'm sorry to hear that. My grandparents live near the mountains, so they always worry about landslides in the rainy season.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u9-getting_started.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "m",
+    "text": "Thu, you look worried. Is everything OK?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Not really. My aunt phoned this morning. There was a big storm in her village in Quang Binh last night.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Oh no. Is she all right?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes, she and her family are safe. They stayed in the school building because it's strong and high.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "That's good. Did the storm cause any damage?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Yes. It knocked down a lot of trees and damaged the roof of their house. Heavy rain also caused a flood in the rice fields.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "I'm sorry to hear that. My grandparents live near the mountains, so they always worry about landslides in the rainy season.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u9-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "natural disaster",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "flood",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "storm",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "landslide",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "earthquake",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "volcanic eruption",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u9-getting_started.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "natural disaster",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "natural disaster",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "flood",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "flood",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "storm",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "storm",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "landslide",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "landslide",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "earthquake",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "earthquake",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "volcanic eruption",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "volcanic eruption",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-getting_started-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "natural disaster",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-getting_started-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "flood",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-getting_started-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "storm",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-getting_started-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "landslide",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-getting_started-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "earthquake",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-getting_started-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "volcanic eruption",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u9-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Last month, our school invited a rescue worker to talk about natural disasters. He told us that scientists can predict storms a few days before they come, but it is still very hard to predict earthquakes. When the local authorities give a warning, people should move to a safe place. He showed us how to prepare an emergency kit. It should have water, food, a torch, a first-aid kit and a whistle. He also told us about a flood in his province. It destroyed many houses and damaged the roads. Rescue workers used boats to take the victims to safety.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u9-closer_look_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Last month, our school invited a rescue worker to talk about natural disasters. He told us that scientists can predict storms a few days before they come, but it is still very hard to predict earthquakes. When the local authorities give a warning, people should move to a safe place. He showed us how to prepare an emergency kit. It should have water, food, a torch, a first-aid kit and a whistle. He also told us about a flood in his province. It destroyed many houses and damaged the roads. Rescue workers used boats to take the victims to safety.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u9-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "damage",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "destroy",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "give a warning",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "predict",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "victim",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "emergency kit",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u9-closer_look_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "damage",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "damage",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "destroy",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "destroy",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "give a warning",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "give a warning",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "predict",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "predict",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "victim",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "victim",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "emergency kit",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "emergency kit",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "damage",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "destroy",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "give a warning",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "predict",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "victim",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "emergency kit",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u9-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Duc, did you feel the shaking last night?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes! I was doing my homework in my room when my desk started to move.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Me too. My family was having dinner. Suddenly, the lights were swinging and some glasses fell off the table.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What were your parents doing?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "My mum was washing the dishes, and my dad was watching the news. He shouted, 'Get under the table!'",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "In my flat, my little sister was sleeping, so my mum carried her outside.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The news said it was a small earthquake far away. Luckily, nobody was hurt.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, but I was really frightened.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u9-closer_look_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Duc, did you feel the shaking last night?",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes! I was doing my homework in my room when my desk started to move.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "Me too. My family was having dinner. Suddenly, the lights were swinging and some glasses fell off the table.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "What were your parents doing?",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "My mum was washing the dishes, and my dad was watching the news. He shouted, 'Get under the table!'",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "In my flat, my little sister was sleeping, so my mum carried her outside.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "The news said it was a small earthquake far away. Luckily, nobody was hurt.",
+    "pause": 600
+   },
+   {
+    "voice": "m",
+    "text": "Yes, but I was really frightened.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u9-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I was having dinner at 7 p.m. yesterday.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "They were sleeping when the storm came.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "While we were watching TV, we felt the earthquake.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "What were you doing at that time?",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "Were you sleeping? – Yes, I was.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "She wasn't reading; she was cooking.",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u9-closer_look_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I was having dinner at 7 p.m. yesterday.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I was having dinner at 7 p.m. yesterday.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "They were sleeping when the storm came.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "They were sleeping when the storm came.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "While we were watching TV, we felt the earthquake.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "While we were watching TV, we felt the earthquake.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "What were you doing at that time?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "What were you doing at that time?",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Were you sleeping? – Yes, I was.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "Were you sleeping? – Yes, I was.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "She wasn't reading; she was cooking.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "She wasn't reading; she was cooking.",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I was having dinner at 7 p.m. yesterday.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "They were sleeping when the storm came.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "While we were watching TV, we felt the earthquake.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "What were you doing at that time?",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Were you sleeping? – Yes, I was.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-closer_look_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "She wasn't reading; she was cooking.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u9-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Welcome to our quiz, How much do you know about natural disasters? Question one: Which of these can cause landslides: heavy rain, wind or lightning? The answer is heavy rain. Question two: Which activity can also cause landslides? It's cutting down trees on hills. Question three: What scale do we use to measure earthquakes? We use the Richter scale. Question four: What can an earthquake under the sea cause? It can cause a tsunami, a series of huge waves. Question five: What do tornadoes form from? They form from thunderstorms. Did you get all five right? Well done!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u9-communication.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Welcome to our quiz, How much do you know about natural disasters? Question one: Which of these can cause landslides: heavy rain, wind or lightning? The answer is heavy rain. Question two: Which activity can also cause landslides? It's cutting down trees on hills. Question three: What scale do we use to measure earthquakes? We use the Richter scale. Question four: What can an earthquake under the sea cause? It can cause a tsunami, a series of huge waves. Question five: What do tornadoes form from? They form from thunderstorms. Did you get all five right? Well done!",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u9-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I've got some bad news.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I'm sorry to hear that.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "That's awful.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "How terrible!",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "I hope everyone is safe.",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "the Richter scale",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u9-communication.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I've got some bad news.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I've got some bad news.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'm sorry to hear that.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I'm sorry to hear that.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "That's awful.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "That's awful.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "How terrible!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "How terrible!",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I hope everyone is safe.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "I hope everyone is safe.",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the Richter scale",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "the Richter scale",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-communication-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I've got some bad news.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-communication-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I'm sorry to hear that.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-communication-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "That's awful.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-communication-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "How terrible!",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-communication-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "I hope everyone is safe.",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-communication-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "the Richter scale",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u9-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "LANDSLIDE HITS MOUNTAIN VILLAGE",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "After four days of heavy rain, a landslide hit a small village in the mountains of northern Viet Nam early on Monday morning. Rocks and mud came down the hill while most villagers were sleeping. Three houses were swept away, and two people are still missing. Rescue workers are looking for them, and volunteers have brought food, water and blankets to the victims.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "SHAKING FELT IN CITY TOWER",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "On Tuesday evening, people living in a tall building in the city centre felt a slight shaking for about twenty seconds. \"I was cooking dinner when the floor started to tremble. The lights were swinging,\" said one resident. Many people ran out of the building in fear. Scientists said that the shaking came from an earthquake more than 300 kilometres away. Luckily, there was no damage.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u9-skills_1.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "LANDSLIDE HITS MOUNTAIN VILLAGE",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "After four days of heavy rain, a landslide hit a small village in the mountains of northern Viet Nam early on Monday morning. Rocks and mud came down the hill while most villagers were sleeping. Three houses were swept away, and two people are still missing. Rescue workers are looking for them, and volunteers have brought food, water and blankets to the victims.",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "SHAKING FELT IN CITY TOWER",
+    "pause": 600
+   },
+   {
+    "voice": "f",
+    "text": "On Tuesday evening, people living in a tall building in the city centre felt a slight shaking for about twenty seconds. \"I was cooking dinner when the floor started to tremble. The lights were swinging,\" said one resident. Many people ran out of the building in fear. Scientists said that the shaking came from an earthquake more than 300 kilometres away. Luckily, there was no damage.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u9-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "heavy rain",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "be swept away",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "be missing",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "rescue workers",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "tremble",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "luckily",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u9-skills_1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "heavy rain",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "heavy rain",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be swept away",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be swept away",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be missing",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "be missing",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "rescue workers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "rescue workers",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "tremble",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "tremble",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "luckily",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "luckily",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_1-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "heavy rain",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_1-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be swept away",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_1-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "be missing",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_1-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "rescue workers",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_1-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "tremble",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_1-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "luckily",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/u9-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good evening. This is the weather news on Radio Ha Tinh. A strong storm will reach our province tomorrow night. Here is some advice to keep you safe. Before the storm, strengthen your house and prepare an emergency kit with food, water and a torch. Bring things like flowerpots and rubbish bins inside, so the wind can't blow them away. During the storm, stay inside the house and keep away from windows and glass doors. After the storm, don't leave your home immediately. Listen to instructions from local authorities. They will tell you which areas are dangerous. Stay safe, everyone.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/u9-skills_2.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Good evening. This is the weather news on Radio Ha Tinh. A strong storm will reach our province tomorrow night. Here is some advice to keep you safe. Before the storm, strengthen your house and prepare an emergency kit with food, water and a torch. Bring things like flowerpots and rubbish bins inside, so the wind can't blow them away. During the storm, stay inside the house and keep away from windows and glass doors. After the storm, don't leave your home immediately. Listen to instructions from local authorities. They will tell you which areas are dangerous. Stay safe, everyone.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases/u9-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "strengthen your house",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "prepare an emergency kit",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "stay inside",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "keep away from windows",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "follow instructions from local authorities",
+    "pause": 1200
+   },
+   {
+    "voice": "f",
+    "text": "move to a safe and high place",
+    "pause": 1200
+   }
+  ]
+ },
+ {
+  "out": "audio/phrases_shadowing/u9-skills_2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "strengthen your house",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "strengthen your house",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "prepare an emergency kit",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "prepare an emergency kit",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "stay inside",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "stay inside",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "keep away from windows",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "keep away from windows",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "follow instructions from local authorities",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "follow instructions from local authorities",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "move to a safe and high place",
+    "pause": 2500
+   },
+   {
+    "voice": "f",
+    "text": "move to a safe and high place",
+    "pause": 2500
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_2-p1.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "strengthen your house",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_2-p2.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "prepare an emergency kit",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_2-p3.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "stay inside",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_2-p4.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "keep away from windows",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_2-p5.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "follow instructions from local authorities",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/phrase/u9-skills_2-p6.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "move to a safe and high place",
+    "pause": 0
+   }
+  ]
+ },
+ {
+  "out": "audio/listening/ur3-review_skills.mp3",
+  "rate": 0,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi, I'm Mai. Last summer I went to the beach with my family, and I was shocked by all the plastic rubbish on the sand. Plastic pollution is a serious problem in our seas. Every year, millions of tonnes of plastic go into the ocean. Some of it comes from people who throw bottles and bags on beaches. Some comes from rivers. Sea animals, like turtles, often think plastic bags are food, so they eat them and die. Plastic also breaks into tiny pieces, and fish eat them. Then we eat the fish! To help, we can use fewer single-use products and pick up rubbish when we visit the beach.",
+    "pause": 600
+   }
+  ]
+ },
+ {
+  "out": "audio/listening_slow/ur3-review_skills.mp3",
+  "rate": -3,
+  "parts": [
+   {
+    "voice": "f",
+    "text": "Hi, I'm Mai. Last summer I went to the beach with my family, and I was shocked by all the plastic rubbish on the sand. Plastic pollution is a serious problem in our seas. Every year, millions of tonnes of plastic go into the ocean. Some of it comes from people who throw bottles and bags on beaches. Some comes from rivers. Sea animals, like turtles, often think plastic bags are food, so they eat them and die. Plastic also breaks into tiny pieces, and fish eat them. Then we eat the fish! To help, we can use fewer single-use products and pick up rubbish when we visit the beach.",
+    "pause": 600
+   }
+  ]
  }
 ]

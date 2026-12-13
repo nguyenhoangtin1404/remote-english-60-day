@@ -270,7 +270,7 @@
   function workflowCard() {
     return '<div class="card"><div class="grid2">' +
       '<div class="tip"><b class="h">4 phút — Từ và cụm từ</b>Nghe và đọc to từng cụm 3 lần, bật Che nghĩa để tự nhớ. Bài A Closer Look 1 có thêm phần phát âm.</div>' +
-      '<div class="tip"><b class="h">7–13 phút — Dịch và viết</b>Dịch 2–3 câu rồi mới xem đáp án; viết 3–5 câu dùng ít nhất 3 từ/cụm từ hôm nay (Skills 2: email 80–100 từ có khung sẵn).</div>' +
+      '<div class="tip"><b class="h">7–13 phút — Dịch và viết</b>Dịch 2–3 câu rồi mới xem đáp án; viết 3–5 câu dùng ít nhất 3 từ/cụm từ hôm nay (Skills 2: bài viết có khung sẵn, thường 80–100 từ như sách).</div>' +
       '<div class="tip"><b class="h">4–8 phút — Nghe hoặc đọc</b>Lần 1 không nhìn chữ, lần 2 mở transcript để kiểm tra. Skills 1: đọc trước rồi nghe.</div>' +
       '<div class="tip"><b class="h">4 phút — Nói</b>Ghi âm 30–45 giây, nghe lại, sửa 1 lỗi rồi nói lại. Cuối buổi ôn thẻ tối đa 5 phút.</div></div></div>';
   }
@@ -817,7 +817,7 @@
     function upd() {
       var t = $('#wr').value, used = 0, n = words(t);
       $$('#chips .chip').forEach(function (c, i) { var u = uses(t, d.phrases[i][0]); c.classList.toggle('used', u); if (u) used++; });
-      $('#wc').innerHTML = '<span class="num">' + n + '</span> từ · đã dùng <b class="' + (used >= 3 ? 'pos' : '') + '">' + used + '/6</b> cụm từ' + (used >= 3 ? ' · đạt mục tiêu' : ' (mục tiêu ≥ 3)') + (frame ? ' · mục tiêu 80–100 từ (cả email, như sách)' : n && n < 25 ? ' · nên viết khoảng 3–5 câu' : '');
+      $('#wc').innerHTML = '<span class="num">' + n + '</span> từ · đã dùng <b class="' + (used >= 3 ? 'pos' : '') + '">' + used + '/6</b> cụm từ' + (used >= 3 ? ' · đạt mục tiêu' : ' (mục tiêu ≥ 3)') + (frame ? ' · mục tiêu ' + (frame.target || '80–100 từ (cả bài, như sách)') : n && n < 25 ? ' · nên viết khoảng 3–5 câu' : '');
     }
     $('#wr').addEventListener('input', upd); upd();
   }
@@ -826,7 +826,7 @@
   function pronBlock(d, st) {   // A Closer Look 1: xếp từ vào cột âm
     if (!d.pron) return '';
     var p = d.pron, mine = st.pron || [];
-    return '<div class="sub-h"><span>Phát âm ' + esc(p.sounds.join(' và ')) + '</span></div><p class="meta" style="margin:0 0 var(--s-2)">Đọc to từng từ, rồi chọn cột âm đúng.</p>' +
+    return '<div class="sub-h"><span>' + esc(p.label || 'Phát âm ' + p.sounds.join(' và ')) + '</span></div><p class="meta" style="margin:0 0 var(--s-2)">Đọc to từng từ, rồi chọn cột đúng.</p>' +
       '<table class="pron"><tr><th>Từ</th><th lang="en">' + esc(p.sounds[0]) + '</th><th lang="en">' + esc(p.sounds[1]) + '</th></tr>' + p.words.map(function (w, i) {
         return '<tr><td lang="en"><button type="button" class="say-w" data-say="' + esc(w[0]) + '" aria-label="Nghe: ' + esc(w[0]) + '">' + ic('volume-2') + '</button>' + esc(w[0]) + '</td>' + [0, 1].map(function (c) {
           var on = mine[i] === c, cls = on ? (c === w[1] ? 'ok' : 'bad') : '';

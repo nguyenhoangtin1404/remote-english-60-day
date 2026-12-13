@@ -69,6 +69,32 @@ test('Skills 2: ô viết có khung mở/kết, mục tiêu 80–100 từ tính 
   } finally { await browser.close(); }
 });
 
+test('Skills 2: khung viết có target riêng (ví dụ thông báo Unit 7) thì hiện đúng mục tiêu đó', async () => {
+  const { makeUnit } = require('./fixtures/unit');
+  const u = makeUnit('7');
+  const days = u.days.map((d, i) => Object.assign({ day: i + 1, unit: '7' }, d));
+  days[5].write_frame = Object.assign({}, days[5].write_frame, { target: '50–70 từ (cả thông báo)' });
+  const { page, browser } = await openApp({ data: { units: { '7': { name: 'Environmental protection', name_vi: 'Bảo vệ môi trường' } }, days }, hash: '#/day/6' });
+  try {
+    const wc = await page.textContent('#wc');
+    assert.ok(wc.includes('mục tiêu 50–70 từ (cả thông báo)'), wc);
+    assert.ok(!wc.includes('80–100'), wc);
+  } finally { await browser.close(); }
+});
+
+test('A Closer Look 1: bài trọng âm dùng nhãn riêng thay cho "Phát âm X và Y"', async () => {
+  const { makeUnit } = require('./fixtures/unit');
+  const days = makeUnit('9').days.map((d, i) => Object.assign({ day: i + 1, unit: '9' }, d));
+  days[1].pron = { label: 'Trọng âm từ tận cùng -al và -ous', sounds: ['nhấn âm 1', 'nhấn âm 2'], words: [['national', 0], ['tremendous', 1], ['personal', 0], ['enormous', 1], ['famous', 0], ['arrival', 1]], sentences: ['A famous storm hit the coast.'] };
+  const { page, browser } = await openApp({ data: { units: { '9': { name: 'Natural disasters', name_vi: 'Thiên tai' } }, days }, hash: '#/day/2' });
+  try {
+    const h = await page.textContent('.sub-h');
+    assert.ok(h.includes('Trọng âm từ tận cùng -al và -ous'), h);
+    assert.ok(!h.includes('Phát âm nhấn'), h);
+    assert.strictEqual(await page.$$eval('.pron th', (t) => t.map((x) => x.textContent).slice(1).join('|')), 'nhấn âm 1|nhấn âm 2');
+  } finally { await browser.close(); }
+});
+
 test('thời gian ghi ở đầu bài theo định mức', async () => {
   const { page, browser } = await openApp({ hash: '#/day/1' });
   try {

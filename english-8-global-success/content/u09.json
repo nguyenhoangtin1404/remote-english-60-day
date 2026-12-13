@@ -1,0 +1,282 @@
+{
+  "days": [
+    {
+      "section": "getting_started",
+      "type": "lesson",
+      "title": "Chúng tôi đều an toàn!",
+      "title_en": "We are all safe!",
+      "phrases": [
+        ["natural disaster", "thiên tai"],
+        ["flood", "lũ lụt"],
+        ["storm", "cơn bão"],
+        ["landslide", "sạt lở đất"],
+        ["earthquake", "động đất"],
+        ["volcanic eruption", "núi lửa phun trào"]
+      ],
+      "trans": [
+        "Quê tôi bị lũ lụt hai lần trong năm nay.",
+        "Cơn bão đã làm đổ nhiều cây trong làng.",
+        "May mắn là cả gia đình tôi đều an toàn."
+      ],
+      "trans_ans": [
+        "My home town has had two floods this year.",
+        "The storm knocked down many trees in the village.",
+        "Luckily, my whole family is safe."
+      ],
+      "write": "Viết 3–4 câu: Nơi bạn sống hay gặp loại thiên tai nào? Nó thường xảy ra vào thời gian nào trong năm?",
+      "speak": "Nói 30–45 giây: Kể tên các loại thiên tai bạn biết và nói loại nào nguy hiểm nhất theo bạn, vì sao.",
+      "transcript": "Kien: Thu, you look worried. Is everything OK?\nThu: Not really. My aunt phoned this morning. There was a big storm in her village in Quang Binh last night.\nKien: Oh no. Is she all right?\nThu: Yes, she and her family are safe. They stayed in the school building because it's strong and high.\nKien: That's good. Did the storm cause any damage?\nThu: Yes. It knocked down a lot of trees and damaged the roof of their house. Heavy rain also caused a flood in the rice fields.\nKien: I'm sorry to hear that. My grandparents live near the mountains, so they always worry about landslides in the rainy season.",
+      "questions": [
+        "Vì sao Thu lo lắng? Gia đình dì của Thu có an toàn không, họ trú ở đâu?",
+        "Cơn bão gây ra những thiệt hại gì?",
+        "Ông bà của Kiên lo lắng về điều gì, vì sao?"
+      ],
+      "listen_ans": [
+        "Dì gọi điện báo đêm qua có bão lớn ở làng (Quảng Bình); cả nhà an toàn, trú ở trường học vì nhà trường chắc chắn và ở chỗ cao.",
+        "Làm đổ nhiều cây, hỏng mái nhà; mưa lớn gây lụt ruộng lúa.",
+        "Lo sạt lở đất vào mùa mưa vì sống gần núi."
+      ]
+    },
+    {
+      "section": "closer_look_1",
+      "type": "lesson",
+      "title": "Từ vựng mô tả thiên tai",
+      "title_en": "Words describing natural disasters",
+      "phrases": [
+        ["damage", "thiệt hại; làm hư hại"],
+        ["destroy", "phá huỷ"],
+        ["give a warning", "đưa ra cảnh báo"],
+        ["predict", "dự báo, dự đoán"],
+        ["victim", "nạn nhân"],
+        ["emergency kit", "bộ đồ dùng khẩn cấp"]
+      ],
+      "trans": [
+        "Chính quyền đã đưa ra cảnh báo lũ từ hôm qua.",
+        "Thật khó để dự đoán khi nào động đất xảy ra.",
+        "Chúng ta nên chuẩn bị một bộ đồ dùng khẩn cấp."
+      ],
+      "trans_ans": [
+        "The local authorities gave a flood warning yesterday.",
+        "It's hard to predict when earthquakes will happen.",
+        "We should prepare an emergency kit."
+      ],
+      "pron": {
+        "label": "Trọng âm của từ tận cùng -al và -ous",
+        "sounds": ["nhấn âm 1", "nhấn âm 2"],
+        "words": [["national", 0], ["tremendous", 1], ["personal", 0], ["enormous", 1], ["dangerous", 0], ["disastrous", 1], ["poisonous", 0], ["arrival", 1], ["typical", 0], ["traditional", 1]],
+        "sentences": [
+          "Stay away from dangerous places during a storm.",
+          "The flood caused enormous damage to personal property."
+        ]
+      },
+      "write": "Viết 4 câu về những thứ nên có trong bộ đồ dùng khẩn cấp của gia đình bạn và vì sao.",
+      "speak": "Nói 30–45 giây: Khi có cảnh báo bão hoặc lũ, gia đình bạn thường chuẩn bị những gì?",
+      "transcript": "Last month, our school invited a rescue worker to talk about natural disasters. He told us that scientists can predict storms a few days before they come, but it is still very hard to predict earthquakes. When the local authorities give a warning, people should move to a safe place. He showed us how to prepare an emergency kit. It should have water, food, a torch, a first-aid kit and a whistle. He also told us about a flood in his province. It destroyed many houses and damaged the roads. Rescue workers used boats to take the victims to safety.",
+      "questions": [
+        "Thứ gì có thể dự báo trước vài ngày, thứ gì rất khó dự báo?",
+        "Khi có cảnh báo, người dân nên làm gì? Bộ đồ dùng khẩn cấp gồm những gì?",
+        "Trận lũ ở tỉnh của nhân viên cứu hộ gây thiệt hại gì? Người ta cứu nạn nhân thế nào?"
+      ],
+      "listen_ans": [
+        "Bão có thể dự báo trước vài ngày; động đất vẫn rất khó dự báo.",
+        "Di chuyển đến nơi an toàn; nước, đồ ăn, đèn pin, hộp sơ cứu và còi.",
+        "Phá huỷ nhiều nhà, làm hỏng đường sá; nhân viên cứu hộ dùng thuyền đưa nạn nhân đến nơi an toàn."
+      ]
+    },
+    {
+      "section": "closer_look_2",
+      "type": "lesson",
+      "title": "Thì quá khứ tiếp diễn",
+      "title_en": "The past continuous",
+      "phrases": [
+        ["I was having dinner at 7 p.m. yesterday.", "Lúc 7 giờ tối qua tôi đang ăn tối."],
+        ["They were sleeping when the storm came.", "Họ đang ngủ thì cơn bão đến."],
+        ["While we were watching TV, we felt the earthquake.", "Trong khi đang xem TV, chúng tôi cảm thấy động đất."],
+        ["What were you doing at that time?", "Lúc đó bạn đang làm gì?"],
+        ["Were you sleeping? – Yes, I was.", "Bạn đang ngủ à? – Ừ, đúng vậy."],
+        ["She wasn't reading; she was cooking.", "Cô ấy không đọc sách; cô ấy đang nấu ăn."]
+      ],
+      "grammar": {
+        "title": "Thì quá khứ tiếp diễn",
+        "rules": [
+          "Cấu trúc: was / were + V-ing. Phủ định: wasn't / weren't + V-ing. Câu hỏi: Was / Were + chủ ngữ + V-ing?",
+          "Dùng để diễn tả hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ: I was having dinner at 6 p.m. yesterday.",
+          "Dùng để diễn tả hành động đang diễn ra thì một hành động khác xen vào; hành động xen vào dùng quá khứ đơn: When / While we were watching TV, we felt the earthquake.",
+          "Thường đi với: at + giờ + yesterday, at that time, when, while."
+        ],
+        "examples": [
+          "What were they doing when they felt the earthquake? – They were watching TV.",
+          "My dad was watering the flowers when the storm came."
+        ]
+      },
+      "trans": [
+        "Lúc 8 giờ tối qua tôi đang làm bài tập.",
+        "Chúng tôi đang ăn tối thì mất điện.",
+        "Lúc đó bố mẹ bạn đang làm gì?"
+      ],
+      "trans_ans": [
+        "I was doing my homework at 8 p.m. yesterday.",
+        "We were having dinner when the power went off.",
+        "What were your parents doing at that time?"
+      ],
+      "write": "Viết 4 câu: lúc 7 giờ tối qua bạn và các thành viên trong gia đình đang làm gì? Thêm 1 câu có when hoặc while (một việc đang diễn ra thì việc khác xen vào).",
+      "speak": "Nói 30–45 giây: Bạn đang làm gì lúc 6 giờ sáng, 12 giờ trưa và 9 giờ tối hôm qua?",
+      "transcript": "Ha: Duc, did you feel the shaking last night?\nDuc: Yes! I was doing my homework in my room when my desk started to move.\nHa: Me too. My family was having dinner. Suddenly, the lights were swinging and some glasses fell off the table.\nDuc: What were your parents doing?\nHa: My mum was washing the dishes, and my dad was watching the news. He shouted, 'Get under the table!'\nDuc: In my flat, my little sister was sleeping, so my mum carried her outside.\nHa: The news said it was a small earthquake far away. Luckily, nobody was hurt.\nDuc: Yes, but I was really frightened.",
+      "questions": [
+        "Đức đang làm gì khi cảm thấy rung lắc?",
+        "Khi đó gia đình Hà đang làm gì? Bố Hà bảo cả nhà làm gì?",
+        "Em gái Đức đang làm gì? Bản tin nói gì về trận động đất?"
+      ],
+      "listen_ans": [
+        "Đang làm bài tập trong phòng thì bàn bắt đầu rung.",
+        "Đang ăn tối: mẹ đang rửa bát, bố đang xem thời sự; bố hét lên bảo cả nhà chui xuống gầm bàn.",
+        "Đang ngủ nên mẹ bế ra ngoài; đó là một trận động đất nhỏ ở xa, may mắn không ai bị thương."
+      ]
+    },
+    {
+      "section": "communication",
+      "type": "lesson",
+      "title": "Báo tin xấu và đáp lại",
+      "title_en": "Giving and responding to bad news",
+      "phrases": [
+        ["I've got some bad news.", "Mình có một tin không vui."],
+        ["I'm sorry to hear that.", "Mình rất tiếc khi nghe điều đó."],
+        ["That's awful.", "Thật kinh khủng."],
+        ["How terrible!", "Thật tồi tệ!"],
+        ["I hope everyone is safe.", "Mình mong mọi người đều an toàn."],
+        ["the Richter scale", "thang Richter (đo động đất)"]
+      ],
+      "trans": [
+        "Mình có một tin không vui. Lũ đã cuốn trôi khu vườn của ông bà mình.",
+        "Mình rất tiếc khi nghe điều đó. Mong ông bà bạn đều an toàn."
+      ],
+      "trans_ans": [
+        "I've got some bad news. The flood washed away my grandparents' garden.",
+        "I'm sorry to hear that. I hope your grandparents are safe."
+      ],
+      "write": "Viết một đoạn hội thoại 4–6 lượt: một bạn báo tin xấu về một thiên tai (sạt lở, bão, lũ…), bạn kia đáp lại (I'm sorry to hear that / That's awful / I hope…).",
+      "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) báo tin xấu và đáp lại trong 2 tình huống: sạt lở đất phá huỷ vườn nhà một người bạn ở vùng núi; một trận bão làm đổ cây lớn trước cổng trường bạn. Sau đó nói: bạn trả lời đúng mấy câu trong bài nghe?",
+      "transcript": "Welcome to our quiz, How much do you know about natural disasters? Question one: Which of these can cause landslides: heavy rain, wind or lightning? The answer is heavy rain. Question two: Which activity can also cause landslides? It's cutting down trees on hills. Question three: What scale do we use to measure earthquakes? We use the Richter scale. Question four: What can an earthquake under the sea cause? It can cause a tsunami, a series of huge waves. Question five: What do tornadoes form from? They form from thunderstorms. Did you get all five right? Well done!",
+      "questions": [
+        "Thứ gì có thể gây sạt lở đất? Hoạt động nào của con người cũng có thể gây sạt lở?",
+        "Người ta dùng thang gì để đo động đất? Động đất dưới biển có thể gây ra gì?",
+        "Lốc xoáy hình thành từ đâu?"
+      ],
+      "listen_ans": [
+        "Mưa lớn; chặt cây trên đồi.",
+        "Thang Richter; sóng thần (một loạt sóng khổng lồ).",
+        "Từ những cơn giông."
+      ]
+    },
+    {
+      "section": "skills_1",
+      "type": "lesson",
+      "title": "Đọc: tin tức về thiên tai",
+      "title_en": "Reading news about natural disasters",
+      "phrases": [
+        ["heavy rain", "mưa lớn"],
+        ["be swept away", "bị cuốn trôi"],
+        ["be missing", "mất tích"],
+        ["rescue workers", "nhân viên cứu hộ"],
+        ["tremble", "rung lên"],
+        ["luckily", "may mắn thay"]
+      ],
+      "trans": [
+        "Ba ngôi nhà đã bị cuốn trôi trong trận lũ.",
+        "Nhân viên cứu hộ đang tìm kiếm những người mất tích."
+      ],
+      "trans_ans": [
+        "Three houses were swept away in the flood.",
+        "Rescue workers are looking for the missing people."
+      ],
+      "reading": "LANDSLIDE HITS MOUNTAIN VILLAGE\nAfter four days of heavy rain, a landslide hit a small village in the mountains of northern Viet Nam early on Monday morning. Rocks and mud came down the hill while most villagers were sleeping. Three houses were swept away, and two people are still missing. Rescue workers are looking for them, and volunteers have brought food, water and blankets to the victims.\nSHAKING FELT IN CITY TOWER\nOn Tuesday evening, people living in a tall building in the city centre felt a slight shaking for about twenty seconds. \"I was cooking dinner when the floor started to tremble. The lights were swinging,\" said one resident. Many people ran out of the building in fear. Scientists said that the shaking came from an earthquake more than 300 kilometres away. Luckily, there was no damage.",
+      "transcript": "LANDSLIDE HITS MOUNTAIN VILLAGE\nAfter four days of heavy rain, a landslide hit a small village in the mountains of northern Viet Nam early on Monday morning. Rocks and mud came down the hill while most villagers were sleeping. Three houses were swept away, and two people are still missing. Rescue workers are looking for them, and volunteers have brought food, water and blankets to the victims.\nSHAKING FELT IN CITY TOWER\nOn Tuesday evening, people living in a tall building in the city centre felt a slight shaking for about twenty seconds. \"I was cooking dinner when the floor started to tremble. The lights were swinging,\" said one resident. Many people ran out of the building in fear. Scientists said that the shaking came from an earthquake more than 300 kilometres away. Luckily, there was no damage.",
+      "questions": [
+        "Vì sao xảy ra sạt lở? Khi đó người dân đang làm gì?",
+        "Trận sạt lở gây thiệt hại gì? Mọi người giúp đỡ nạn nhân thế nào?",
+        "Trong toà nhà cao tầng, người dân cảm thấy gì? Nguyên nhân là gì, có thiệt hại không?"
+      ],
+      "listen_ans": [
+        "Sau 4 ngày mưa lớn; phần lớn dân làng đang ngủ.",
+        "Ba ngôi nhà bị cuốn trôi, hai người mất tích; nhân viên cứu hộ tìm kiếm, tình nguyện viên mang đồ ăn, nước, chăn đến.",
+        "Rung nhẹ khoảng 20 giây, sàn rung, đèn đung đưa; do một trận động đất cách đó hơn 300 km; may mắn không có thiệt hại."
+      ],
+      "write": "Trả lời bằng 2–3 câu: Bạn đã từng chứng kiến hoặc nghe tin về một thiên tai nào? Nó gây ra những gì?",
+      "speak": "Nói 45–60 giây, như một bản tin, về một thiên tai bạn biết: đó là loại thiên tai gì, xảy ra khi nào, ở đâu, nguyên nhân, hậu quả, mọi người đã giúp đỡ nạn nhân thế nào."
+    },
+    {
+      "section": "skills_2",
+      "type": "lesson",
+      "title": "Nghe và viết: việc cần làm trước, trong và sau thiên tai",
+      "title_en": "Things to do before, during and after a natural disaster",
+      "phrases": [
+        ["strengthen your house", "gia cố nhà cửa"],
+        ["prepare an emergency kit", "chuẩn bị bộ đồ dùng khẩn cấp"],
+        ["stay inside", "ở trong nhà"],
+        ["keep away from windows", "tránh xa cửa sổ"],
+        ["follow instructions from local authorities", "làm theo hướng dẫn của chính quyền địa phương"],
+        ["move to a safe and high place", "di chuyển đến nơi an toàn và cao ráo"]
+      ],
+      "trans": [
+        "Trong cơn bão, hãy ở trong nhà và tránh xa cửa sổ.",
+        "Hãy làm theo hướng dẫn của chính quyền địa phương."
+      ],
+      "trans_ans": [
+        "During a storm, stay inside and keep away from windows.",
+        "Follow instructions from local authorities."
+      ],
+      "write": "Viết hướng dẫn những việc cần làm trước, trong và sau một trận lũ. Cả bài 80–100 từ như sách, tính cả câu mở và các tiêu đề có sẵn.",
+      "write_frame": {
+        "open": "Here are the things you should do before, during, and after a flood.\nBefore:",
+        "close": "During:\n\nAfter:"
+      },
+      "speak": "Nói 30 giây: Trong bài nghe, việc nào cần làm trước, trong và sau cơn bão mà bạn thấy quan trọng nhất? Vì sao?",
+      "transcript": "Good evening. This is the weather news on Radio Ha Tinh. A strong storm will reach our province tomorrow night. Here is some advice to keep you safe. Before the storm, strengthen your house and prepare an emergency kit with food, water and a torch. Bring things like flowerpots and rubbish bins inside, so the wind can't blow them away. During the storm, stay inside the house and keep away from windows and glass doors. After the storm, don't leave your home immediately. Listen to instructions from local authorities. They will tell you which areas are dangerous. Stay safe, everyone.",
+      "questions": [
+        "Bản tin phát trên phương tiện gì? Cơn bão sẽ đến khi nào?",
+        "Trước cơn bão nên làm gì? Vì sao phải mang chậu hoa, thùng rác vào nhà?",
+        "Trong và sau cơn bão nên làm gì?"
+      ],
+      "listen_ans": [
+        "Trên đài phát thanh (Radio Hà Tĩnh); tối mai.",
+        "Gia cố nhà, chuẩn bị bộ đồ dùng khẩn cấp (đồ ăn, nước, đèn pin); mang vào để gió không thổi bay.",
+        "Trong bão: ở trong nhà, tránh xa cửa sổ và cửa kính; sau bão: chưa ra khỏi nhà ngay, nghe hướng dẫn của chính quyền về những khu vực nguy hiểm."
+      ]
+    },
+    {
+      "section": "looking_back",
+      "type": "lookingback",
+      "title": "Ôn tập Unit 9",
+      "exercises": [
+        { "q": "Rocks and mud coming down hills or mountains: this is a ___.", "options": ["landslide", "tornado", "flood"], "ans": "landslide" },
+        { "q": "We are donating food and money to help the ___ of the flood.", "options": ["victims", "rescuers", "warnings"], "ans": "victims" },
+        { "q": "The local authorities ___ the villagers about the storm yesterday.", "options": ["warned", "predicted", "destroyed"], "ans": "warned" },
+        { "q": "What ___ you doing at 8 o'clock yesterday evening?", "options": ["were", "did", "was"], "ans": "were" },
+        { "q": "He was watering the flowers when the tornado ___.", "options": ["came", "was coming", "comes"], "ans": "came" },
+        { "q": "Which word has a different stress pattern?", "options": ["national", "dangerous", "tremendous"], "ans": "tremendous" }
+      ]
+    },
+    {
+      "section": "project",
+      "type": "project",
+      "title": "Dự án: chúng ta biết gì về thiên tai này?",
+      "intro": "Làm theo nhóm: chọn một loại thiên tai muốn tìm hiểu thêm, tìm thông tin rồi làm poster và thuyết trình.",
+      "steps": [
+        "Chọn một loại thiên tai (bão, lũ, sạt lở, động đất, sóng thần…) và tìm thông tin theo các câu hỏi: Nguyên nhân là gì? Thường xảy ra ở đâu, khi nào? Gây ra những hậu quả gì?",
+        "Liệt kê những việc nên làm trước, trong và sau khi nó xảy ra.",
+        "Làm poster: vẽ tranh hoặc tìm ảnh phù hợp, mỗi mục viết 1–2 câu tiếng Anh.",
+        "Thuyết trình 1–2 phút, ví dụ: Our poster is about… It is caused by… Before it happens, you should…"
+      ],
+      "can_do": [
+        "use the words related to types of natural disasters and words describing natural disasters",
+        "say words ending in -al and -ous with correct stress",
+        "use the past continuous",
+        "give and respond to bad news",
+        "read about natural disasters",
+        "talk about a natural disaster",
+        "listen about things to do before, during, and after a natural disaster",
+        "write instructions about things to do before, during, and after a natural disaster"
+      ]
+    }
+  ]
+}

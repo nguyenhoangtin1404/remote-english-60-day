@@ -1,0 +1,281 @@
+{
+  "days": [
+    {
+      "section": "getting_started",
+      "type": "lesson",
+      "title": "Nơi mua sắm yêu thích của tôi",
+      "title_en": "My favourite shopping place",
+      "phrases": [
+        ["open-air market", "chợ ngoài trời"],
+        ["home-grown", "nhà trồng được"],
+        ["home-made", "tự làm ở nhà"],
+        ["bargain", "mặc cả; món hời"],
+        ["price tag", "nhãn ghi giá"],
+        ["convenience store", "cửa hàng tiện lợi"]
+      ],
+      "trans": [
+        "Rau ở chợ này đều do người dân tự trồng.",
+        "Ở chợ ngoài trời, bạn có thể mặc cả để được giá thấp hơn.",
+        "Cửa hàng tiện lợi gần nhà tôi mở cửa 24/7."
+      ],
+      "trans_ans": [
+        "The vegetables at this market are all home-grown.",
+        "At an open-air market, you can bargain to get a lower price.",
+        "The convenience store near my house is open 24/7."
+      ],
+      "write": "Viết 3–4 câu về nơi gia đình bạn hay mua sắm (chợ, siêu thị, cửa hàng tiện lợi…): ở đâu, bán gì, bạn thích gì ở đó.",
+      "speak": "Nói 30–45 giây: Bạn thích mua sắm ở chợ ngoài trời hay siêu thị hơn? Vì sao?",
+      "transcript": "Lien: Peter, how was your weekend in Can Tho?\nPeter: Amazing! We visited Cai Rang Floating Market early on Sunday morning.\nLien: What did you like most about it?\nPeter: Everything happened on boats! People sold fruit and vegetables from their boats, and they hung their products on long poles so buyers could see them.\nLien: Were the products fresh?\nPeter: Yes, most of the fruit was home-grown, and we had some home-made rice noodles for breakfast. There were no price tags, so my mum had to bargain.\nLien: Do you have markets like that in England?\nPeter: Not on boats! We usually shop at a supermarket or a convenience store.",
+      "questions": [
+        "Peter đã đi chợ nào, vào lúc nào?",
+        "Ở chợ, người ta bán hàng thế nào?",
+        "Sản phẩm ở chợ thế nào? Vì sao mẹ Peter phải mặc cả? Ở Anh gia đình Peter thường mua sắm ở đâu?"
+      ],
+      "listen_ans": [
+        "Chợ nổi Cái Răng (Cần Thơ), sáng sớm Chủ nhật.",
+        "Bán trái cây, rau trên thuyền, treo hàng lên những cây sào dài để người mua nhìn thấy.",
+        "Phần lớn trái cây nhà trồng, có bún tự làm; không có nhãn giá nên phải mặc cả; ở Anh thường mua ở siêu thị hoặc cửa hàng tiện lợi."
+      ]
+    },
+    {
+      "section": "closer_look_1",
+      "type": "lesson",
+      "title": "Từ vựng về mua sắm",
+      "title_en": "Words about shopping",
+      "phrases": [
+        ["shopaholic", "người nghiện mua sắm"],
+        ["browsing", "xem hàng (không nhất thiết mua)"],
+        ["speciality shop", "cửa hàng chuyên một loại hàng"],
+        ["discount shop", "cửa hàng giảm giá"],
+        ["on sale", "đang giảm giá"],
+        ["a wide range of products", "nhiều loại sản phẩm"]
+      ],
+      "trans": [
+        "Tôi dành cả buổi chiều chỉ để xem hàng mà không mua gì.",
+        "Đôi giày này đang giảm giá 30%.",
+        "Siêu thị có rất nhiều loại sản phẩm."
+      ],
+      "trans_ans": [
+        "I spent the whole afternoon just browsing, but I didn't buy anything.",
+        "These shoes are on sale at 30% off.",
+        "The supermarket offers a wide range of products."
+      ],
+      "pron": {
+        "sounds": ["/sp/", "/st/"],
+        "words": [["spend", 0], ["store", 1], ["space", 0], ["stall", 1], ["sport", 0], ["student", 1], ["speciality", 0], ["honest", 1], ["respect", 0], ["last", 1]],
+        "sentences": [
+          "She spends too much money in the sports shop.",
+          "The students stopped at a small food stall near the store."
+        ]
+      },
+      "write": "Viết 4 câu về thói quen mua sắm của một người bạn biết (có phải là người nghiện mua sắm không, hay mua ở đâu, có hay xem hàng mà không mua không…).",
+      "speak": "Nói 30–45 giây: Gần nhà bạn có những cửa hàng chuyên biệt nào (hiệu sách, tiệm hoa, cửa hàng đồ thể thao…)? Bạn hay vào cửa hàng nào nhất?",
+      "transcript": "My name is Hana, and my older sister Thao is a real shopaholic. Every weekend she goes to the shopping centre. She says she's only browsing, but she always comes home with new clothes. Her favourite place is a small speciality shop that sells only bags and shoes. Last week, she found a bag on sale at forty per cent off and bought it immediately. I'm different. I prefer the discount shop near our school. It offers a wide range of products at low prices, from pens and notebooks to snacks. I always check the price tag before I buy anything.",
+      "questions": [
+        "Chị Thao có thói quen mua sắm thế nào?",
+        "Nơi chị Thao thích nhất là đâu? Tuần trước chị ấy mua gì?",
+        "Hana thích mua sắm ở đâu, vì sao? Hana luôn làm gì trước khi mua?"
+      ],
+      "listen_ans": [
+        "Là người nghiện mua sắm, cuối tuần nào cũng đến trung tâm mua sắm, nói chỉ xem hàng nhưng lần nào cũng mua quần áo mới.",
+        "Một cửa hàng chuyên chỉ bán túi và giày; một chiếc túi đang giảm giá 40%.",
+        "Cửa hàng giảm giá gần trường, có nhiều loại sản phẩm giá rẻ (từ bút, vở đến đồ ăn vặt); luôn xem nhãn giá trước khi mua."
+      ]
+    },
+    {
+      "section": "closer_look_2",
+      "type": "lesson",
+      "title": "Trạng từ chỉ tần suất và hiện tại đơn chỉ tương lai",
+      "title_en": "Adverbs of frequency and present simple for future events",
+      "phrases": [
+        ["My mum always shops at the market.", "Mẹ tôi luôn mua sắm ở chợ."],
+        ["I rarely buy things online.", "Tôi hiếm khi mua đồ trên mạng."],
+        ["We never bargain at a supermarket.", "Chúng tôi không bao giờ mặc cả ở siêu thị."],
+        ["The sale starts next Monday.", "Đợt giảm giá bắt đầu vào thứ Hai tới."],
+        ["The shop opens at 9 a.m. tomorrow.", "Ngày mai cửa hàng mở cửa lúc 9 giờ sáng."],
+        ["The bus leaves at 4:30.", "Xe buýt khởi hành lúc 4 giờ 30."]
+      ],
+      "grammar": {
+        "title": "Trạng từ chỉ tần suất và hiện tại đơn chỉ tương lai",
+        "rules": [
+          "Trạng từ chỉ tần suất (từ nhiều đến ít): always, usually, often, sometimes, rarely / seldom, never.",
+          "Vị trí: đứng trước động từ thường (She often goes to the market) và sau động từ be (He is never late).",
+          "Hiện tại đơn có thể diễn tả sự việc tương lai theo thời gian biểu, lịch trình: The train leaves at 8:00 tomorrow. The summer sales end next Sunday.",
+          "Với kế hoạch hoặc quyết định không theo lịch trình, dùng will hoặc be going to, không dùng hiện tại đơn."
+        ],
+        "examples": [
+          "I sometimes go browsing with my friends at the weekend.",
+          "Hurry up! The film starts in ten minutes."
+        ]
+      },
+      "trans": [
+        "Tôi hiếm khi mua quần áo trên mạng.",
+        "Hội chợ sách khai mạc vào thứ Bảy tới.",
+        "Siêu thị đóng cửa lúc 10 giờ tối nay."
+      ],
+      "trans_ans": [
+        "I rarely buy clothes online.",
+        "The book fair opens next Saturday.",
+        "The supermarket closes at 10 p.m. tonight."
+      ],
+      "write": "Viết 4 câu: 2 câu về thói quen mua sắm của gia đình bạn có trạng từ chỉ tần suất, 2 câu về lịch trình sắp tới (giờ mở cửa, giờ tàu xe, ngày bắt đầu giảm giá…) dùng hiện tại đơn.",
+      "speak": "Nói 30–45 giây: Gia đình bạn thường mua sắm ở đâu, bao lâu một lần? Tuần tới có sự kiện gì theo lịch (một hội chợ, một chuyến đi…)?",
+      "transcript": "Good morning, everyone. Welcome to Green Valley Shopping Centre. Please listen to our schedule for this weekend. The centre opens at 8:30 a.m. and closes at 10 p.m. Our summer sale starts tomorrow and ends next Sunday, so don't miss it! Most clothes shops are offering forty per cent off. At eleven o'clock, there is a cooking show on the ground floor. Children usually love our magic show, and it begins at three p.m. on the second floor. The free shuttle bus leaves every fifteen minutes from the main gate. We hope you enjoy your shopping. Thank you.",
+      "questions": [
+        "Trung tâm mua sắm mở cửa và đóng cửa lúc mấy giờ? Đợt giảm giá mùa hè diễn ra khi nào?",
+        "Có những chương trình biểu diễn nào, lúc mấy giờ, ở đâu?",
+        "Xe buýt đưa đón miễn phí chạy thế nào?"
+      ],
+      "listen_ans": [
+        "Mở cửa 8 giờ 30 sáng, đóng cửa 10 giờ tối; đợt giảm giá bắt đầu ngày mai và kết thúc Chủ nhật tới.",
+        "Chương trình nấu ăn lúc 11 giờ ở tầng trệt; ảo thuật lúc 3 giờ chiều ở tầng hai.",
+        "Cứ 15 phút một chuyến, xuất phát từ cổng chính."
+      ]
+    },
+    {
+      "section": "communication",
+      "type": "lesson",
+      "title": "Phàn nàn",
+      "title_en": "Making complaints",
+      "phrases": [
+        ["I'm calling to make a complaint about my order.", "Tôi gọi để phàn nàn về đơn hàng của tôi."],
+        ["I'd like to complain about this phone.", "Tôi muốn phàn nàn về chiếc điện thoại này."],
+        ["It doesn't work properly.", "Nó không hoạt động bình thường."],
+        ["I'm really sorry about that.", "Tôi thật sự xin lỗi về chuyện đó."],
+        ["Could I get a refund, please?", "Tôi có thể được hoàn tiền không?"],
+        ["We'll send you a new one.", "Chúng tôi sẽ gửi cho bạn cái mới."]
+      ],
+      "trans": [
+        "Tôi muốn phàn nàn về đôi giày tôi mua hôm qua.",
+        "Tôi thật sự xin lỗi. Chúng tôi sẽ gửi cho bạn đôi mới."
+      ],
+      "trans_ans": [
+        "I'd like to complain about the shoes I bought yesterday.",
+        "I'm really sorry. We'll send you a new pair."
+      ],
+      "write": "Viết một đoạn hội thoại 4–6 lượt: khách hàng phàn nàn về một món hàng (hộp sữa hết hạn, áo bị rách, tai nghe không kêu…), nhân viên xin lỗi và đưa ra cách giải quyết.",
+      "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) phàn nàn trong 2 tình huống: hộp bánh bạn mua đã hết hạn 3 ngày; nhân viên cửa hàng không nhiệt tình giúp bạn. Sau đó nói: nơi mua sắm yêu thích của bạn là đâu, vì sao?",
+      "transcript": "Linh: My favourite shopping place is the open-air market near my grandma's house. Everything is fresh, and the sellers are friendly. I love bargaining with them to get a lower price.\nTuan: I like the discount shop on my street. Everything there costs only twenty or thirty thousand dong. I often buy school things and small gifts there. It saves me a lot of money.\nSophie: I usually go to the convenience store at the end of my road. It's open twenty-four hours a day, so I can buy snacks and drinks any time. It's also very close, so it saves me time.",
+      "questions": [
+        "Linh thích mua sắm ở đâu, vì sao?",
+        "Tuấn thích cửa hàng nào? Ở đó bạn ấy hay mua gì?",
+        "Sophie thường đi đâu? Nơi đó có ưu điểm gì?"
+      ],
+      "listen_ans": [
+        "Chợ ngoài trời gần nhà bà; hàng tươi, người bán thân thiện, thích mặc cả để được giá thấp hơn.",
+        "Cửa hàng giảm giá trên phố nhà mình (mọi thứ chỉ 20–30 nghìn đồng); hay mua đồ dùng học tập và quà nhỏ, tiết kiệm nhiều tiền.",
+        "Cửa hàng tiện lợi cuối đường; mở cửa 24 giờ nên mua đồ ăn vặt, đồ uống lúc nào cũng được, lại rất gần nên tiết kiệm thời gian."
+      ]
+    },
+    {
+      "section": "skills_1",
+      "type": "lesson",
+      "title": "Đọc: vì sao người ta đến trung tâm mua sắm",
+      "title_en": "Why people go to shopping centres",
+      "phrases": [
+        ["attract a lot of customers", "thu hút nhiều khách hàng"],
+        ["hang out with friends", "đi chơi với bạn bè"],
+        ["touch and try the products", "sờ và dùng thử sản phẩm"],
+        ["live performances", "các buổi biểu diễn trực tiếp"],
+        ["air conditioning", "điều hoà không khí"],
+        ["year-round", "quanh năm"]
+      ],
+      "trans": [
+        "Trung tâm mua sắm thu hút nhiều khách hàng vào cuối tuần.",
+        "Thanh thiếu niên thường đến đó để đi chơi với bạn bè."
+      ],
+      "trans_ans": [
+        "Shopping centres attract a lot of customers at the weekend.",
+        "Teenagers often go there to hang out with friends."
+      ],
+      "reading": "Why do so many people go to shopping centres, even when they can buy almost anything online? There are several reasons.\nFirst, shopping centres offer a wide range of products in one place. Unlike online shopping, customers can touch and try the products before they pay. They can also compare prices in different shops.\nSecond, a shopping centre is a place to have fun. Teenagers often hang out with friends there, eat at the food court or watch a film. At the weekend, many centres have free live performances, such as music shows or dance contests.\nFinally, some people go there just to relax or exercise. Older people like walking around the clean, cool halls in the morning. With air conditioning in summer and heating in winter, shopping centres are comfortable year-round.",
+      "transcript": "Why do so many people go to shopping centres, even when they can buy almost anything online? There are several reasons.\nFirst, shopping centres offer a wide range of products in one place. Unlike online shopping, customers can touch and try the products before they pay. They can also compare prices in different shops.\nSecond, a shopping centre is a place to have fun. Teenagers often hang out with friends there, eat at the food court or watch a film. At the weekend, many centres have free live performances, such as music shows or dance contests.\nFinally, some people go there just to relax or exercise. Older people like walking around the clean, cool halls in the morning. With air conditioning in summer and heating in winter, shopping centres are comfortable year-round.",
+      "questions": [
+        "So với mua trên mạng, mua ở trung tâm mua sắm có lợi gì?",
+        "Ở trung tâm mua sắm có những hoạt động vui chơi nào?",
+        "Vì sao một số người đến đó chỉ để thư giãn hoặc tập thể dục?"
+      ],
+      "listen_ans": [
+        "Nhiều loại sản phẩm ở một chỗ; được sờ, dùng thử trước khi trả tiền; so sánh giá giữa các cửa hàng.",
+        "Thanh thiếu niên đi chơi với bạn, ăn ở khu ẩm thực, xem phim; cuối tuần có biểu diễn trực tiếp miễn phí như ca nhạc, thi nhảy.",
+        "Người lớn tuổi thích đi bộ trong các sảnh sạch, mát; có điều hoà mùa hè, sưởi mùa đông nên dễ chịu quanh năm."
+      ],
+      "write": "Trả lời bằng 2–3 câu: Bạn thường đến trung tâm mua sắm để làm gì?",
+      "speak": "Nói 45–60 giây về một trung tâm mua sắm, siêu thị hoặc chợ ở nơi bạn sống: ở đâu, đi bằng gì, giờ mở cửa, bạn làm gì ở đó, bạn thích và không thích điều gì."
+    },
+    {
+      "section": "skills_2",
+      "type": "lesson",
+      "title": "Nghe và viết: mua sắm trực tuyến",
+      "title_en": "Online shopping",
+      "phrases": [
+        ["online shopping", "mua sắm trực tuyến"],
+        ["Internet access", "kết nối mạng"],
+        ["pay by credit card", "trả bằng thẻ tín dụng"],
+        ["pay on delivery", "trả tiền khi nhận hàng"],
+        ["return a product", "trả lại sản phẩm"],
+        ["save time and money", "tiết kiệm thời gian và tiền bạc"]
+      ],
+      "trans": [
+        "Mua sắm trực tuyến giúp tiết kiệm thời gian.",
+        "Bạn có thể trả tiền khi nhận hàng."
+      ],
+      "trans_ans": [
+        "Online shopping helps you save time.",
+        "You can pay on delivery."
+      ],
+      "write": "Viết đoạn văn về ưu điểm HOẶC nhược điểm của một kiểu mua sắm (mua trực tuyến, ở siêu thị hoặc ở chợ ngoài trời). Điền kiểu mua sắm vào chỗ ___, chọn một trong hai từ ở câu mở và câu kết. Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+      "write_frame": {
+        "open": "Shopping ___ has some advantages / disadvantages. Firstly,",
+        "close": "That is why I like / don't like shopping ___."
+      },
+      "speak": "Nói 30 giây: Gia đình bạn đã bao giờ mua hàng trên mạng chưa? Bạn có hài lòng không?",
+      "transcript": "Today, more and more people are shopping online. To shop online, you need Internet access and a smartphone or a laptop. You can buy a product or a service, such as a cinema ticket, by visiting a website or using an app. There are two ways to pay: you can pay by credit card, or you can pay on delivery. Online shopping is convenient because you can shop at any time, and it saves you time and money. However, it has some problems. Sometimes the product looks different from the photo. If you return it, you may still have to pay for delivery. And online shopping can make you a shopaholic!",
+      "questions": [
+        "Để mua sắm trực tuyến, bạn cần gì? Bạn có thể mua những gì?",
+        "Có mấy cách trả tiền? Mua sắm trực tuyến có ưu điểm gì?",
+        "Mua sắm trực tuyến có những vấn đề gì?"
+      ],
+      "listen_ans": [
+        "Kết nối mạng và điện thoại thông minh hoặc máy tính xách tay; mua sản phẩm hoặc dịch vụ (ví dụ vé xem phim) qua trang web hoặc ứng dụng.",
+        "Hai cách: trả bằng thẻ tín dụng hoặc trả khi nhận hàng; tiện lợi vì mua lúc nào cũng được, tiết kiệm thời gian và tiền bạc.",
+        "Sản phẩm đôi khi khác ảnh; trả hàng có thể vẫn phải trả phí giao hàng; có thể khiến bạn nghiện mua sắm."
+      ]
+    },
+    {
+      "section": "looking_back",
+      "type": "lookingback",
+      "title": "Ôn tập Unit 8",
+      "exercises": [
+        { "q": "My sister spends too much time and money shopping. She's a ___.", "options": ["shopaholic", "seller", "bargain"], "ans": "shopaholic" },
+        { "q": "I'm not buying anything. I'm just ___.", "options": ["browsing", "bargaining", "delivering"], "ans": "browsing" },
+        { "q": "These jeans are ___ sale at 50% off this week.", "options": ["on", "in", "at"], "ans": "on" },
+        { "q": "We ___ go to the supermarket because it's very far from our home.", "options": ["rarely", "always", "usually"], "ans": "rarely" },
+        { "q": "Hurry up! The shuttle bus ___ in five minutes.", "options": ["leaves", "left", "has left"], "ans": "leaves" },
+        { "q": "Which word begins with the sound /st/ ?", "options": ["spend", "stall", "space"], "ans": "stall" }
+      ]
+    },
+    {
+      "section": "project",
+      "type": "project",
+      "title": "Dự án: nơi mua sắm mơ ước của em",
+      "intro": "Làm cá nhân: tưởng tượng một nơi mua sắm bạn muốn có ở khu phố mình, vẽ hoặc tìm ảnh minh hoạ rồi giới thiệu trước lớp.",
+      "steps": [
+        "Đặt tên cho nơi mua sắm và vẽ hoặc tìm một bức ảnh giống với ý tưởng của bạn.",
+        "Ghi chú: nó đẹp và tiện lợi thế nào; có những sản phẩm, dịch vụ, hoạt động giải trí gì; điều gì đặc biệt.",
+        "Viết 5–6 câu tiếng Anh giới thiệu, dùng ít nhất 2 trạng từ chỉ tần suất.",
+        "Thuyết trình 1–2 phút, ví dụ: My dream shopping place is called… It opens at… You can always find… What's special about it is…"
+      ],
+      "can_do": [
+        "use the words related to shopping",
+        "say the sounds /sp/ and /st/ correctly in words and sentences",
+        "recognise and use adverbs of frequency and the present simple for future events",
+        "make complaints",
+        "read about the reasons people go to shopping centres",
+        "talk about a shopping place",
+        "listen to a talk about online shopping",
+        "write a paragraph about the advantages or disadvantages of a type of shopping"
+      ]
+    }
+  ]
+}

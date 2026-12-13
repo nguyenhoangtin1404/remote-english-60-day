@@ -99,7 +99,7 @@ Chủ đề 4 kỹ năng (Skills 1 = Đọc + Nói, Skills 2 = Nghe + Viết), t
 | 12 | khả năng có sự sống trên hành tinh khác | điều kiện để hành tinh có thể nuôi sống con người | một hành tinh tưởng tượng và sinh vật trên đó | đoạn văn tả sinh vật tưởng tượng ở hành tinh khác |
 
 Độ dài bài viết Skills 2 và Review Skills: **80–100 từ** như sách (tính cả câu mở và câu kết).
-Unit 7 (notice) và Unit 11 (đoạn văn ý kiến) kiểm lại yêu cầu độ dài trong sách khi soạn.
+Unit 7 (notice): sách không quy định số từ → khung viết đặt mục tiêu riêng 55–75 từ (cả thông báo). Unit 11 (đoạn văn ý kiến) kiểm lại yêu cầu độ dài trong sách khi soạn.
 Project: giữ đủ các mục "Now I can…" như sách (Unit 1 có 8 mục).
 Review Language phải có đủ 3 mảng: phát âm, từ vựng, ngữ pháp. Review Skills có đủ 4 kỹ năng; dạng bài viết theo đúng sách
 (ví dụ Review 2 là viết câu hoàn chỉnh từ gợi ý, không phải đoạn văn).
@@ -141,7 +141,8 @@ Trường chung: `day` (1–104), `unit` ("1"… "12", "R1"… "R4"), `section`
   → hoạt động xếp từ vào cột âm trong bước Cụm từ.
 - `grammar` (A Closer Look 2): `{ title, rules: [...], examples: [...] }` → thẻ "Ghi nhớ" trên bước Dịch.
 - `reading` (Skills 1): đoạn đọc ~150 từ; `transcript` = chính đoạn đó, bước Nghe hiện "Đọc trước".
-- `write_frame` (Skills 2): `{ open: "...", close: "..." }` → khung viết.
+- `write_frame` (Skills 2): `{ open: "...", close: "...", target?: "..." }` → khung viết; `target` thay nhãn mục tiêu mặc định "80–100 từ (cả bài, như sách)".
+- `pron.label` (tuỳ chọn): tiêu đề riêng cho bài phát âm không phải cặp âm (Unit 9: trọng âm -al / -ous, hai cột "nhấn âm 1 / nhấn âm 2").
 
 `lookingback`: `exercises: [{ q, options?, ans }]` (5–6 câu điền/chọn, kiểu Looking Back) + ôn thẻ của 6 bài trong Unit.
 

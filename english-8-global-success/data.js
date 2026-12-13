@@ -1,5 +1,5 @@
 /* TỰ SINH từ content/ bằng scripts/build-data.js — đừng sửa tay. */
-window.UNITS = {"1":{"name":"Leisure time","name_vi":"Thời gian rảnh rỗi"},"2":{"name":"Life in the countryside","name_vi":"Cuộc sống ở nông thôn"},"3":{"name":"Teenagers","name_vi":"Tuổi thiếu niên"},"4":{"name":"Ethnic groups of Viet Nam","name_vi":"Các dân tộc Việt Nam"},"5":{"name":"Our customs and traditions","name_vi":"Phong tục và truyền thống"},"6":{"name":"Lifestyles","name_vi":"Lối sống"},"R1":{"name":"Review 1","name_vi":"Ôn tập Unit 1–3"},"R2":{"name":"Review 2","name_vi":"Ôn tập Unit 4–6"}};
+window.UNITS = {"1":{"name":"Leisure time","name_vi":"Thời gian rảnh rỗi"},"2":{"name":"Life in the countryside","name_vi":"Cuộc sống ở nông thôn"},"3":{"name":"Teenagers","name_vi":"Tuổi thiếu niên"},"4":{"name":"Ethnic groups of Viet Nam","name_vi":"Các dân tộc Việt Nam"},"5":{"name":"Our customs and traditions","name_vi":"Phong tục và truyền thống"},"6":{"name":"Lifestyles","name_vi":"Lối sống"},"7":{"name":"Environmental protection","name_vi":"Bảo vệ môi trường"},"8":{"name":"Shopping","name_vi":"Mua sắm"},"9":{"name":"Natural disasters","name_vi":"Thiên tai"},"R1":{"name":"Review 1","name_vi":"Ôn tập Unit 1–3"},"R2":{"name":"Review 2","name_vi":"Ôn tập Unit 4–6"},"R3":{"name":"Review 3","name_vi":"Ôn tập Unit 7–9"}};
 window.DAYS = [
  {
   "day": 1,
@@ -3199,5 +3199,1606 @@ window.DAYS = [
   ],
   "write": "Chủ đề: Respect for the elders. Viết 5 câu hoàn chỉnh từ gợi ý (có thể thêm hoặc đổi dạng từ): 1. Vietnamese children / often / greet / elders / when / come home. 2. We / should / use / both hands / give / something / grandparents. 3. At Tet / children / wish / grandparents / longevity. 4. It / be / good idea / listen / carefully / when / elders / speak. 5. If / you / help / grandparents / housework / they / be / very happy.",
   "speak": "Nói 45–60 giây: Vì sao nhiều người chuyển từ nông thôn lên thành phố? Chọn 2–3 lý do (tìm việc lương cao, dịch vụ tốt hơn, cơ hội học tập tốt hơn, nhiều món ăn và hình thức giải trí…) và giải thích lựa chọn của bạn."
+ },
+ {
+  "day": 53,
+  "unit": "7",
+  "section": "getting_started",
+  "type": "lesson",
+  "title": "Ở câu lạc bộ Sống xanh",
+  "title_en": "At the Green Club",
+  "phrases": [
+   [
+    "environmental protection",
+    "bảo vệ môi trường"
+   ],
+   [
+    "pollution",
+    "sự ô nhiễm"
+   ],
+   [
+    "habitat loss",
+    "sự mất môi trường sống"
+   ],
+   [
+    "reduce our carbon footprint",
+    "giảm lượng khí CO2 chúng ta thải ra"
+   ],
+   [
+    "single-use products",
+    "sản phẩm dùng một lần"
+   ],
+   [
+    "the 3Rs: reduce, reuse, recycle",
+    "3R: giảm, tái sử dụng, tái chế"
+   ]
+  ],
+  "trans": [
+   "Ô nhiễm là một vấn đề nghiêm trọng ở thành phố của tôi.",
+   "Chúng ta nên tránh dùng sản phẩm dùng một lần.",
+   "Đi xe đạp giúp giảm lượng khí CO2 chúng ta thải ra."
+  ],
+  "trans_ans": [
+   "Pollution is a serious problem in my city.",
+   "We should avoid using single-use products.",
+   "Cycling helps reduce our carbon footprint."
+  ],
+  "write": "Viết 3–4 câu: Nơi bạn sống đang gặp vấn đề môi trường gì? Gia đình bạn có thể làm gì để bảo vệ môi trường?",
+  "speak": "Nói 30–45 giây: Kể 3 việc bạn có thể làm ở nhà và ở trường để giảm rác thải và tiết kiệm năng lượng.",
+  "transcript": "Club leader: Good afternoon, everyone. Today our topic is environmental protection. What environmental problems do we have in our town?\nKhoa: Air pollution, I think. There's too much traffic.\nHanh: And habitat loss. People cut down the trees near the river to build new houses.\nClub leader: Right. So how can we help?\nKhoa: We can reduce our carbon footprint. For example, we can cycle to school and turn off the lights when we leave a room.\nHanh: We should also follow the 3Rs: reduce, reuse and recycle. And we should stop using single-use products like plastic straws.\nClub leader: Great ideas. Let's make a plan for our class.",
+  "questions": [
+   "Hai bạn nêu những vấn đề môi trường nào ở thị trấn?",
+   "Khoa đề xuất cách nào để giảm lượng khí CO2 thải ra?",
+   "Hanh đề xuất thêm những gì?"
+  ],
+  "listen_ans": [
+   "Ô nhiễm không khí (quá nhiều xe cộ) và mất môi trường sống (người ta chặt cây gần sông để xây nhà).",
+   "Đạp xe đến trường và tắt đèn khi ra khỏi phòng.",
+   "Làm theo 3R (giảm, tái sử dụng, tái chế) và ngừng dùng sản phẩm dùng một lần như ống hút nhựa."
+  ]
+ },
+ {
+  "day": 54,
+  "unit": "7",
+  "section": "closer_look_1",
+  "type": "lesson",
+  "title": "Từ vựng bảo vệ môi trường",
+  "title_en": "Protecting the environment",
+  "phrases": [
+   [
+    "habitat",
+    "môi trường sống"
+   ],
+   [
+    "ecosystem",
+    "hệ sinh thái"
+   ],
+   [
+    "endangered species",
+    "loài có nguy cơ tuyệt chủng"
+   ],
+   [
+    "carbon dioxide",
+    "khí CO2"
+   ],
+   [
+    "cutting down trees",
+    "việc chặt cây"
+   ],
+   [
+    "picking up rubbish",
+    "việc nhặt rác"
+   ]
+  ],
+  "trans": [
+   "Rừng là môi trường sống của nhiều loài động vật.",
+   "Cây hấp thụ khí CO2 và thải ra khí ô-xy.",
+   "Việc chặt cây phá huỷ hệ sinh thái."
+  ],
+  "trans_ans": [
+   "Forests are the habitat of many animals.",
+   "Trees absorb carbon dioxide and release oxygen.",
+   "Cutting down trees destroys the ecosystem."
+  ],
+  "pron": {
+   "sounds": [
+    "/bl/",
+    "/kl/"
+   ],
+   "words": [
+    [
+     "blue",
+     0
+    ],
+    [
+     "clean",
+     1
+    ],
+    [
+     "blow",
+     0
+    ],
+    [
+     "class",
+     1
+    ],
+    [
+     "blanket",
+     0
+    ],
+    [
+     "clear",
+     1
+    ],
+    [
+     "block",
+     0
+    ],
+    [
+     "climate",
+     1
+    ],
+    [
+     "problem",
+     0
+    ],
+    [
+     "include",
+     1
+    ]
+   ],
+   "sentences": [
+    "A blue blanket blew off the block of flats.",
+    "Our class cleans the clear stream every week."
+   ]
+  },
+  "write": "Viết 4 câu về một hệ sinh thái gần nơi bạn sống (cánh rừng, dòng sông, cái ao…), dùng ít nhất 3 từ hôm nay.",
+  "speak": "Nói 30–45 giây: Kể tên một loài có nguy cơ tuyệt chủng bạn biết. Nó sống ở đâu, vì sao nó gặp nguy hiểm?",
+  "transcript": "Hi, I'm Duy. Last Sunday, my class went to a small mangrove forest near the sea. Our teacher said it is a special ecosystem. The trees protect the coast from storms, and they absorb a lot of carbon dioxide. The forest is also the habitat of many birds, crabs and fish. Some of the birds there are endangered species. Sadly, people are cutting down trees to build fish farms, and visitors leave plastic bags everywhere. So we spent the morning picking up rubbish. We collected twelve bags of it! Before we left, we planted thirty young trees.",
+  "questions": [
+   "Lớp của Duy đi đâu? Rừng ngập mặn giúp ích gì?",
+   "Những loài nào sống ở đó? Rừng đang gặp những vấn đề gì?",
+   "Cả lớp đã làm gì vào buổi sáng và trước khi về?"
+  ],
+  "listen_ans": [
+   "Đến một khu rừng ngập mặn nhỏ gần biển; cây bảo vệ bờ biển khỏi bão và hấp thụ nhiều khí CO2.",
+   "Nhiều loài chim (có loài sắp tuyệt chủng), cua và cá; người ta chặt cây để làm trại nuôi cá, du khách vứt túi nhựa khắp nơi.",
+   "Nhặt rác (được 12 túi); trước khi về trồng 30 cây non."
+  ]
+ },
+ {
+  "day": 55,
+  "unit": "7",
+  "section": "closer_look_2",
+  "type": "lesson",
+  "title": "Câu phức với mệnh đề trạng ngữ chỉ thời gian",
+  "title_en": "Complex sentences with adverb clauses of time",
+  "phrases": [
+   [
+    "When it rains, the river gets dirty.",
+    "Khi trời mưa, dòng sông bị bẩn."
+   ],
+   [
+    "While we were walking, we saw a fire.",
+    "Trong khi đang đi bộ, chúng tôi thấy một đám cháy."
+   ],
+   [
+    "Turn off the lights before you leave.",
+    "Hãy tắt đèn trước khi ra về."
+   ],
+   [
+    "After the storm, we cleaned the beach.",
+    "Sau cơn bão, chúng tôi dọn bãi biển."
+   ],
+   [
+    "Wait until the rain stops.",
+    "Hãy đợi đến khi tạnh mưa."
+   ],
+   [
+    "As soon as I get home, I'll call you.",
+    "Ngay khi về đến nhà, mình sẽ gọi cho bạn."
+   ]
+  ],
+  "grammar": {
+   "title": "Câu phức với mệnh đề trạng ngữ chỉ thời gian",
+   "rules": [
+    "Câu phức gồm một mệnh đề độc lập và ít nhất một mệnh đề phụ thuộc: The roads were slippery (độc lập) when it rained (phụ thuộc).",
+    "Mệnh đề trạng ngữ chỉ thời gian cho biết khi nào việc gì xảy ra, bắt đầu bằng: when, while, before, after, until / till, as soon as.",
+    "Mệnh đề thời gian có thể đứng trước (có dấu phẩy) hoặc sau mệnh đề chính: As soon as they arrive, we'll have lunch. = We'll have lunch as soon as they arrive.",
+    "Nói về tương lai: mệnh đề thời gian dùng hiện tại đơn, không dùng will: I'll call you when I get home (không nói when I will get home)."
+   ],
+   "examples": [
+    "We picked up all the rubbish before we left the beach.",
+    "Don't go out to play until you finish your homework."
+   ]
+  },
+  "trans": [
+   "Chúng tôi dọn sạch khu cắm trại trước khi rời đi.",
+   "Ngay khi thấy khói, chúng tôi gọi cho đội kiểm lâm.",
+   "Bạn có thể ở lại đến khi tạnh mưa."
+  ],
+  "trans_ans": [
+   "We cleaned up the campsite before we left.",
+   "As soon as we saw the smoke, we called the forest rangers.",
+   "You can stay until the rain stops."
+  ],
+  "write": "Viết 4 câu phức về những việc bảo vệ môi trường bạn làm hằng ngày, dùng 4 từ khác nhau: when, before, after, until, as soon as, while.",
+  "speak": "Nói 30–45 giây: Kể lại một ngày bạn tham gia dọn vệ sinh hoặc trồng cây, dùng ít nhất 3 mệnh đề thời gian (When… / After… / Before…).",
+  "transcript": "Bao: Hi Nga. What did you do last weekend?\nNga: My family went camping in the forest. When we arrived, we saw rubbish everywhere.\nBao: Oh no. What did you do?\nNga: Before we put up our tent, we picked up all the plastic bottles. While my dad was building a campfire, my brother found an injured bird.\nBao: Really? What happened to it?\nNga: As soon as we saw it, we called the forest rangers. We waited until they came and took it to a rescue centre.\nBao: Good job! Did you leave the campsite clean?\nNga: Of course. After we put out the fire, we took all our rubbish home.",
+  "questions": [
+   "Khi đến khu rừng, gia đình Nga thấy gì? Họ làm gì trước khi dựng lều?",
+   "Trong khi bố Nga đốt lửa trại thì chuyện gì xảy ra? Họ làm gì ngay sau đó?",
+   "Trước khi rời khu cắm trại, gia đình Nga làm gì?"
+  ],
+  "listen_ans": [
+   "Rác khắp nơi; nhặt hết chai nhựa trước khi dựng lều.",
+   "Em trai Nga tìm thấy một con chim bị thương; họ gọi ngay cho kiểm lâm và đợi đến khi kiểm lâm tới đưa chim về trung tâm cứu hộ.",
+   "Dập lửa trại rồi mang hết rác về nhà."
+  ]
+ },
+ {
+  "day": 56,
+  "unit": "7",
+  "section": "communication",
+  "type": "lesson",
+  "title": "Hỏi lại để làm rõ ý",
+  "title_en": "Asking for clarification",
+  "phrases": [
+   [
+    "What does 'ecosystem' mean?",
+    "'Ecosystem' nghĩa là gì?"
+   ],
+   [
+    "What do you mean by 'carbon footprint'?",
+    "Ý bạn 'carbon footprint' là gì?"
+   ],
+   [
+    "Sorry, could you explain that again?",
+    "Xin lỗi, bạn giải thích lại được không?"
+   ],
+   [
+    "Oh, I get it now.",
+    "À, giờ mình hiểu rồi."
+   ],
+   [
+    "Earth Day",
+    "Ngày Trái Đất"
+   ],
+   [
+    "more than 190 countries",
+    "hơn 190 quốc gia"
+   ]
+  ],
+  "trans": [
+   "'Habitat loss' nghĩa là gì vậy?",
+   "À, giờ mình hiểu rồi. Cảm ơn bạn."
+  ],
+  "trans_ans": [
+   "What does 'habitat loss' mean?",
+   "Oh, I get it now. Thank you."
+  ],
+  "write": "Viết một đoạn hội thoại 4–6 lượt: một bạn hỏi nghĩa của một từ về môi trường (What does … mean? / What do you mean by …?), bạn kia giải thích, kết thúc bằng Oh, I get it now.",
+  "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai): hỏi lại nghĩa của 2 cụm từ 'single-use products' và 'endangered species'. Sau đó nói: vào Ngày Trái Đất năm nay bạn sẽ làm gì?",
+  "transcript": "Hello, everyone. This is your school radio. Every year on the twenty-second of April, people in more than one hundred and ninety countries celebrate Earth Day. On this day, people do many things to protect our planet. Some people plant trees in their neighbourhood. Trees give us fresh air and homes for animals. Other people pick up litter in parks and on beaches, so the places become cleaner. Many families turn off the lights and the TV for one hour to save electricity. Next Friday, our school will celebrate Earth Day too. Each class will plant five trees in the schoolyard. See you there!",
+  "questions": [
+   "Ngày Trái Đất là ngày nào? Bao nhiêu quốc gia tham gia?",
+   "Mọi người làm những việc gì vào ngày này? Mỗi việc có ích gì?",
+   "Trường sẽ tổ chức hoạt động gì, khi nào?"
+  ],
+  "listen_ans": [
+   "Ngày 22 tháng 4; hơn 190 quốc gia.",
+   "Trồng cây (cho không khí trong lành, nơi ở cho động vật), nhặt rác ở công viên, bãi biển (nơi đó sạch hơn), tắt đèn và TV một giờ (tiết kiệm điện).",
+   "Thứ Sáu tới; mỗi lớp trồng 5 cây ở sân trường."
+  ]
+ },
+ {
+  "day": 57,
+  "unit": "7",
+  "section": "skills_1",
+  "type": "lesson",
+  "title": "Đọc: một vườn quốc gia ở Việt Nam",
+  "title_en": "Reading about a national park",
+  "phrases": [
+   [
+    "national park",
+    "vườn quốc gia"
+   ],
+   [
+    "the protection of wildlife",
+    "việc bảo vệ động vật hoang dã"
+   ],
+   [
+    "cover about 72,000 hectares",
+    "rộng khoảng 72.000 héc-ta"
+   ],
+   [
+    "be home to",
+    "là nơi sinh sống của"
+   ],
+   [
+    "a rescue centre",
+    "trung tâm cứu hộ"
+   ],
+   [
+    "play a key role in",
+    "đóng vai trò quan trọng trong"
+   ]
+  ],
+  "trans": [
+   "Vườn quốc gia này là nơi sinh sống của nhiều loài chim.",
+   "Các vườn quốc gia đóng vai trò quan trọng trong việc bảo vệ động vật hoang dã."
+  ],
+  "trans_ans": [
+   "This national park is home to many kinds of birds.",
+   "National parks play a key role in the protection of wildlife."
+  ],
+  "reading": "A national park is a large area of land where plants and animals are protected. Viet Nam has more than thirty national parks, and Cat Tien is one of the most famous.\nCat Tien National Park is about 150 kilometres north of Ho Chi Minh City. It covers about 72,000 hectares of forests, grasslands and wetlands. The park is home to more than 300 kinds of birds and many endangered species, such as gaurs and Siamese crocodiles.\nThe park also has a rescue centre. Workers there look after bears and monkeys that were kept illegally. When the animals are healthy, some of them return to the forest.\nVisitors can walk through the forest, watch birds or visit Crocodile Lake. Cat Tien shows that national parks play a key role in the protection of wildlife.",
+  "transcript": "A national park is a large area of land where plants and animals are protected. Viet Nam has more than thirty national parks, and Cat Tien is one of the most famous.\nCat Tien National Park is about 150 kilometres north of Ho Chi Minh City. It covers about 72,000 hectares of forests, grasslands and wetlands. The park is home to more than 300 kinds of birds and many endangered species, such as gaurs and Siamese crocodiles.\nThe park also has a rescue centre. Workers there look after bears and monkeys that were kept illegally. When the animals are healthy, some of them return to the forest.\nVisitors can walk through the forest, watch birds or visit Crocodile Lake. Cat Tien shows that national parks play a key role in the protection of wildlife.",
+  "questions": [
+   "Vườn quốc gia Cát Tiên ở đâu, rộng bao nhiêu?",
+   "Những loài nào sống ở đó?",
+   "Trung tâm cứu hộ làm gì? Du khách có thể làm gì ở Cát Tiên?"
+  ],
+  "listen_ans": [
+   "Cách TP Hồ Chí Minh khoảng 150 km về phía bắc; rộng khoảng 72.000 héc-ta rừng, đồng cỏ và đất ngập nước.",
+   "Hơn 300 loài chim và nhiều loài có nguy cơ tuyệt chủng như bò tót, cá sấu Xiêm.",
+   "Chăm sóc gấu và khỉ bị nuôi nhốt trái phép, khi khoẻ một số được thả về rừng; du khách đi bộ xuyên rừng, ngắm chim, thăm Bàu Sấu."
+  ],
+  "write": "Trả lời bằng 2–3 câu: Vì sao chúng ta cần các vườn quốc gia?",
+  "speak": "Nói 45–60 giây về một vườn quốc gia khác bạn biết (ví dụ Cúc Phương, Ba Bể, Bạch Mã): nằm ở đâu, mở năm nào, rộng bao nhiêu, có những loài động vật, thực vật quý nào."
+ },
+ {
+  "day": 58,
+  "unit": "7",
+  "section": "skills_2",
+  "type": "lesson",
+  "title": "Nghe và viết: ô nhiễm nguồn nước, viết thông báo",
+  "title_en": "Water pollution and writing a notice",
+  "phrases": [
+   [
+    "water pollution",
+    "ô nhiễm nguồn nước"
+   ],
+   [
+    "unsafe for drinking",
+    "không an toàn để uống"
+   ],
+   [
+    "toxic substances",
+    "chất độc hại"
+   ],
+   [
+    "dump waste into rivers",
+    "đổ chất thải xuống sông"
+   ],
+   [
+    "have a harmful effect on",
+    "có tác động có hại đến"
+   ],
+   [
+    "attend a talk",
+    "tham dự một buổi nói chuyện"
+   ]
+  ],
+  "trans": [
+   "Nước bị ô nhiễm không an toàn để uống.",
+   "Các nhà máy không nên đổ chất thải xuống sông."
+  ],
+  "trans_ans": [
+   "Polluted water is unsafe for drinking.",
+   "Factories shouldn't dump waste into rivers."
+  ],
+  "write": "Viết thông báo của câu lạc bộ Sống xanh mời học sinh tham dự buổi nói chuyện về cách giữ sạch dòng sông. Dùng các thông tin: thời gian 8 – 10 giờ sáng, 20 tháng 3; địa điểm: thư viện trường; người nói chuyện: một nhà khoa học môi trường. Thông báo có đủ các phần như sách: tên đơn vị, NOTICE, ngày, tiêu đề, nội dung (thời gian, địa điểm, chủ đề), thông tin liên hệ, chữ ký.",
+  "write_frame": {
+   "open": "Green Life Club\nNOTICE\n10 March\nTALK: KEEP OUR RIVER CLEAN\nThe Green Life Club invites all students to",
+   "close": "For more information, please contact the club leader in class 8A.\nClub leader\nTran Minh Anh",
+   "target": "55–75 từ (cả thông báo; sách không quy định số từ)"
+  },
+  "speak": "Nói 30 giây: Kể 3 hoạt động gây ô nhiễm nguồn nước ở nơi bạn sống và cách hạn chế.",
+  "transcript": "Good morning, everyone. Today I'd like to talk about water pollution. Water pollution happens when harmful things get into rivers, lakes and seas. Polluted water is unsafe for drinking and cooking. There are many causes. Factories sometimes dump waste with toxic substances into rivers. Farmers use chemicals on their fields, and when it rains, these chemicals flow into the water. People also throw plastic bags and bottles into lakes. Water pollution has a harmful effect on our life. Fish die, and people who drink dirty water can get sick. To help, we should never throw rubbish into rivers and should use less plastic.",
+  "questions": [
+   "Ô nhiễm nguồn nước xảy ra khi nào? Nước bị ô nhiễm không an toàn cho việc gì?",
+   "Bài nói nêu những nguyên nhân nào?",
+   "Ô nhiễm nước gây hậu quả gì? Chúng ta nên làm gì?"
+  ],
+  "listen_ans": [
+   "Khi những thứ có hại đi vào sông, hồ, biển; không an toàn để uống và nấu ăn.",
+   "Nhà máy đổ chất thải có chất độc xuống sông; hoá chất trên đồng ruộng trôi xuống nước khi mưa; người ta vứt túi, chai nhựa xuống hồ.",
+   "Cá chết, người uống nước bẩn bị ốm; không vứt rác xuống sông và dùng ít nhựa hơn."
+  ]
+ },
+ {
+  "day": 59,
+  "unit": "7",
+  "section": "looking_back",
+  "type": "lookingback",
+  "title": "Ôn tập Unit 7",
+  "exercises": [
+   {
+    "q": "We should avoid ___ products like plastic straws and bags.",
+    "options": [
+     "single-use",
+     "home-made",
+     "endangered"
+    ],
+    "ans": "single-use"
+   },
+   {
+    "q": "Walking or cycling is a good way to reduce your carbon ___.",
+    "options": [
+     "footprint",
+     "dioxide",
+     "habitat"
+    ],
+    "ans": "footprint"
+   },
+   {
+    "q": "Cutting down forests destroys the ___ of many animals.",
+    "options": [
+     "habitats",
+     "pollution",
+     "litter"
+    ],
+    "ans": "habitats"
+   },
+   {
+    "q": "I'll call you as soon as I ___ at the station.",
+    "options": [
+     "arrive",
+     "will arrive",
+     "arrived"
+    ],
+    "ans": "arrive"
+   },
+   {
+    "q": "You can't go out to play ___ you finish your homework.",
+    "options": [
+     "until",
+     "while",
+     "as soon as"
+    ],
+    "ans": "until"
+   },
+   {
+    "q": "Which word begins with the sound /kl/ ?",
+    "options": [
+     "blue",
+     "climate",
+     "black"
+    ],
+    "ans": "climate"
+   }
+  ]
+ },
+ {
+  "day": 60,
+  "unit": "7",
+  "section": "project",
+  "type": "project",
+  "title": "Dự án: một vấn đề ô nhiễm nghiêm trọng ở nơi em sống",
+  "intro": "Làm theo nhóm: chọn một vấn đề ô nhiễm nghiêm trọng ở nơi bạn sống (ô nhiễm tiếng ồn, không khí, nguồn nước…), đề xuất giải pháp, làm poster rồi thuyết trình.",
+  "steps": [
+   "Chọn vấn đề ô nhiễm và ghi lại: nó xảy ra ở đâu, nguyên nhân, ảnh hưởng đến con người và động vật.",
+   "Đề xuất 3–4 giải pháp cụ thể, mỗi giải pháp viết 1 câu tiếng Anh (We should… / People shouldn't…).",
+   "Làm poster, dùng tranh ảnh để minh hoạ.",
+   "Thuyết trình 1–2 phút, ví dụ: The most serious problem in our area is… It is caused by… To solve it, we should…"
+  ],
+  "can_do": [
+   "use the words related to environmental protection",
+   "say the sounds /bl/ and /kl/ correctly in words and sentences",
+   "use complex sentences with adverb clauses of time",
+   "ask for clarification",
+   "read about a national park in Viet Nam",
+   "talk about a national park",
+   "listen about water pollution",
+   "write a notice"
+  ]
+ },
+ {
+  "day": 61,
+  "unit": "8",
+  "section": "getting_started",
+  "type": "lesson",
+  "title": "Nơi mua sắm yêu thích của tôi",
+  "title_en": "My favourite shopping place",
+  "phrases": [
+   [
+    "open-air market",
+    "chợ ngoài trời"
+   ],
+   [
+    "home-grown",
+    "nhà trồng được"
+   ],
+   [
+    "home-made",
+    "tự làm ở nhà"
+   ],
+   [
+    "bargain",
+    "mặc cả; món hời"
+   ],
+   [
+    "price tag",
+    "nhãn ghi giá"
+   ],
+   [
+    "convenience store",
+    "cửa hàng tiện lợi"
+   ]
+  ],
+  "trans": [
+   "Rau ở chợ này đều do người dân tự trồng.",
+   "Ở chợ ngoài trời, bạn có thể mặc cả để được giá thấp hơn.",
+   "Cửa hàng tiện lợi gần nhà tôi mở cửa 24/7."
+  ],
+  "trans_ans": [
+   "The vegetables at this market are all home-grown.",
+   "At an open-air market, you can bargain to get a lower price.",
+   "The convenience store near my house is open 24/7."
+  ],
+  "write": "Viết 3–4 câu về nơi gia đình bạn hay mua sắm (chợ, siêu thị, cửa hàng tiện lợi…): ở đâu, bán gì, bạn thích gì ở đó.",
+  "speak": "Nói 30–45 giây: Bạn thích mua sắm ở chợ ngoài trời hay siêu thị hơn? Vì sao?",
+  "transcript": "Lien: Peter, how was your weekend in Can Tho?\nPeter: Amazing! We visited Cai Rang Floating Market early on Sunday morning.\nLien: What did you like most about it?\nPeter: Everything happened on boats! People sold fruit and vegetables from their boats, and they hung their products on long poles so buyers could see them.\nLien: Were the products fresh?\nPeter: Yes, most of the fruit was home-grown, and we had some home-made rice noodles for breakfast. There were no price tags, so my mum had to bargain.\nLien: Do you have markets like that in England?\nPeter: Not on boats! We usually shop at a supermarket or a convenience store.",
+  "questions": [
+   "Peter đã đi chợ nào, vào lúc nào?",
+   "Ở chợ, người ta bán hàng thế nào?",
+   "Sản phẩm ở chợ thế nào? Vì sao mẹ Peter phải mặc cả? Ở Anh gia đình Peter thường mua sắm ở đâu?"
+  ],
+  "listen_ans": [
+   "Chợ nổi Cái Răng (Cần Thơ), sáng sớm Chủ nhật.",
+   "Bán trái cây, rau trên thuyền, treo hàng lên những cây sào dài để người mua nhìn thấy.",
+   "Phần lớn trái cây nhà trồng, có bún tự làm; không có nhãn giá nên phải mặc cả; ở Anh thường mua ở siêu thị hoặc cửa hàng tiện lợi."
+  ]
+ },
+ {
+  "day": 62,
+  "unit": "8",
+  "section": "closer_look_1",
+  "type": "lesson",
+  "title": "Từ vựng về mua sắm",
+  "title_en": "Words about shopping",
+  "phrases": [
+   [
+    "shopaholic",
+    "người nghiện mua sắm"
+   ],
+   [
+    "browsing",
+    "xem hàng (không nhất thiết mua)"
+   ],
+   [
+    "speciality shop",
+    "cửa hàng chuyên một loại hàng"
+   ],
+   [
+    "discount shop",
+    "cửa hàng giảm giá"
+   ],
+   [
+    "on sale",
+    "đang giảm giá"
+   ],
+   [
+    "a wide range of products",
+    "nhiều loại sản phẩm"
+   ]
+  ],
+  "trans": [
+   "Tôi dành cả buổi chiều chỉ để xem hàng mà không mua gì.",
+   "Đôi giày này đang giảm giá 30%.",
+   "Siêu thị có rất nhiều loại sản phẩm."
+  ],
+  "trans_ans": [
+   "I spent the whole afternoon just browsing, but I didn't buy anything.",
+   "These shoes are on sale at 30% off.",
+   "The supermarket offers a wide range of products."
+  ],
+  "pron": {
+   "sounds": [
+    "/sp/",
+    "/st/"
+   ],
+   "words": [
+    [
+     "spend",
+     0
+    ],
+    [
+     "store",
+     1
+    ],
+    [
+     "space",
+     0
+    ],
+    [
+     "stall",
+     1
+    ],
+    [
+     "sport",
+     0
+    ],
+    [
+     "student",
+     1
+    ],
+    [
+     "speciality",
+     0
+    ],
+    [
+     "honest",
+     1
+    ],
+    [
+     "respect",
+     0
+    ],
+    [
+     "last",
+     1
+    ]
+   ],
+   "sentences": [
+    "She spends too much money in the sports shop.",
+    "The students stopped at a small food stall near the store."
+   ]
+  },
+  "write": "Viết 4 câu về thói quen mua sắm của một người bạn biết (có phải là người nghiện mua sắm không, hay mua ở đâu, có hay xem hàng mà không mua không…).",
+  "speak": "Nói 30–45 giây: Gần nhà bạn có những cửa hàng chuyên biệt nào (hiệu sách, tiệm hoa, cửa hàng đồ thể thao…)? Bạn hay vào cửa hàng nào nhất?",
+  "transcript": "My name is Hana, and my older sister Thao is a real shopaholic. Every weekend she goes to the shopping centre. She says she's only browsing, but she always comes home with new clothes. Her favourite place is a small speciality shop that sells only bags and shoes. Last week, she found a bag on sale at forty per cent off and bought it immediately. I'm different. I prefer the discount shop near our school. It offers a wide range of products at low prices, from pens and notebooks to snacks. I always check the price tag before I buy anything.",
+  "questions": [
+   "Chị Thao có thói quen mua sắm thế nào?",
+   "Nơi chị Thao thích nhất là đâu? Tuần trước chị ấy mua gì?",
+   "Hana thích mua sắm ở đâu, vì sao? Hana luôn làm gì trước khi mua?"
+  ],
+  "listen_ans": [
+   "Là người nghiện mua sắm, cuối tuần nào cũng đến trung tâm mua sắm, nói chỉ xem hàng nhưng lần nào cũng mua quần áo mới.",
+   "Một cửa hàng chuyên chỉ bán túi và giày; một chiếc túi đang giảm giá 40%.",
+   "Cửa hàng giảm giá gần trường, có nhiều loại sản phẩm giá rẻ (từ bút, vở đến đồ ăn vặt); luôn xem nhãn giá trước khi mua."
+  ]
+ },
+ {
+  "day": 63,
+  "unit": "8",
+  "section": "closer_look_2",
+  "type": "lesson",
+  "title": "Trạng từ chỉ tần suất và hiện tại đơn chỉ tương lai",
+  "title_en": "Adverbs of frequency and present simple for future events",
+  "phrases": [
+   [
+    "My mum always shops at the market.",
+    "Mẹ tôi luôn mua sắm ở chợ."
+   ],
+   [
+    "I rarely buy things online.",
+    "Tôi hiếm khi mua đồ trên mạng."
+   ],
+   [
+    "We never bargain at a supermarket.",
+    "Chúng tôi không bao giờ mặc cả ở siêu thị."
+   ],
+   [
+    "The sale starts next Monday.",
+    "Đợt giảm giá bắt đầu vào thứ Hai tới."
+   ],
+   [
+    "The shop opens at 9 a.m. tomorrow.",
+    "Ngày mai cửa hàng mở cửa lúc 9 giờ sáng."
+   ],
+   [
+    "The bus leaves at 4:30.",
+    "Xe buýt khởi hành lúc 4 giờ 30."
+   ]
+  ],
+  "grammar": {
+   "title": "Trạng từ chỉ tần suất và hiện tại đơn chỉ tương lai",
+   "rules": [
+    "Trạng từ chỉ tần suất (từ nhiều đến ít): always, usually, often, sometimes, rarely / seldom, never.",
+    "Vị trí: đứng trước động từ thường (She often goes to the market) và sau động từ be (He is never late).",
+    "Hiện tại đơn có thể diễn tả sự việc tương lai theo thời gian biểu, lịch trình: The train leaves at 8:00 tomorrow. The summer sales end next Sunday.",
+    "Với kế hoạch hoặc quyết định không theo lịch trình, dùng will hoặc be going to, không dùng hiện tại đơn."
+   ],
+   "examples": [
+    "I sometimes go browsing with my friends at the weekend.",
+    "Hurry up! The film starts in ten minutes."
+   ]
+  },
+  "trans": [
+   "Tôi hiếm khi mua quần áo trên mạng.",
+   "Hội chợ sách khai mạc vào thứ Bảy tới.",
+   "Siêu thị đóng cửa lúc 10 giờ tối nay."
+  ],
+  "trans_ans": [
+   "I rarely buy clothes online.",
+   "The book fair opens next Saturday.",
+   "The supermarket closes at 10 p.m. tonight."
+  ],
+  "write": "Viết 4 câu: 2 câu về thói quen mua sắm của gia đình bạn có trạng từ chỉ tần suất, 2 câu về lịch trình sắp tới (giờ mở cửa, giờ tàu xe, ngày bắt đầu giảm giá…) dùng hiện tại đơn.",
+  "speak": "Nói 30–45 giây: Gia đình bạn thường mua sắm ở đâu, bao lâu một lần? Tuần tới có sự kiện gì theo lịch (một hội chợ, một chuyến đi…)?",
+  "transcript": "Good morning, everyone. Welcome to Green Valley Shopping Centre. Please listen to our schedule for this weekend. The centre opens at 8:30 a.m. and closes at 10 p.m. Our summer sale starts tomorrow and ends next Sunday, so don't miss it! Most clothes shops are offering forty per cent off. At eleven o'clock, there is a cooking show on the ground floor. Children usually love our magic show, and it begins at three p.m. on the second floor. The free shuttle bus leaves every fifteen minutes from the main gate. We hope you enjoy your shopping. Thank you.",
+  "questions": [
+   "Trung tâm mua sắm mở cửa và đóng cửa lúc mấy giờ? Đợt giảm giá mùa hè diễn ra khi nào?",
+   "Có những chương trình biểu diễn nào, lúc mấy giờ, ở đâu?",
+   "Xe buýt đưa đón miễn phí chạy thế nào?"
+  ],
+  "listen_ans": [
+   "Mở cửa 8 giờ 30 sáng, đóng cửa 10 giờ tối; đợt giảm giá bắt đầu ngày mai và kết thúc Chủ nhật tới.",
+   "Chương trình nấu ăn lúc 11 giờ ở tầng trệt; ảo thuật lúc 3 giờ chiều ở tầng hai.",
+   "Cứ 15 phút một chuyến, xuất phát từ cổng chính."
+  ]
+ },
+ {
+  "day": 64,
+  "unit": "8",
+  "section": "communication",
+  "type": "lesson",
+  "title": "Phàn nàn",
+  "title_en": "Making complaints",
+  "phrases": [
+   [
+    "I'm calling to make a complaint about my order.",
+    "Tôi gọi để phàn nàn về đơn hàng của tôi."
+   ],
+   [
+    "I'd like to complain about this phone.",
+    "Tôi muốn phàn nàn về chiếc điện thoại này."
+   ],
+   [
+    "It doesn't work properly.",
+    "Nó không hoạt động bình thường."
+   ],
+   [
+    "I'm really sorry about that.",
+    "Tôi thật sự xin lỗi về chuyện đó."
+   ],
+   [
+    "Could I get a refund, please?",
+    "Tôi có thể được hoàn tiền không?"
+   ],
+   [
+    "We'll send you a new one.",
+    "Chúng tôi sẽ gửi cho bạn cái mới."
+   ]
+  ],
+  "trans": [
+   "Tôi muốn phàn nàn về đôi giày tôi mua hôm qua.",
+   "Tôi thật sự xin lỗi. Chúng tôi sẽ gửi cho bạn đôi mới."
+  ],
+  "trans_ans": [
+   "I'd like to complain about the shoes I bought yesterday.",
+   "I'm really sorry. We'll send you a new pair."
+  ],
+  "write": "Viết một đoạn hội thoại 4–6 lượt: khách hàng phàn nàn về một món hàng (hộp sữa hết hạn, áo bị rách, tai nghe không kêu…), nhân viên xin lỗi và đưa ra cách giải quyết.",
+  "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) phàn nàn trong 2 tình huống: hộp bánh bạn mua đã hết hạn 3 ngày; nhân viên cửa hàng không nhiệt tình giúp bạn. Sau đó nói: nơi mua sắm yêu thích của bạn là đâu, vì sao?",
+  "transcript": "Linh: My favourite shopping place is the open-air market near my grandma's house. Everything is fresh, and the sellers are friendly. I love bargaining with them to get a lower price.\nTuan: I like the discount shop on my street. Everything there costs only twenty or thirty thousand dong. I often buy school things and small gifts there. It saves me a lot of money.\nSophie: I usually go to the convenience store at the end of my road. It's open twenty-four hours a day, so I can buy snacks and drinks any time. It's also very close, so it saves me time.",
+  "questions": [
+   "Linh thích mua sắm ở đâu, vì sao?",
+   "Tuấn thích cửa hàng nào? Ở đó bạn ấy hay mua gì?",
+   "Sophie thường đi đâu? Nơi đó có ưu điểm gì?"
+  ],
+  "listen_ans": [
+   "Chợ ngoài trời gần nhà bà; hàng tươi, người bán thân thiện, thích mặc cả để được giá thấp hơn.",
+   "Cửa hàng giảm giá trên phố nhà mình (mọi thứ chỉ 20–30 nghìn đồng); hay mua đồ dùng học tập và quà nhỏ, tiết kiệm nhiều tiền.",
+   "Cửa hàng tiện lợi cuối đường; mở cửa 24 giờ nên mua đồ ăn vặt, đồ uống lúc nào cũng được, lại rất gần nên tiết kiệm thời gian."
+  ]
+ },
+ {
+  "day": 65,
+  "unit": "8",
+  "section": "skills_1",
+  "type": "lesson",
+  "title": "Đọc: vì sao người ta đến trung tâm mua sắm",
+  "title_en": "Why people go to shopping centres",
+  "phrases": [
+   [
+    "attract a lot of customers",
+    "thu hút nhiều khách hàng"
+   ],
+   [
+    "hang out with friends",
+    "đi chơi với bạn bè"
+   ],
+   [
+    "touch and try the products",
+    "sờ và dùng thử sản phẩm"
+   ],
+   [
+    "live performances",
+    "các buổi biểu diễn trực tiếp"
+   ],
+   [
+    "air conditioning",
+    "điều hoà không khí"
+   ],
+   [
+    "year-round",
+    "quanh năm"
+   ]
+  ],
+  "trans": [
+   "Trung tâm mua sắm thu hút nhiều khách hàng vào cuối tuần.",
+   "Thanh thiếu niên thường đến đó để đi chơi với bạn bè."
+  ],
+  "trans_ans": [
+   "Shopping centres attract a lot of customers at the weekend.",
+   "Teenagers often go there to hang out with friends."
+  ],
+  "reading": "Why do so many people go to shopping centres, even when they can buy almost anything online? There are several reasons.\nFirst, shopping centres offer a wide range of products in one place. Unlike online shopping, customers can touch and try the products before they pay. They can also compare prices in different shops.\nSecond, a shopping centre is a place to have fun. Teenagers often hang out with friends there, eat at the food court or watch a film. At the weekend, many centres have free live performances, such as music shows or dance contests.\nFinally, some people go there just to relax or exercise. Older people like walking around the clean, cool halls in the morning. With air conditioning in summer and heating in winter, shopping centres are comfortable year-round.",
+  "transcript": "Why do so many people go to shopping centres, even when they can buy almost anything online? There are several reasons.\nFirst, shopping centres offer a wide range of products in one place. Unlike online shopping, customers can touch and try the products before they pay. They can also compare prices in different shops.\nSecond, a shopping centre is a place to have fun. Teenagers often hang out with friends there, eat at the food court or watch a film. At the weekend, many centres have free live performances, such as music shows or dance contests.\nFinally, some people go there just to relax or exercise. Older people like walking around the clean, cool halls in the morning. With air conditioning in summer and heating in winter, shopping centres are comfortable year-round.",
+  "questions": [
+   "So với mua trên mạng, mua ở trung tâm mua sắm có lợi gì?",
+   "Ở trung tâm mua sắm có những hoạt động vui chơi nào?",
+   "Vì sao một số người đến đó chỉ để thư giãn hoặc tập thể dục?"
+  ],
+  "listen_ans": [
+   "Nhiều loại sản phẩm ở một chỗ; được sờ, dùng thử trước khi trả tiền; so sánh giá giữa các cửa hàng.",
+   "Thanh thiếu niên đi chơi với bạn, ăn ở khu ẩm thực, xem phim; cuối tuần có biểu diễn trực tiếp miễn phí như ca nhạc, thi nhảy.",
+   "Người lớn tuổi thích đi bộ trong các sảnh sạch, mát; có điều hoà mùa hè, sưởi mùa đông nên dễ chịu quanh năm."
+  ],
+  "write": "Trả lời bằng 2–3 câu: Bạn thường đến trung tâm mua sắm để làm gì?",
+  "speak": "Nói 45–60 giây về một trung tâm mua sắm, siêu thị hoặc chợ ở nơi bạn sống: ở đâu, đi bằng gì, giờ mở cửa, bạn làm gì ở đó, bạn thích và không thích điều gì."
+ },
+ {
+  "day": 66,
+  "unit": "8",
+  "section": "skills_2",
+  "type": "lesson",
+  "title": "Nghe và viết: mua sắm trực tuyến",
+  "title_en": "Online shopping",
+  "phrases": [
+   [
+    "online shopping",
+    "mua sắm trực tuyến"
+   ],
+   [
+    "Internet access",
+    "kết nối mạng"
+   ],
+   [
+    "pay by credit card",
+    "trả bằng thẻ tín dụng"
+   ],
+   [
+    "pay on delivery",
+    "trả tiền khi nhận hàng"
+   ],
+   [
+    "return a product",
+    "trả lại sản phẩm"
+   ],
+   [
+    "save time and money",
+    "tiết kiệm thời gian và tiền bạc"
+   ]
+  ],
+  "trans": [
+   "Mua sắm trực tuyến giúp tiết kiệm thời gian.",
+   "Bạn có thể trả tiền khi nhận hàng."
+  ],
+  "trans_ans": [
+   "Online shopping helps you save time.",
+   "You can pay on delivery."
+  ],
+  "write": "Viết đoạn văn về ưu điểm HOẶC nhược điểm của một kiểu mua sắm (mua trực tuyến, ở siêu thị hoặc ở chợ ngoài trời). Điền kiểu mua sắm vào chỗ ___, chọn một trong hai từ ở câu mở và câu kết. Cả đoạn 80–100 từ như sách, tính cả câu mở và câu kết có sẵn.",
+  "write_frame": {
+   "open": "Shopping ___ has some advantages / disadvantages. Firstly,",
+   "close": "That is why I like / don't like shopping ___."
+  },
+  "speak": "Nói 30 giây: Gia đình bạn đã bao giờ mua hàng trên mạng chưa? Bạn có hài lòng không?",
+  "transcript": "Today, more and more people are shopping online. To shop online, you need Internet access and a smartphone or a laptop. You can buy a product or a service, such as a cinema ticket, by visiting a website or using an app. There are two ways to pay: you can pay by credit card, or you can pay on delivery. Online shopping is convenient because you can shop at any time, and it saves you time and money. However, it has some problems. Sometimes the product looks different from the photo. If you return it, you may still have to pay for delivery. And online shopping can make you a shopaholic!",
+  "questions": [
+   "Để mua sắm trực tuyến, bạn cần gì? Bạn có thể mua những gì?",
+   "Có mấy cách trả tiền? Mua sắm trực tuyến có ưu điểm gì?",
+   "Mua sắm trực tuyến có những vấn đề gì?"
+  ],
+  "listen_ans": [
+   "Kết nối mạng và điện thoại thông minh hoặc máy tính xách tay; mua sản phẩm hoặc dịch vụ (ví dụ vé xem phim) qua trang web hoặc ứng dụng.",
+   "Hai cách: trả bằng thẻ tín dụng hoặc trả khi nhận hàng; tiện lợi vì mua lúc nào cũng được, tiết kiệm thời gian và tiền bạc.",
+   "Sản phẩm đôi khi khác ảnh; trả hàng có thể vẫn phải trả phí giao hàng; có thể khiến bạn nghiện mua sắm."
+  ]
+ },
+ {
+  "day": 67,
+  "unit": "8",
+  "section": "looking_back",
+  "type": "lookingback",
+  "title": "Ôn tập Unit 8",
+  "exercises": [
+   {
+    "q": "My sister spends too much time and money shopping. She's a ___.",
+    "options": [
+     "shopaholic",
+     "seller",
+     "bargain"
+    ],
+    "ans": "shopaholic"
+   },
+   {
+    "q": "I'm not buying anything. I'm just ___.",
+    "options": [
+     "browsing",
+     "bargaining",
+     "delivering"
+    ],
+    "ans": "browsing"
+   },
+   {
+    "q": "These jeans are ___ sale at 50% off this week.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "ans": "on"
+   },
+   {
+    "q": "We ___ go to the supermarket because it's very far from our home.",
+    "options": [
+     "rarely",
+     "always",
+     "usually"
+    ],
+    "ans": "rarely"
+   },
+   {
+    "q": "Hurry up! The shuttle bus ___ in five minutes.",
+    "options": [
+     "leaves",
+     "left",
+     "has left"
+    ],
+    "ans": "leaves"
+   },
+   {
+    "q": "Which word begins with the sound /st/ ?",
+    "options": [
+     "spend",
+     "stall",
+     "space"
+    ],
+    "ans": "stall"
+   }
+  ]
+ },
+ {
+  "day": 68,
+  "unit": "8",
+  "section": "project",
+  "type": "project",
+  "title": "Dự án: nơi mua sắm mơ ước của em",
+  "intro": "Làm cá nhân: tưởng tượng một nơi mua sắm bạn muốn có ở khu phố mình, vẽ hoặc tìm ảnh minh hoạ rồi giới thiệu trước lớp.",
+  "steps": [
+   "Đặt tên cho nơi mua sắm và vẽ hoặc tìm một bức ảnh giống với ý tưởng của bạn.",
+   "Ghi chú: nó đẹp và tiện lợi thế nào; có những sản phẩm, dịch vụ, hoạt động giải trí gì; điều gì đặc biệt.",
+   "Viết 5–6 câu tiếng Anh giới thiệu, dùng ít nhất 2 trạng từ chỉ tần suất.",
+   "Thuyết trình 1–2 phút, ví dụ: My dream shopping place is called… It opens at… You can always find… What's special about it is…"
+  ],
+  "can_do": [
+   "use the words related to shopping",
+   "say the sounds /sp/ and /st/ correctly in words and sentences",
+   "recognise and use adverbs of frequency and the present simple for future events",
+   "make complaints",
+   "read about the reasons people go to shopping centres",
+   "talk about a shopping place",
+   "listen to a talk about online shopping",
+   "write a paragraph about the advantages or disadvantages of a type of shopping"
+  ]
+ },
+ {
+  "day": 69,
+  "unit": "9",
+  "section": "getting_started",
+  "type": "lesson",
+  "title": "Chúng tôi đều an toàn!",
+  "title_en": "We are all safe!",
+  "phrases": [
+   [
+    "natural disaster",
+    "thiên tai"
+   ],
+   [
+    "flood",
+    "lũ lụt"
+   ],
+   [
+    "storm",
+    "cơn bão"
+   ],
+   [
+    "landslide",
+    "sạt lở đất"
+   ],
+   [
+    "earthquake",
+    "động đất"
+   ],
+   [
+    "volcanic eruption",
+    "núi lửa phun trào"
+   ]
+  ],
+  "trans": [
+   "Quê tôi bị lũ lụt hai lần trong năm nay.",
+   "Cơn bão đã làm đổ nhiều cây trong làng.",
+   "May mắn là cả gia đình tôi đều an toàn."
+  ],
+  "trans_ans": [
+   "My home town has had two floods this year.",
+   "The storm knocked down many trees in the village.",
+   "Luckily, my whole family is safe."
+  ],
+  "write": "Viết 3–4 câu: Nơi bạn sống hay gặp loại thiên tai nào? Nó thường xảy ra vào thời gian nào trong năm?",
+  "speak": "Nói 30–45 giây: Kể tên các loại thiên tai bạn biết và nói loại nào nguy hiểm nhất theo bạn, vì sao.",
+  "transcript": "Kien: Thu, you look worried. Is everything OK?\nThu: Not really. My aunt phoned this morning. There was a big storm in her village in Quang Binh last night.\nKien: Oh no. Is she all right?\nThu: Yes, she and her family are safe. They stayed in the school building because it's strong and high.\nKien: That's good. Did the storm cause any damage?\nThu: Yes. It knocked down a lot of trees and damaged the roof of their house. Heavy rain also caused a flood in the rice fields.\nKien: I'm sorry to hear that. My grandparents live near the mountains, so they always worry about landslides in the rainy season.",
+  "questions": [
+   "Vì sao Thu lo lắng? Gia đình dì của Thu có an toàn không, họ trú ở đâu?",
+   "Cơn bão gây ra những thiệt hại gì?",
+   "Ông bà của Kiên lo lắng về điều gì, vì sao?"
+  ],
+  "listen_ans": [
+   "Dì gọi điện báo đêm qua có bão lớn ở làng (Quảng Bình); cả nhà an toàn, trú ở trường học vì nhà trường chắc chắn và ở chỗ cao.",
+   "Làm đổ nhiều cây, hỏng mái nhà; mưa lớn gây lụt ruộng lúa.",
+   "Lo sạt lở đất vào mùa mưa vì sống gần núi."
+  ]
+ },
+ {
+  "day": 70,
+  "unit": "9",
+  "section": "closer_look_1",
+  "type": "lesson",
+  "title": "Từ vựng mô tả thiên tai",
+  "title_en": "Words describing natural disasters",
+  "phrases": [
+   [
+    "damage",
+    "thiệt hại; làm hư hại"
+   ],
+   [
+    "destroy",
+    "phá huỷ"
+   ],
+   [
+    "give a warning",
+    "đưa ra cảnh báo"
+   ],
+   [
+    "predict",
+    "dự báo, dự đoán"
+   ],
+   [
+    "victim",
+    "nạn nhân"
+   ],
+   [
+    "emergency kit",
+    "bộ đồ dùng khẩn cấp"
+   ]
+  ],
+  "trans": [
+   "Chính quyền đã đưa ra cảnh báo lũ từ hôm qua.",
+   "Thật khó để dự đoán khi nào động đất xảy ra.",
+   "Chúng ta nên chuẩn bị một bộ đồ dùng khẩn cấp."
+  ],
+  "trans_ans": [
+   "The local authorities gave a flood warning yesterday.",
+   "It's hard to predict when earthquakes will happen.",
+   "We should prepare an emergency kit."
+  ],
+  "pron": {
+   "label": "Trọng âm của từ tận cùng -al và -ous",
+   "sounds": [
+    "nhấn âm 1",
+    "nhấn âm 2"
+   ],
+   "words": [
+    [
+     "national",
+     0
+    ],
+    [
+     "tremendous",
+     1
+    ],
+    [
+     "personal",
+     0
+    ],
+    [
+     "enormous",
+     1
+    ],
+    [
+     "dangerous",
+     0
+    ],
+    [
+     "disastrous",
+     1
+    ],
+    [
+     "poisonous",
+     0
+    ],
+    [
+     "arrival",
+     1
+    ],
+    [
+     "typical",
+     0
+    ],
+    [
+     "traditional",
+     1
+    ]
+   ],
+   "sentences": [
+    "Stay away from dangerous places during a storm.",
+    "The flood caused enormous damage to personal property."
+   ]
+  },
+  "write": "Viết 4 câu về những thứ nên có trong bộ đồ dùng khẩn cấp của gia đình bạn và vì sao.",
+  "speak": "Nói 30–45 giây: Khi có cảnh báo bão hoặc lũ, gia đình bạn thường chuẩn bị những gì?",
+  "transcript": "Last month, our school invited a rescue worker to talk about natural disasters. He told us that scientists can predict storms a few days before they come, but it is still very hard to predict earthquakes. When the local authorities give a warning, people should move to a safe place. He showed us how to prepare an emergency kit. It should have water, food, a torch, a first-aid kit and a whistle. He also told us about a flood in his province. It destroyed many houses and damaged the roads. Rescue workers used boats to take the victims to safety.",
+  "questions": [
+   "Thứ gì có thể dự báo trước vài ngày, thứ gì rất khó dự báo?",
+   "Khi có cảnh báo, người dân nên làm gì? Bộ đồ dùng khẩn cấp gồm những gì?",
+   "Trận lũ ở tỉnh của nhân viên cứu hộ gây thiệt hại gì? Người ta cứu nạn nhân thế nào?"
+  ],
+  "listen_ans": [
+   "Bão có thể dự báo trước vài ngày; động đất vẫn rất khó dự báo.",
+   "Di chuyển đến nơi an toàn; nước, đồ ăn, đèn pin, hộp sơ cứu và còi.",
+   "Phá huỷ nhiều nhà, làm hỏng đường sá; nhân viên cứu hộ dùng thuyền đưa nạn nhân đến nơi an toàn."
+  ]
+ },
+ {
+  "day": 71,
+  "unit": "9",
+  "section": "closer_look_2",
+  "type": "lesson",
+  "title": "Thì quá khứ tiếp diễn",
+  "title_en": "The past continuous",
+  "phrases": [
+   [
+    "I was having dinner at 7 p.m. yesterday.",
+    "Lúc 7 giờ tối qua tôi đang ăn tối."
+   ],
+   [
+    "They were sleeping when the storm came.",
+    "Họ đang ngủ thì cơn bão đến."
+   ],
+   [
+    "While we were watching TV, we felt the earthquake.",
+    "Trong khi đang xem TV, chúng tôi cảm thấy động đất."
+   ],
+   [
+    "What were you doing at that time?",
+    "Lúc đó bạn đang làm gì?"
+   ],
+   [
+    "Were you sleeping? – Yes, I was.",
+    "Bạn đang ngủ à? – Ừ, đúng vậy."
+   ],
+   [
+    "She wasn't reading; she was cooking.",
+    "Cô ấy không đọc sách; cô ấy đang nấu ăn."
+   ]
+  ],
+  "grammar": {
+   "title": "Thì quá khứ tiếp diễn",
+   "rules": [
+    "Cấu trúc: was / were + V-ing. Phủ định: wasn't / weren't + V-ing. Câu hỏi: Was / Were + chủ ngữ + V-ing?",
+    "Dùng để diễn tả hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ: I was having dinner at 6 p.m. yesterday.",
+    "Dùng để diễn tả hành động đang diễn ra thì một hành động khác xen vào; hành động xen vào dùng quá khứ đơn: When / While we were watching TV, we felt the earthquake.",
+    "Thường đi với: at + giờ + yesterday, at that time, when, while."
+   ],
+   "examples": [
+    "What were they doing when they felt the earthquake? – They were watching TV.",
+    "My dad was watering the flowers when the storm came."
+   ]
+  },
+  "trans": [
+   "Lúc 8 giờ tối qua tôi đang làm bài tập.",
+   "Chúng tôi đang ăn tối thì mất điện.",
+   "Lúc đó bố mẹ bạn đang làm gì?"
+  ],
+  "trans_ans": [
+   "I was doing my homework at 8 p.m. yesterday.",
+   "We were having dinner when the power went off.",
+   "What were your parents doing at that time?"
+  ],
+  "write": "Viết 4 câu: lúc 7 giờ tối qua bạn và các thành viên trong gia đình đang làm gì? Thêm 1 câu có when hoặc while (một việc đang diễn ra thì việc khác xen vào).",
+  "speak": "Nói 30–45 giây: Bạn đang làm gì lúc 6 giờ sáng, 12 giờ trưa và 9 giờ tối hôm qua?",
+  "transcript": "Ha: Duc, did you feel the shaking last night?\nDuc: Yes! I was doing my homework in my room when my desk started to move.\nHa: Me too. My family was having dinner. Suddenly, the lights were swinging and some glasses fell off the table.\nDuc: What were your parents doing?\nHa: My mum was washing the dishes, and my dad was watching the news. He shouted, 'Get under the table!'\nDuc: In my flat, my little sister was sleeping, so my mum carried her outside.\nHa: The news said it was a small earthquake far away. Luckily, nobody was hurt.\nDuc: Yes, but I was really frightened.",
+  "questions": [
+   "Đức đang làm gì khi cảm thấy rung lắc?",
+   "Khi đó gia đình Hà đang làm gì? Bố Hà bảo cả nhà làm gì?",
+   "Em gái Đức đang làm gì? Bản tin nói gì về trận động đất?"
+  ],
+  "listen_ans": [
+   "Đang làm bài tập trong phòng thì bàn bắt đầu rung.",
+   "Đang ăn tối: mẹ đang rửa bát, bố đang xem thời sự; bố hét lên bảo cả nhà chui xuống gầm bàn.",
+   "Đang ngủ nên mẹ bế ra ngoài; đó là một trận động đất nhỏ ở xa, may mắn không ai bị thương."
+  ]
+ },
+ {
+  "day": 72,
+  "unit": "9",
+  "section": "communication",
+  "type": "lesson",
+  "title": "Báo tin xấu và đáp lại",
+  "title_en": "Giving and responding to bad news",
+  "phrases": [
+   [
+    "I've got some bad news.",
+    "Mình có một tin không vui."
+   ],
+   [
+    "I'm sorry to hear that.",
+    "Mình rất tiếc khi nghe điều đó."
+   ],
+   [
+    "That's awful.",
+    "Thật kinh khủng."
+   ],
+   [
+    "How terrible!",
+    "Thật tồi tệ!"
+   ],
+   [
+    "I hope everyone is safe.",
+    "Mình mong mọi người đều an toàn."
+   ],
+   [
+    "the Richter scale",
+    "thang Richter (đo động đất)"
+   ]
+  ],
+  "trans": [
+   "Mình có một tin không vui. Lũ đã cuốn trôi khu vườn của ông bà mình.",
+   "Mình rất tiếc khi nghe điều đó. Mong ông bà bạn đều an toàn."
+  ],
+  "trans_ans": [
+   "I've got some bad news. The flood washed away my grandparents' garden.",
+   "I'm sorry to hear that. I hope your grandparents are safe."
+  ],
+  "write": "Viết một đoạn hội thoại 4–6 lượt: một bạn báo tin xấu về một thiên tai (sạt lở, bão, lũ…), bạn kia đáp lại (I'm sorry to hear that / That's awful / I hope…).",
+  "speak": "Đóng vai (với bạn, người thân hoặc tự nói cả hai vai) báo tin xấu và đáp lại trong 2 tình huống: sạt lở đất phá huỷ vườn nhà một người bạn ở vùng núi; một trận bão làm đổ cây lớn trước cổng trường bạn. Sau đó nói: bạn trả lời đúng mấy câu trong bài nghe?",
+  "transcript": "Welcome to our quiz, How much do you know about natural disasters? Question one: Which of these can cause landslides: heavy rain, wind or lightning? The answer is heavy rain. Question two: Which activity can also cause landslides? It's cutting down trees on hills. Question three: What scale do we use to measure earthquakes? We use the Richter scale. Question four: What can an earthquake under the sea cause? It can cause a tsunami, a series of huge waves. Question five: What do tornadoes form from? They form from thunderstorms. Did you get all five right? Well done!",
+  "questions": [
+   "Thứ gì có thể gây sạt lở đất? Hoạt động nào của con người cũng có thể gây sạt lở?",
+   "Người ta dùng thang gì để đo động đất? Động đất dưới biển có thể gây ra gì?",
+   "Lốc xoáy hình thành từ đâu?"
+  ],
+  "listen_ans": [
+   "Mưa lớn; chặt cây trên đồi.",
+   "Thang Richter; sóng thần (một loạt sóng khổng lồ).",
+   "Từ những cơn giông."
+  ]
+ },
+ {
+  "day": 73,
+  "unit": "9",
+  "section": "skills_1",
+  "type": "lesson",
+  "title": "Đọc: tin tức về thiên tai",
+  "title_en": "Reading news about natural disasters",
+  "phrases": [
+   [
+    "heavy rain",
+    "mưa lớn"
+   ],
+   [
+    "be swept away",
+    "bị cuốn trôi"
+   ],
+   [
+    "be missing",
+    "mất tích"
+   ],
+   [
+    "rescue workers",
+    "nhân viên cứu hộ"
+   ],
+   [
+    "tremble",
+    "rung lên"
+   ],
+   [
+    "luckily",
+    "may mắn thay"
+   ]
+  ],
+  "trans": [
+   "Ba ngôi nhà đã bị cuốn trôi trong trận lũ.",
+   "Nhân viên cứu hộ đang tìm kiếm những người mất tích."
+  ],
+  "trans_ans": [
+   "Three houses were swept away in the flood.",
+   "Rescue workers are looking for the missing people."
+  ],
+  "reading": "LANDSLIDE HITS MOUNTAIN VILLAGE\nAfter four days of heavy rain, a landslide hit a small village in the mountains of northern Viet Nam early on Monday morning. Rocks and mud came down the hill while most villagers were sleeping. Three houses were swept away, and two people are still missing. Rescue workers are looking for them, and volunteers have brought food, water and blankets to the victims.\nSHAKING FELT IN CITY TOWER\nOn Tuesday evening, people living in a tall building in the city centre felt a slight shaking for about twenty seconds. \"I was cooking dinner when the floor started to tremble. The lights were swinging,\" said one resident. Many people ran out of the building in fear. Scientists said that the shaking came from an earthquake more than 300 kilometres away. Luckily, there was no damage.",
+  "transcript": "LANDSLIDE HITS MOUNTAIN VILLAGE\nAfter four days of heavy rain, a landslide hit a small village in the mountains of northern Viet Nam early on Monday morning. Rocks and mud came down the hill while most villagers were sleeping. Three houses were swept away, and two people are still missing. Rescue workers are looking for them, and volunteers have brought food, water and blankets to the victims.\nSHAKING FELT IN CITY TOWER\nOn Tuesday evening, people living in a tall building in the city centre felt a slight shaking for about twenty seconds. \"I was cooking dinner when the floor started to tremble. The lights were swinging,\" said one resident. Many people ran out of the building in fear. Scientists said that the shaking came from an earthquake more than 300 kilometres away. Luckily, there was no damage.",
+  "questions": [
+   "Vì sao xảy ra sạt lở? Khi đó người dân đang làm gì?",
+   "Trận sạt lở gây thiệt hại gì? Mọi người giúp đỡ nạn nhân thế nào?",
+   "Trong toà nhà cao tầng, người dân cảm thấy gì? Nguyên nhân là gì, có thiệt hại không?"
+  ],
+  "listen_ans": [
+   "Sau 4 ngày mưa lớn; phần lớn dân làng đang ngủ.",
+   "Ba ngôi nhà bị cuốn trôi, hai người mất tích; nhân viên cứu hộ tìm kiếm, tình nguyện viên mang đồ ăn, nước, chăn đến.",
+   "Rung nhẹ khoảng 20 giây, sàn rung, đèn đung đưa; do một trận động đất cách đó hơn 300 km; may mắn không có thiệt hại."
+  ],
+  "write": "Trả lời bằng 2–3 câu: Bạn đã từng chứng kiến hoặc nghe tin về một thiên tai nào? Nó gây ra những gì?",
+  "speak": "Nói 45–60 giây, như một bản tin, về một thiên tai bạn biết: đó là loại thiên tai gì, xảy ra khi nào, ở đâu, nguyên nhân, hậu quả, mọi người đã giúp đỡ nạn nhân thế nào."
+ },
+ {
+  "day": 74,
+  "unit": "9",
+  "section": "skills_2",
+  "type": "lesson",
+  "title": "Nghe và viết: việc cần làm trước, trong và sau thiên tai",
+  "title_en": "Things to do before, during and after a natural disaster",
+  "phrases": [
+   [
+    "strengthen your house",
+    "gia cố nhà cửa"
+   ],
+   [
+    "prepare an emergency kit",
+    "chuẩn bị bộ đồ dùng khẩn cấp"
+   ],
+   [
+    "stay inside",
+    "ở trong nhà"
+   ],
+   [
+    "keep away from windows",
+    "tránh xa cửa sổ"
+   ],
+   [
+    "follow instructions from local authorities",
+    "làm theo hướng dẫn của chính quyền địa phương"
+   ],
+   [
+    "move to a safe and high place",
+    "di chuyển đến nơi an toàn và cao ráo"
+   ]
+  ],
+  "trans": [
+   "Trong cơn bão, hãy ở trong nhà và tránh xa cửa sổ.",
+   "Hãy làm theo hướng dẫn của chính quyền địa phương."
+  ],
+  "trans_ans": [
+   "During a storm, stay inside and keep away from windows.",
+   "Follow instructions from local authorities."
+  ],
+  "write": "Viết hướng dẫn những việc cần làm trước, trong và sau một trận lũ. Cả bài 80–100 từ như sách, tính cả câu mở và các tiêu đề có sẵn.",
+  "write_frame": {
+   "open": "Here are the things you should do before, during, and after a flood.\nBefore:",
+   "close": "During:\n\nAfter:"
+  },
+  "speak": "Nói 30 giây: Trong bài nghe, việc nào cần làm trước, trong và sau cơn bão mà bạn thấy quan trọng nhất? Vì sao?",
+  "transcript": "Good evening. This is the weather news on Radio Ha Tinh. A strong storm will reach our province tomorrow night. Here is some advice to keep you safe. Before the storm, strengthen your house and prepare an emergency kit with food, water and a torch. Bring things like flowerpots and rubbish bins inside, so the wind can't blow them away. During the storm, stay inside the house and keep away from windows and glass doors. After the storm, don't leave your home immediately. Listen to instructions from local authorities. They will tell you which areas are dangerous. Stay safe, everyone.",
+  "questions": [
+   "Bản tin phát trên phương tiện gì? Cơn bão sẽ đến khi nào?",
+   "Trước cơn bão nên làm gì? Vì sao phải mang chậu hoa, thùng rác vào nhà?",
+   "Trong và sau cơn bão nên làm gì?"
+  ],
+  "listen_ans": [
+   "Trên đài phát thanh (Radio Hà Tĩnh); tối mai.",
+   "Gia cố nhà, chuẩn bị bộ đồ dùng khẩn cấp (đồ ăn, nước, đèn pin); mang vào để gió không thổi bay.",
+   "Trong bão: ở trong nhà, tránh xa cửa sổ và cửa kính; sau bão: chưa ra khỏi nhà ngay, nghe hướng dẫn của chính quyền về những khu vực nguy hiểm."
+  ]
+ },
+ {
+  "day": 75,
+  "unit": "9",
+  "section": "looking_back",
+  "type": "lookingback",
+  "title": "Ôn tập Unit 9",
+  "exercises": [
+   {
+    "q": "Rocks and mud coming down hills or mountains: this is a ___.",
+    "options": [
+     "landslide",
+     "tornado",
+     "flood"
+    ],
+    "ans": "landslide"
+   },
+   {
+    "q": "We are donating food and money to help the ___ of the flood.",
+    "options": [
+     "victims",
+     "rescuers",
+     "warnings"
+    ],
+    "ans": "victims"
+   },
+   {
+    "q": "The local authorities ___ the villagers about the storm yesterday.",
+    "options": [
+     "warned",
+     "predicted",
+     "destroyed"
+    ],
+    "ans": "warned"
+   },
+   {
+    "q": "What ___ you doing at 8 o'clock yesterday evening?",
+    "options": [
+     "were",
+     "did",
+     "was"
+    ],
+    "ans": "were"
+   },
+   {
+    "q": "He was watering the flowers when the tornado ___.",
+    "options": [
+     "came",
+     "was coming",
+     "comes"
+    ],
+    "ans": "came"
+   },
+   {
+    "q": "Which word has a different stress pattern?",
+    "options": [
+     "national",
+     "dangerous",
+     "tremendous"
+    ],
+    "ans": "tremendous"
+   }
+  ]
+ },
+ {
+  "day": 76,
+  "unit": "9",
+  "section": "project",
+  "type": "project",
+  "title": "Dự án: chúng ta biết gì về thiên tai này?",
+  "intro": "Làm theo nhóm: chọn một loại thiên tai muốn tìm hiểu thêm, tìm thông tin rồi làm poster và thuyết trình.",
+  "steps": [
+   "Chọn một loại thiên tai (bão, lũ, sạt lở, động đất, sóng thần…) và tìm thông tin theo các câu hỏi: Nguyên nhân là gì? Thường xảy ra ở đâu, khi nào? Gây ra những hậu quả gì?",
+   "Liệt kê những việc nên làm trước, trong và sau khi nó xảy ra.",
+   "Làm poster: vẽ tranh hoặc tìm ảnh phù hợp, mỗi mục viết 1–2 câu tiếng Anh.",
+   "Thuyết trình 1–2 phút, ví dụ: Our poster is about… It is caused by… Before it happens, you should…"
+  ],
+  "can_do": [
+   "use the words related to types of natural disasters and words describing natural disasters",
+   "say words ending in -al and -ous with correct stress",
+   "use the past continuous",
+   "give and respond to bad news",
+   "read about natural disasters",
+   "talk about a natural disaster",
+   "listen about things to do before, during, and after a natural disaster",
+   "write instructions about things to do before, during, and after a natural disaster"
+  ]
+ },
+ {
+  "day": 77,
+  "unit": "R3",
+  "section": "review_language",
+  "type": "review",
+  "title": "Ôn tập Unit 7–9: phát âm, từ vựng, ngữ pháp",
+  "exercises": [
+   {
+    "q": "Phát âm: chọn từ có âm đầu KHÁC các từ còn lại (/bl/ hay /kl/).",
+    "options": [
+     "blue",
+     "clean",
+     "blanket"
+    ],
+    "ans": "clean"
+   },
+   {
+    "q": "Phát âm: chọn từ có âm đầu KHÁC các từ còn lại (/sp/ hay /st/).",
+    "options": [
+     "store",
+     "spend",
+     "student"
+    ],
+    "ans": "spend"
+   },
+   {
+    "q": "Trọng âm: chọn từ có trọng âm KHÁC các từ còn lại.",
+    "options": [
+     "poisonous",
+     "typical",
+     "arrival"
+    ],
+    "ans": "arrival"
+   },
+   {
+    "q": "We should recycle ___ products like plastic bottles instead of throwing them away.",
+    "options": [
+     "single-use",
+     "home-grown",
+     "endangered"
+    ],
+    "ans": "single-use"
+   },
+   {
+    "q": "Shopping centres attract a lot of ___ during the sales season.",
+    "options": [
+     "customers",
+     "victims",
+     "habitats"
+    ],
+    "ans": "customers"
+   },
+   {
+    "q": "One ___ of shopping online is that you can't touch the products.",
+    "options": [
+     "disadvantage",
+     "advantage",
+     "destruction"
+    ],
+    "ans": "disadvantage"
+   },
+   {
+    "q": "I'll wait here ___ the teacher comes back.",
+    "options": [
+     "until",
+     "while",
+     "before"
+    ],
+    "ans": "until"
+   },
+   {
+    "q": "Hurry up! The big sale ___ at 9 a.m. tomorrow.",
+    "options": [
+     "starts",
+     "started",
+     "was starting"
+    ],
+    "ans": "starts"
+   },
+   {
+    "q": "While I ___ my room, I found my old photos.",
+    "options": [
+     "was cleaning",
+     "cleaned",
+     "clean"
+    ],
+    "ans": "was cleaning"
+   },
+   {
+    "q": "We were having dinner when the storm ___.",
+    "options": [
+     "came",
+     "was coming",
+     "comes"
+    ],
+    "ans": "came"
+   }
+  ]
+ },
+ {
+  "day": 78,
+  "unit": "R3",
+  "section": "review_skills",
+  "type": "review",
+  "title": "Ôn tập Unit 7–9: đọc, nghe, viết, nói",
+  "reading": "TSUNAMI: WHAT SHOULD YOU DO?\nA tsunami is a series of huge waves. It usually happens after a strong earthquake under the sea. The waves can travel very fast and destroy towns along the coast. Tsunamis are not common, but people who live near the sea should know what to do.\nBefore a tsunami, there may be some natural warnings. The ground may shake, or the sea may suddenly move far away from the beach. If you notice these signs, do not wait for an official warning.\nDuring a tsunami, move to high ground or to the top floor of a strong building as soon as you can. Never go to the beach to watch the waves.\nAfter the first wave, stay where you are. More waves may come, and the later ones can be bigger. Only go home when the local authorities say it is safe.",
+  "transcript": "Hi, I'm Mai. Last summer I went to the beach with my family, and I was shocked by all the plastic rubbish on the sand. Plastic pollution is a serious problem in our seas. Every year, millions of tonnes of plastic go into the ocean. Some of it comes from people who throw bottles and bags on beaches. Some comes from rivers. Sea animals, like turtles, often think plastic bags are food, so they eat them and die. Plastic also breaks into tiny pieces, and fish eat them. Then we eat the fish! To help, we can use fewer single-use products and pick up rubbish when we visit the beach.",
+  "questions": [
+   "(Đọc) Sóng thần thường xảy ra sau hiện tượng gì? Có những dấu hiệu cảnh báo tự nhiên nào?",
+   "(Đọc) Trong khi có sóng thần nên làm gì, không nên làm gì? Sau đợt sóng đầu tiên thì sao?",
+   "(Nghe) Rác nhựa đi vào biển từ đâu? Nó gây hại cho động vật biển và con người thế nào? Mai đề xuất gì?"
+  ],
+  "listen_ans": [
+   "Sau một trận động đất mạnh dưới biển; mặt đất rung lắc hoặc nước biển đột ngột rút xa khỏi bờ.",
+   "Di chuyển ngay lên chỗ cao hoặc tầng trên cùng của một toà nhà kiên cố; không bao giờ ra bãi biển xem sóng; sau đợt sóng đầu vẫn ở yên chỗ vì có thể còn sóng lớn hơn, chỉ về nhà khi chính quyền báo an toàn.",
+   "Từ người vứt chai, túi trên bãi biển và từ các dòng sông; rùa tưởng túi nhựa là thức ăn nên ăn phải và chết, nhựa vỡ thành mảnh nhỏ, cá ăn rồi con người ăn cá; dùng ít sản phẩm dùng một lần, nhặt rác khi đi biển."
+  ],
+  "write": "Viết đoạn văn 80–100 từ về nơi gia đình bạn thường mua sắm và lý do bạn chọn nơi đó (sự tiện lợi, giá cả, độ tươi của thực phẩm…). Có thể bắt đầu: My family usually shops at…",
+  "speak": "Nói 45–60 giây: Nơi bạn sống có gặp thiên tai nào không (bão, lũ, sạt lở, hạn hán, động đất…)? Nó có thể gây ra những thiệt hại gì?"
  }
 ];
